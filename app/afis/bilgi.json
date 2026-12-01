@@ -1291,6 +1291,7 @@
 "t20261204-eren-servan-aksoy-fade": {},
 "t20261204-gokhanturkmen-izmir": {},
 "t20261204-guldurguldur-antep": {},
+"t20261204-morkomedyen-stand-up": {},
 "t20261204-profesyonel-ankara": {
 "mekan": "MEB Şura Salonu, Gazi Üniversitesi Tıp Fakültesi'nin karşısında, Ankara Üniversitesi'nin arkasındadır."
 },
@@ -1314,8 +1315,12 @@
 "t20261205-emreaydin-izmir": {},
 "t20261205-english-open-mic-fade": {},
 "t20261205-handeyener-ankara": {},
+"t20261205-huysuz-palyaco-ve-sihirb": {},
+"t20261205-kuyucakli-yusuf": {},
+"t20261205-la-boh-me-samsun-dob": {},
 "t20261205-profesyonel-eskisehir": {},
 "t20261205-romeojuliet": {},
+"t20261205-soytarilar": {},
 "t20261205-suat-suna-istanbul": {},
 "t20261205-tantasci": {
 "mekan": "Volkswagen Arena, Almanya'nın VfL Wolfsburg takımının iç saha maçlarını oynadığı stadyumdur."
@@ -1331,13 +1336,20 @@
 "t20261206-ne-prosto-bursa": {},
 "t20261207-donusum-antep": {},
 "t20261207-kadimdenkudume-ankara": {},
+"t20261207-kuyucakli-yusuf": {},
+"t20261207-morkomedyen-stand-up": {},
 "t20261207-sebiarus-konya": {},
+"t20261207-soytarilar": {},
 "t20261207-teoman": {},
 "t20261208-aleksandrov-ankara": {
 "mekan": "Congresium Ankara veya eski adıyla ATO Congresium; Türkiye'nin başkenti Ankara'da bulunan çok amaçlı bir kongre ve gösteri salonu kompleksidir."
 },
 "t20261208-bana-normal-fade": {},
 "t20261208-bir-tango-hikayesi-ankara": {},
+"t20261208-evgeny-grinko": {
+"sanatci": "Evgeny Grinko ya da Yevgeni Grinko, Rus müzisyen, piyanist ve davulcu.",
+"wp": "tr:Evgeny Grinko"
+},
 "t20261208-keldiva-antep": {},
 "t20261208-sonersarikabadayi-izmir": {},
 "t20261209-akin-aslan-fade": {},
@@ -1346,6 +1358,7 @@
 "t20261209-iki-sehrin-hikayesi-denizli": {},
 "t20261209-puccinigala": {},
 "t20261209-taziye-antalya": {},
+"t20261209-zafer-algoz-loading": {},
 "t20261209-zengin-mutfagi": {
 "mekan": "Bostancı Gösteri Merkezi, Bostancı, Kadıköy'de, Mehmet Şevki Paşa Caddesi'nde bulunan, 1991 yılında kurulmuş kapalı gösteri merkezi."
 },
@@ -1358,6 +1371,7 @@
 "t20261210-kaspar-bursa": {
 "mekan": "Bursa Devlet Tiyatrosu, Bursa'da 1957'den bu yana Devlet Tiyatroları Genel Müdürlüğü'ne bağlı olarak faaliyetlerini sürdüren yerleşik bölge tiyatrosu."
 },
+"t20261210-leenane-in-guzellik-kral": {},
 "t20261210-lucia-di-lammermoor-mersin": {
 "mekan": "Mersin Kültür Merkezi veya eski ismiyle Mersin Halkevi Binası, Mersin'de yer alan bir opera ve kültür merkezi."
 },
@@ -1365,6 +1379,7 @@
 "mekan": "Congresium Ankara veya eski adıyla ATO Congresium; Türkiye'nin başkenti Ankara'da bulunan çok amaçlı bir kongre ve gösteri salonu kompleksidir."
 },
 "t20261210-oz-buyucusu-kahramanmaras": {},
+"t20261210-romeo-juliet": {},
 "t20261210-saintlevant": {
 "mekan": "Volkswagen Arena, Almanya'nın VfL Wolfsburg takımının iç saha maçlarını oynadığı stadyumdur."
 },
@@ -1380,6 +1395,7 @@
 "t20261211-dogu-demirkol-bursa": {},
 "t20261211-fosforlu-cevriye-hatay": {},
 "t20261211-gripin-izmir": {},
+"t20261211-hijyenik-asklar": {},
 "t20261211-kayahani-beklerken-istanbul": {
 "mekan": "Bostancı Gösteri Merkezi, Bostancı, Kadıköy'de, Mehmet Şevki Paşa Caddesi'nde bulunan, 1991 yılında kurulmuş kapalı gösteri merkezi."
 },
@@ -1401,6 +1417,7 @@
 "t20261212-hekimoglu-ankara": {},
 "t20261212-hijyenik-asklar-erzincan": {},
 "t20261212-hologramsirki-antep": {},
+"t20261212-huysuz-palyaco-ve-sihirb": {},
 "t20261212-kirac-mersin": {},
 "t20261212-konken-trabzon": {},
 "t20261212-ogun-sanlisoy-konya": {},
@@ -1413,9 +1430,11 @@
 "t20261213-emre-fel": {
 "mekan": "Bostancı Gösteri Merkezi, Bostancı, Kadıköy'de, Mehmet Şevki Paşa Caddesi'nde bulunan, 1991 yılında kurulmuş kapalı gösteri merkezi."
 },
+"t20261213-huysuz-palyaco-ve-sihirb": {},
 "t20261213-konken-erzurum": {},
 "t20261213-marilyn-monroe-bursa": {},
 "t20261213-masa-koca-ayi-izmir": {},
+"t20261213-morkomedyen-stand-up": {},
 "t20261213-oz-buyucusu-adana": {
 "mekan": "Adana Büyükşehir Belediyesi Tiyatro Salonu, Türkiye'nin Adana kentinde bulunan bir tiyatro merkezidir."
 },
@@ -1424,8 +1443,14 @@
 "t20261214-ask-listesi-bolu": {},
 "t20261214-benmiyapmisim-antep": {},
 "t20261214-ilker-ayrik-istanbul": {},
+"t20261214-okulumuz-orman": {},
+"t20261215-7-kocali-hurmuz-tiyatro": {},
 "t20261215-amadeus-eskisehir": {},
+"t20261215-birsen-tezer": {},
+"t20261215-celik": {},
+"t20261215-destanlarin-dansi": {},
 "t20261215-ersin-korkut-sanliurfa": {},
+"t20261215-eser-yenenler-ile-itiraf": {},
 "t20261215-findikkiran-antdob-antalya": {},
 "t20261215-julideozcelik-ankara": {
 "mekan": "CSO Ada Ankara, Ankara’da Cumhurbaşkanlığı Senfoni Orkestrası konserleri için 1995-2020 arasında inşa edilmiş senfonik müzik salonu."
@@ -1436,22 +1461,35 @@
 "t20261215-mahser-i-cumbus-corum": {
 "mekan": "Çorum Devlet Tiyatrosu, Devlet Tiyatroları Genel Müdürlüğü'ne bağlı olarak faaliyetlerini sürdüren bölge tiyatrolarından biridir."
 },
+"t20261215-nizamulmulk": {},
 "t20261215-ozgur-turhan-eskisehir": {},
 "t20261215-saticinin-olumu": {},
 "t20261215-sefiller-ordu": {},
 "t20261216-ali-congun-kahramanmaras": {},
+"t20261216-emre-fel": {},
 "t20261216-erkek-akli-isparta": {},
+"t20261216-havva": {},
+"t20261216-kurtulus-kus-mest-of-ara": {},
 "t20261216-lumera-sezen-aksu-antalya": {},
+"t20261216-morkomedyen-stand-up": {},
 "t20261216-ozlemkosif-izmir": {},
 "t20261216-piyango-fade": {},
 "t20261216-plastik-asklar-zonguldak": {},
 "t20261216-triggerfinger-izmir": {},
+"t20261217-evgeny-grinko": {
+"sanatci": "Evgeny Grinko ya da Yevgeni Grinko, Rus müzisyen, piyanist ve davulcu.",
+"wp": "tr:Evgeny Grinko"
+},
 "t20261217-evgenygrinko-diyarbakir": {
 "sanatci": "Evgeny Grinko ya da Yevgeni Grinko, Rus müzisyen, piyanist ve davulcu.",
 "wp": "tr:Evgeny Grinko"
 },
 "t20261217-findikkiran-adob-ankara": {},
 "t20261217-koma-amed-sanliurfa": {},
+"t20261217-mahser-i-cumbus": {},
+"t20261217-nazim": {},
+"t20261217-on-ikinci-gece": {},
+"t20261218-3-lu-stand-up-gecesi-fal": {},
 "t20261218-7-kocali-hurmuz-gaziantep": {},
 "t20261218-alicongun-izmir": {},
 "t20261218-anadolu-atesi-mugla": {},
@@ -1459,14 +1497,22 @@
 "t20261218-ayi-bolu": {},
 "t20261218-cemadrian-ankara": {},
 "t20261218-csobrahms-ankara": {},
+"t20261218-feridun-duzagac": {},
 "t20261218-feridun-duzagac-mersin": {},
 "t20261218-hayrettin-malatya": {},
 "t20261218-imperial-nutcracker-istanbul": {},
+"t20261218-kerimcan-durmaz": {},
 "t20261218-kibariye-antep": {
 "sanatci": "Bahriye Tokmak sahne adıyla Kibariye, Roman asıllı Türk Arabesk-pop müzik şarkıcısı.",
 "wp": "tr:Kibariye"
 },
+"t20261218-kocasini-pisiren-kadin": {},
+"t20261218-kurk-mantolu-madonna": {},
+"t20261218-lumera-trio-sezen-aksu-s": {},
+"t20261218-mahser-i-cumbus": {},
+"t20261218-palto": {},
 "t20261218-seksendort-sivas": {},
+"t20261218-selami-sahin": {},
 "t20261218-seyfi-bey-amasya": {},
 "t20261218-soguksavas-izmir": {},
 "t20261218-umutcan-arslan-fade": {},
@@ -1478,17 +1524,29 @@
 "t20261219-findikkiran-mersin": {
 "mekan": "Mersin Kültür Merkezi veya eski ismiyle Mersin Halkevi Binası, Mersin'de yer alan bir opera ve kültür merkezi."
 },
+"t20261219-findikkiran-samsun-dob": {
+"mekan": "Samsun Devlet Opera ve Balesi, Türkiye'de Devlet Opera ve Balesi Genel Müdürlüğü'ne bağlı olarak faaliyet gösteren altı opera-bale müdürlüğünden biridir."
+},
 "t20261219-gokhantepe-konya": {},
+"t20261219-kibariye-husnu-senlendir": {
+"sanatci": "Bahriye Tokmak sahne adıyla Kibariye, Roman asıllı Türk Arabesk-pop müzik şarkıcısı.",
+"wp": "tr:Kibariye"
+},
 "t20261219-sefiller-bitlis": {},
 "t20261219-seksendort-kayseri": {},
 "t20261219-shirley-valentine-ankara": {
 "mekan": "MEB Şura Salonu, Gazi Üniversitesi Tıp Fakültesi'nin karşısında, Ankara Üniversitesi'nin arkasındadır."
 },
+"t20261219-simyaci": {},
+"t20261219-soner-arica": {},
 "t20261219-suat-suna-bursa": {},
 "t20261219-vivaldi-mevsimler-izmir": {
 "mekan": "İzmir Devlet Opera ve Balesi, Türkiye'de Devlet Opera ve Balesi Genel Müdürlüğü'ne bağlı olarak faaliyet gösteren altı opera-bale müdürlüğünden biridir."
 },
+"t20261219-yeni-turku": {},
+"t20261220-cem-adrian": {},
 "t20261220-cem-eren-ozturk-erte-fade": {},
+"t20261220-dertli-divani-gulcihan-k": {},
 "t20261220-dogu-demirkol-konya": {},
 "t20261220-emrecan-odabas-fade": {},
 "t20261220-georgia-nutcracker-ankara": {
@@ -1497,32 +1555,68 @@
 "t20261220-gokhan-turkmen-elazig": {},
 "t20261220-hamlet-elazig": {},
 "t20261220-hijyenikasklar-antep": {},
+"t20261220-huysuz-palyaco-ve-sihirb": {},
 "t20261220-kalhorerzincan-diyarbakir": {},
+"t20261220-melis-fis": {},
 "t20261220-nasrettin-hoca-ordu": {},
 "t20261220-pinokyo-konya": {},
+"t20261220-resimli-hikayeler-ci-fade": {},
 "t20261220-romeo-juliet-corum": {
 "mekan": "Çorum Devlet Tiyatrosu, Devlet Tiyatroları Genel Müdürlüğü'ne bağlı olarak faaliyetlerini sürdüren bölge tiyatrolarından biridir."
 },
+"t20261220-sefiller": {},
 "t20261220-seksendort-konya": {},
+"t20261220-tolga-sag-bir-tel-bir-ne": {},
 "t20261220-yeni-turku-bursa": {},
 "t20261221-ilker-ayrik-canakkale": {},
 "t20261222-attila-antalya": {},
+"t20261222-kafesten-bir-kus-uctu": {},
 "t20261222-komsum-iii-vlad-fade": {},
 "t20261222-tom-dick-harry-hatay": {},
 "t20261223-faust-zonguldak": {},
+"t20261223-gokhan-ozen": {},
 "t20261223-himiko-trio-bursa": {},
 "t20261223-ozgur-turhan-duzce": {},
+"t20261223-pinokyo-samsun-dob": {},
+"t20261223-sahane-pazar-sahnede": {},
+"t20261223-sevgili-arsiz-olum-dirmi": {},
+"t20261224-etekler-ve-pantolonlar": {},
+"t20261224-haybeden-gercekustu-ask": {},
+"t20261224-karar": {},
 "t20261224-kerbela-elazig": {},
+"t20261224-kuyucakli-yusuf": {},
+"t20261224-melek-mosso": {},
 "t20261224-morkomedyen-karabuk": {},
 "t20261224-nazim-tokat": {},
+"t20261224-piyanolu-konser-samsun-d": {
+"mekan": "Samsun Devlet Opera ve Balesi, Türkiye'de Devlet Opera ve Balesi Genel Müdürlüğü'ne bağlı olarak faaliyet gösteren altı opera-bale müdürlüğünden biridir."
+},
 "t20261224-sebnem-ferah": {
 "mekan": "Volkswagen Arena, Almanya'nın VfL Wolfsburg takımının iç saha maçlarını oynadığı stadyumdur."
 },
+"t20261224-sefiller": {},
+"t20261225-emir-can-igrek": {},
+"t20261225-emre-fel": {},
+"t20261225-evin-dulek": {},
+"t20261225-harry-s-magic-symphony": {},
+"t20261225-kalben-yeni-yil-konseri": {},
+"t20261225-kerimcan-durmaz": {},
 "t20261225-lumera-amasya": {},
 "t20261225-morkomedyen-bartin": {},
+"t20261225-nurettin-rencber": {},
+"t20261225-selami-sahin": {},
 "t20261225-uclu-standup-fade": {},
 "t20261226-buyuk-afrika-sirki-burdur": {},
+"t20261226-cem-adrian": {},
+"t20261226-ersay-uner": {},
+"t20261226-gaye-su-akyol": {},
 "t20261226-kari-koca-isleri-osmaniye": {},
+"t20261226-levent-yuksel": {},
+"t20261226-nilgun-belgun-ask-ve-kom": {},
+"t20261226-serdar-nalcakar-cok-fade": {},
+"t20261226-yeni-yil-konseri-samsun": {
+"mekan": "Samsun Devlet Opera ve Balesi, Türkiye'de Devlet Opera ve Balesi Genel Müdürlüğü'ne bağlı olarak faaliyet gösteren altı opera-bale müdürlüğünden biridir."
+},
 "t20261226-yilbasi-konseri-antalya": {},
 "t20261227-cok-guzel-hareketler-sanliurfa": {},
 "t20261227-fazli-polat-bursa": {},
@@ -1531,10 +1625,14 @@
 "mekan": "Çorum Devlet Tiyatrosu, Devlet Tiyatroları Genel Müdürlüğü'ne bağlı olarak faaliyetlerini sürdüren bölge tiyatrolarından biridir."
 },
 "t20261227-huysuz-palyaco-bolu": {},
+"t20261227-iki-sehrin-hikayesi": {},
+"t20261227-nilgun-belgun-ask-ve-kom": {},
 "t20261228-bir-idam-mahkumu-bartin": {},
 "t20261228-uyarlariz-bir-seyler-fade": {},
 "t20261229-oguz-pasaoglu-fade": {},
 "t20261229-yeni-yil-konseri-mersin": {},
+"t20261231-aycin-asan-yilbasi": {},
+"t20270105-7-kocali-hurmuz-tiyatro": {},
 "thelmalouise": {
 "imdb": "tt0103074",
 "konu": "Thelma ve Louise, 1991 yapımı bir yol filmidir. Senaryosunu  Callie Khouri'nin yazdığı filmin yönetmenliğini Ridley Scott üstlenmiştir. Başrol oyuncularından Geena Davis, \"Thelma\" karakterini, Susan Sarandon \"Louise\" karakterini, Harvey Keitel, filmin iki kadın karakterinin işlediği suçları aydınlatma çabasında olan bir dedektifi; Hal kerekterini, Michael Madsen Louise'in erkek arkadaşını, Christopher McDonald Thelma'nın eşini, Brad Pitt ise Thelma ve Louise'in yanlarına aldıkları otostopçuyu canlandırmıştır.\nDiğer bazı yol filmleriyle ve özellikle Alain Tanner'in yönettiği 1979 yapımı Messido",
