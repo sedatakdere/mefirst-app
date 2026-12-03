@@ -1,15 +1,17 @@
 {
- "tarih": "2026-11-25 13:27",
+ "tarih": "2026-12-03 03:03",
  "bulunan": {
-  "Tante Rosa": "dr",
   "Ruhlar Evi": "dr",
-  "Dört Bin Hafta": "dr",
-  "Memleketimden İnsan Manzaraları": "dr",
-  "Bülbülü Öldürmek": "dr",
-  "Martin Eden": "dr"
+  "Memleketimden İnsan Manzaraları": "dr"
  },
  "bulunamayan": {
   "Bekar ve Mutlu Nasıl Yaşanır?": [
+   "dr:yok",
+   "idefix:yok",
+   "kitapyurdu:HTTPError:HTTP Error 403: Forbidden",
+   "google:HTTPError:HTTP Error 429: Too Many Requests"
+  ],
+  "Tante Rosa": [
    "dr:yok",
    "idefix:yok",
    "kitapyurdu:HTTPError:HTTP Error 403: Forbidden",
@@ -34,12 +36,6 @@
    "google:HTTPError:HTTP Error 429: Too Many Requests"
   ],
   "Fi": [
-   "dr:yok",
-   "idefix:yok",
-   "kitapyurdu:HTTPError:HTTP Error 403: Forbidden",
-   "google:HTTPError:HTTP Error 429: Too Many Requests"
-  ],
-  "Kayıp Gül": [
    "dr:yok",
    "idefix:yok",
    "kitapyurdu:HTTPError:HTTP Error 403: Forbidden",
@@ -71,17 +67,17 @@
   ]
  },
  "kaynak": {
-  "dr": 6
+  "dr": 2
  },
- "toplam": 80,
+ "toplam": 64,
  "boyut": {
-  "orijinal": 6
+  "orijinal": 2
  },
  "dbg": {
   "Bekar ve Mutlu Nasıl Yaşanır?": [
    {
     "q": "Bekar ve Mutlu Nasıl Yaşanır? Jennifer Taitz",
-    "n": 647248,
+    "n": 650891,
     "alts": [
      "Bekar ve Mutlu Nasıl Yaşanır-Doğru Kişiyi Ararken Kendini Kaybetmenin Yolları"
     ],
@@ -89,12 +85,12 @@
     "raw": [
      "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0002245066001-1.jpg\" height=\"194px\" alt=\"Bekar ve Mutlu Nasıl Yaşanır-Doğru Kişiyi Ararken Kendini Kaybetmenin Yolları\" />",
      "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001909991001-1.jpg\" height=\"194px\" alt=\"Aşk Nedir ve Nasıl Yaşanır?\" />",
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001796150001-1.jpg\" height=\"194px\" alt=\"Bir &#214;m&#252;r Nasıl Yaşanır?\" />"
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0002216872001-1.jpg\" height=\"194px\" alt=\"24 Saat Nasıl Yaşanır\" />"
     ]
    },
    {
     "q": "Bekar ve Mutlu Nasıl Yaşanır?",
-    "n": 646615,
+    "n": 650463,
     "alts": [
      "Bekar ve Mutlu Nasıl Yaşanır-Doğru Kişiyi Ararken Kendini Kaybetmenin Yolları"
     ],
@@ -106,16 +102,38 @@
     ]
    }
   ],
+  "Tante Rosa": [
+   {
+    "q": "Tante Rosa Sevgi Soysal",
+    "n": 454163,
+    "alts": [],
+    "imgs": 70,
+    "raw": []
+   },
+   {
+    "q": "Tante Rosa",
+    "n": 435177,
+    "alts": [
+     "Le Miroir De Ma Tante Margaret"
+    ],
+    "imgs": 71,
+    "raw": [
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001855628001-1.jpg\" height=\"194px\" alt=\"Rosa\" />",
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0002215916001-1.jpg\" height=\"194px\" alt=\"Rosa Damascena\" />",
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0002154641001-1.jpg\" height=\"194px\" alt=\"Ela Rosa\" />"
+    ]
+   }
+  ],
   "Kurt Seyit ve Şura": [
    {
     "q": "Kurt Seyit ve Şura Nermin Bezmen",
-    "n": 623761,
+    "n": 634177,
     "alts": [
      "Kurt Seyt ve Shura",
-     "Peynir ve Kurtlar",
      "Ayı ve Kurt",
      "Kurt ve Ormancı",
      "Kurt ve Kız",
+     "Beklenmeyen Misafir-B&#252;y&#252;k Kurt ve K&#252;&#231;&#252;k Kurt",
      "G&#252;zelim Portakal-B&#252;y&#252;k Kurt ve K&#252;&#231;&#252;k Kurt"
     ],
     "imgs": 95,
@@ -123,14 +141,14 @@
    },
    {
     "q": "Kurt Seyit ve Şura",
-    "n": 605724,
+    "n": 620041,
     "alts": [
-     "Peynir ve Kurtlar",
      "Ayı ve Kurt",
      "Kurt ve Ormancı",
      "Kurt ve Kız",
+     "Beklenmeyen Misafir-B&#252;y&#252;k Kurt ve K&#252;&#231;&#252;k Kurt",
      "G&#252;zelim Portakal-B&#252;y&#252;k Kurt ve K&#252;&#231;&#252;k Kurt",
-     "Beklenmeyen Misafir-B&#252;y&#252;k Kurt ve K&#252;&#231;&#252;k Kurt"
+     "K&#252;rt Sek&#252;lerleşmesi - K&#252;rt Solu ve Kuşakların D&#246;n&#252;ş&#252;m&#252;"
     ],
     "imgs": 95,
     "raw": []
@@ -139,50 +157,53 @@
   "Hayata Röveşata Çeken Adam": [
    {
     "q": "Hayata Röveşata Çeken Adam Fredrik Backman",
-    "n": 388181,
+    "n": 401167,
     "alts": [],
-    "imgs": 60,
+    "imgs": 62,
     "raw": []
    },
    {
     "q": "Hayata Röveşata Çeken Adam",
-    "n": 624421,
+    "n": 485583,
     "alts": [
-     "Kızlar &#199;etesi - Adım Adım Hayata"
+     "Kızlar &#199;etesi - Adım Adım Hayata",
+     "Bir Gen&#231; Kızın Gizli Defteri 4 - Adım Adım Hayata",
+     "Hayata Hazırlanıyorum-&#214;ğrenmeye İlk Adım 4 yaş",
+     "Hayata Hazırlanıyorum-&#214;ğrenmeye İlk Adım 5 yaş"
     ],
-    "imgs": 95,
+    "imgs": 77,
     "raw": [
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001705183001-1.jpg\" height=\"194px\" alt=\"Acı &#199;eken Bilim Adamları\" />",
      "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0000000629336-1.jpg\" height=\"194px\" alt=\"Kuyrukluyıldız Eken Adam\" />",
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001802593001-1.jpg\" height=\"194px\" alt=\"Hayatındaki T&#252;m Kışları Unutan Adam\" />"
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001864908001-1.jpg\" height=\"194px\" alt=\"Adam Smith-Hayatı ve Bilimsel &#199;alışmaları\" />",
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001923442001-1.jpg\" height=\"194px\" alt=\"Minik: Madam Tussaudnun Olağan&#252;st&#252; Hayatı\" />"
     ]
    }
   ],
   "Çocuklar Dinlesin Diye Nasıl Konuşmalı, Çocuklar Konuşsun Diye Nasıl Dinlemeli": [
    {
     "q": "Çocuklar Dinlesin Diye Nasıl Konuşmalı, Çocuklar Konuşsun Diye Nasıl Dinlemeli Adele Faber & Elaine Mazlish",
-    "n": 695666,
+    "n": 684487,
     "alts": [
-     "&#199;ocuklarımızla Cinsellik Hakkında Nasıl Konuşmalı?",
-     "Gizemli Mağara - &#199;ocuklar i&#231;in Felsefe",
-     "Ş&#246;len - &#199;ocuklar i&#231;in Felsefe",
-     "Athena&#39;nın İntikamı - &#199;ocuklar i&#231;in Felsefe",
-     "Her Şeyin Başlangıcı - &#199;ocuklar i&#231;in Felsefe",
-     "Muhteşem Atlantis Krallığı - &#199;ocuklar i&#231;in Felsefe"
+     "&#199;ocuklar Nasıl Başarır?",
+     "&#199;ocuklar Nasıl Başarır?",
+     "&#199;ocuklar Nasıl D&#252;ş&#252;n&#252;r?",
+     "&#199;ocuklar Nasıl D&#252;ş&#252;n&#252;r?",
+     "&#199;ocuklar Nasıl Başarır 2",
+     "&#199;ocuklar Nasıl Başarır 2"
     ],
     "imgs": 95,
     "raw": []
    },
    {
     "q": "Çocuklar Dinlesin Diye Nasıl Konuşmalı, Çocuklar Konuşsun Diye Nasıl Dinlemeli",
-    "n": 690807,
+    "n": 671620,
     "alts": [
-     "&#199;ocuklarımızla Cinsellik Hakkında Nasıl Konuşmalı?",
-     "Ş&#246;len - &#199;ocuklar i&#231;in Felsefe",
-     "Gizemli Mağara - &#199;ocuklar i&#231;in Felsefe",
-     "Athena&#39;nın İntikamı - &#199;ocuklar i&#231;in Felsefe",
-     "Her Şeyin Başlangıcı - &#199;ocuklar i&#231;in Felsefe",
-     "Muhteşem Atlantis Krallığı - &#199;ocuklar i&#231;in Felsefe"
+     "&#199;ocuklar Nasıl Başarır?",
+     "&#199;ocuklar Nasıl Başarır?",
+     "&#199;ocuklar Nasıl D&#252;ş&#252;n&#252;r?",
+     "&#199;ocuklar Nasıl D&#252;ş&#252;n&#252;r?",
+     "&#199;ocuklar Nasıl Başarır 2",
+     "&#199;ocuklar Nasıl Başarılı Olur"
     ],
     "imgs": 95,
     "raw": []
@@ -191,177 +212,151 @@
   "Fi": [
    {
     "q": "Fi Azra Kohen",
-    "n": 346665,
+    "n": 378504,
     "alts": [
      "OFİS,&lt;br&gt;KIRTASİYE",
      "SAP FI",
+     "SAP FI",
      "G&uuml;venlik Sertifikası"
     ],
-    "imgs": 59,
+    "imgs": 63,
     "raw": [
+     "<img width='1140px' height='60px' src='//i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/yilbasi_27_hellobar-2280-x-120.webp' alt=''>",
      "<img width='1140px' height='60px' src='//i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/TROY-HelloBar-2280x1120px-kopyasi.webp' alt=''>",
-     "<img width='1140px' height='60px' src='//i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/hello-bar-2280-x-120.webp' alt=''>",
-     "<img width='1140px' height='60px' src='//i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/MAGAZA-TESLIMAT-HELLO-BAR-KIR_2280-x-120.webp' alt=''>"
+     "<img width='1140px' height='60px' src='//i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Harry-Potter-Hello-Bar2280-x-120_Guncel.webp' alt=''>"
     ]
    },
    {
     "q": "Fi",
-    "n": 642275,
+    "n": 636740,
     "alts": [
      "OFİS,&lt;br&gt;KIRTASİYE",
-     "Fince S&#246;zl&#252;k: T&#252;rk&#231;e Fince - Fince T&#252;rk&#231;e",
-     "Fi Emanillah",
      "SAP FI",
-     "Fince/T&#252;rk&#231;e-T&#252;rk&#231;e/Fince Cep S&#246;zl&#252;ğ&#252;",
+     "SAP FI",
+     "Fi Emanillah",
+     "Fi Emanillah",
      "Fi Tarihinden Hikayeler"
     ],
     "imgs": 95,
     "raw": [
+     "<img width='1140px' height='60px' src='//i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/yilbasi_27_hellobar-2280-x-120.webp' alt=''>",
      "<img width='1140px' height='60px' src='//i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/TROY-HelloBar-2280x1120px-kopyasi.webp' alt=''>",
-     "<img width='1140px' height='60px' src='//i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/hello-bar-2280-x-120.webp' alt=''>",
-     "<img width='1140px' height='60px' src='//i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/MAGAZA-TESLIMAT-HELLO-BAR-KIR_2280-x-120.webp' alt=''>"
-    ]
-   }
-  ],
-  "Kayıp Gül": [
-   {
-    "q": "Kayıp Gül Serdar Özkan",
-    "n": 465157,
-    "alts": [
-     "Kayıp G&#252;l 2 - &#214;l&#252;ms&#252;z Kalp"
-    ],
-    "imgs": 70,
-    "raw": [
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0000000380451-1.jpg\" height=\"194px\" alt=\"Kayıp G&#252;l 2 - &#214;l&#252;ms&#252;z Kalp\" />",
-     "<img class=\"footer-app-drawer__panel-image\" src=\"https://i.dr.com.tr/pimages/Content/Uploads/LandingPage/frontend-assets/dr-qr2x-2.webp\" alt=\"Mobil uygulama QR kodu\" />"
-    ]
-   },
-   {
-    "q": "Kayıp Gül",
-    "n": 678223,
-    "alts": [
-     "Kayıp G&#252;l 2 - &#214;l&#252;ms&#252;z Kalp",
-     "Kayıp Kiracı",
-     "Kayıp Kiracı",
-     "Albertine Kayıp",
-     "Kayıp Arkadaş",
-     "309 Kayıp G&#252;n"
-    ],
-    "imgs": 95,
-    "raw": [
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0000000380451-1.jpg\" height=\"194px\" alt=\"Kayıp G&#252;l 2 - &#214;l&#252;ms&#252;z Kalp\" />",
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0000000678603-1.jpg\" height=\"194px\" alt=\"G&#252;ld&#252;r G&#252;ld&#252;r Fıkralar\" />",
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0002169285001-1.jpg\" height=\"194px\" alt=\"G&#252;l ve G&#252;ld&#252;r\" />"
+     "<img width='1140px' height='60px' src='//i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Harry-Potter-Hello-Bar2280-x-120_Guncel.webp' alt=''>"
     ]
    }
   ],
   "Evelyn Hugo'nun Yedi Kocası": [
    {
     "q": "Evelyn Hugo'nun Yedi Kocası Taylor Jenkins Reid",
-    "n": 434524,
+    "n": 515758,
     "alts": [
+     "Evelyn Hardcastle&#39;ın Yedi &#214;l&#252;m&#252;",
      "Evelyn Hardcastle&#39;ın Yedi &#214;l&#252;m&#252;"
     ],
-    "imgs": 66,
+    "imgs": 77,
     "raw": []
    },
    {
     "q": "Evelyn Hugo'nun Yedi Kocası",
-    "n": 330267,
+    "n": 333051,
     "alts": [
+     "Evelyn Hardcastle&#39;ın Yedi &#214;l&#252;m&#252;",
      "Evelyn Hardcastle&#39;ın Yedi &#214;l&#252;m&#252;"
     ],
-    "imgs": 56,
+    "imgs": 57,
     "raw": []
    }
   ],
   "Ve Sonra Hiç Kalmadı": [
    {
     "q": "Ve Sonra Hiç Kalmadı Agatha Christie",
-    "n": 765626,
+    "n": 751485,
     "alts": [
      "EV VE &lt;br&gt;YAŞAM",
-     "Ve Perde İndi",
-     "Zehiri Kim Verdi",
+     "Acı Kahve",
+     "Acı Kahve",
      "G&uuml;venlik Sertifikası"
     ],
-    "imgs": 95,
+    "imgs": 89,
     "raw": []
    },
    {
     "q": "Ve Sonra Hiç Kalmadı",
-    "n": 624698,
+    "n": 639566,
     "alts": [
      "EV VE &lt;br&gt;YAŞAM",
-     "Kopuk ve Hi&#231;",
      "Gece ve Sonra",
-     "Hın&#231; ve Hi&#231;",
-     "Her ve Hi&#231;",
-     "Ve Sonra Sana Yazdım"
+     "Gece ve Sonra",
+     "Kopuk ve Hi&#231;",
+     "Kopuk ve Hi&#231;",
+     "Hın&#231; ve Hi&#231;"
     ],
-    "imgs": 94,
+    "imgs": 95,
     "raw": []
    }
   ],
   "Şimdinin Gücü": [
    {
     "q": "Şimdinin Gücü Eckhart Tolle",
-    "n": 496577,
+    "n": 625858,
     "alts": [],
-    "imgs": 67,
+    "imgs": 79,
     "raw": [
      "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001947084001-1.jpg\" height=\"194px\" alt=\"Şimdi&#39;nin G&#252;c&#252; G&#252;nl&#252;ğ&#252;\" />",
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0000000132448-1.jpg\" height=\"194px\" alt=\"Şimdi&#39;nin G&#252;c&#252; Uygulama Kitabı\" />",
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0000000104045-1.jpg\" height=\"194px\" alt=\"Şimdi&#39;nin G&#252;c&#252; - Ger&#231;eği Arayanların Mutlaka Okumaları Gereken Bir Kitap\" />"
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001947084001-1.jpg\" height=\"194px\" alt=\"Şimdi&#39;nin G&#252;c&#252; G&#252;nl&#252;ğ&#252;\" />",
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0000000132448-1.jpg\" height=\"194px\" alt=\"Şimdi&#39;nin G&#252;c&#252; Uygulama Kitabı\" />"
     ]
    },
    {
     "q": "Şimdinin Gücü",
-    "n": 693254,
+    "n": 736050,
     "alts": [
+     "Şimdinin Bilgeliği",
      "Şimdinin Bilgeliği"
     ],
     "imgs": 95,
     "raw": [
      "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0002097662001-1.jpg\" height=\"194px\" alt=\"Şimdi&#39;nin G&#252;c&#252;\" />",
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001947084001-1.jpg\" height=\"194px\" alt=\"Şimdi&#39;nin G&#252;c&#252; G&#252;nl&#252;ğ&#252;\" />",
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0000000132448-1.jpg\" height=\"194px\" alt=\"Şimdi&#39;nin G&#252;c&#252; Uygulama Kitabı\" />"
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0002097662001-1.jpg\" height=\"194px\" alt=\"Şimdi&#39;nin G&#252;c&#252;\" />",
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001947084001-1.jpg\" height=\"194px\" alt=\"Şimdi&#39;nin G&#252;c&#252; G&#252;nl&#252;ğ&#252;\" />"
     ]
    }
   ],
   "Keşke Ailemin Okuduğu Bir Kitap Olsaydı": [
    {
     "q": "Keşke Ailemin Okuduğu Bir Kitap Olsaydı Philippa Perry",
-    "n": 659293,
+    "n": 675319,
     "alts": [
      "Keşke T&#252;m Sevdiklerim De Okusa Dediğiniz Kitap",
+     "Keşke T&#252;m Sevdiklerim De Okusa Dediğiniz Kitap",
+     "Keşke Zamanım Olsaydı",
      "Keşke Zamanım Olsaydı",
      "Keşke - Sessiz Kitap",
-     "Bir K&#246;y Enstit&#252;s&#252; - Keşke",
-     "Keşke Bir &#214;p&#252;p Koklasaydım"
+     "Keşke - Sessiz Kitap"
     ],
     "imgs": 95,
     "raw": [
      "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001792450001-1.jpg\" height=\"194px\" alt=\"Keşke Zamanım Olsaydı\" />",
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0002020100001-1.jpg\" height=\"194px\" alt=\"Nietzsche Bir Denizgergedanı Olsaydı\" />",
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0000000640851-1.jpg\" height=\"194px\" alt=\"Eğer Bu Bir Film Olsaydı\" />"
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001792450001-1.jpg\" height=\"194px\" alt=\"Keşke Zamanım Olsaydı\" />",
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0002020100001-1.jpg\" height=\"194px\" alt=\"Nietzsche Bir Denizgergedanı Olsaydı\" />"
     ]
    },
    {
     "q": "Keşke Ailemin Okuduğu Bir Kitap Olsaydı",
-    "n": 657806,
+    "n": 673263,
     "alts": [
      "Keşke Zamanım Olsaydı",
+     "Keşke Zamanım Olsaydı",
+     "Keşke - Sessiz Kitap",
      "Keşke - Sessiz Kitap",
      "Bir K&#246;y Enstit&#252;s&#252; - Keşke",
-     "Keşke Bir &#214;p&#252;p Koklasaydım",
-     "Keşke T&#252;m Sevdiklerim De Okusa Dediğiniz Kitap"
+     "Bir K&#246;y Enstit&#252;s&#252; - Keşke"
     ],
     "imgs": 95,
     "raw": [
      "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001792450001-1.jpg\" height=\"194px\" alt=\"Keşke Zamanım Olsaydı\" />",
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0002020100001-1.jpg\" height=\"194px\" alt=\"Nietzsche Bir Denizgergedanı Olsaydı\" />",
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0000000640851-1.jpg\" height=\"194px\" alt=\"Eğer Bu Bir Film Olsaydı\" />"
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001792450001-1.jpg\" height=\"194px\" alt=\"Keşke Zamanım Olsaydı\" />",
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0002020100001-1.jpg\" height=\"194px\" alt=\"Nietzsche Bir Denizgergedanı Olsaydı\" />"
     ]
    }
   ]
