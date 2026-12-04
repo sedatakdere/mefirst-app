@@ -1310,6 +1310,7 @@
 },
 "t20261205-cyrano-mersin": {},
 "t20261205-dogu-demirkol-sakarya": {},
+"t20261205-doktor-bana-bir-care-erzurum": {},
 "t20261205-donusum-kahramanmaras": {},
 "t20261205-elsa-kis-masali-ankara": {},
 "t20261205-emreaydin-izmir": {},
@@ -1328,12 +1329,16 @@
 "t20261205-tartuffe-manisa": {},
 "t20261206-alevli-gunler-rize": {},
 "t20261206-delikburunlular-erzurum": {},
+"t20261206-findikkiran-sehir-tiyatr-istanbul": {},
 "t20261206-icimizdeki-seytan-isparta": {},
 "t20261206-isaculun-izmir": {},
 "t20261206-jazz-for-kids-ankara": {},
 "t20261206-kanavice-duzce": {},
 "t20261206-kucuk-prens": {},
+"t20261206-kuromi-melody-ve-sonic-o-yalova": {},
 "t20261206-ne-prosto-bursa": {},
+"t20261206-siradan-kasabasi-trabzon-trabzon": {},
+"t20261207-bayanlar-baylar-dario-mo-istanbul": {},
 "t20261207-donusum-antep": {},
 "t20261207-kadimdenkudume-ankara": {},
 "t20261207-kuyucakli-yusuf": {},
@@ -1341,10 +1346,14 @@
 "t20261207-sebiarus-konya": {},
 "t20261207-soytarilar": {},
 "t20261207-teoman": {},
+"t20261208-agir-roman-adana-dt-adana": {
+"mekan": "Ramazanoğlu Kültür Merkezi, Türkiye'nin Adana kentinde bulunan bir kültür merkezidir."
+},
 "t20261208-aleksandrov-ankara": {
 "mekan": "Congresium Ankara veya eski adıyla ATO Congresium; Türkiye'nin başkenti Ankara'da bulunan çok amaçlı bir kongre ve gösteri salonu kompleksidir."
 },
 "t20261208-bana-normal-fade": {},
+"t20261208-befo-leticia-moreno-hare-ankara": {},
 "t20261208-bir-tango-hikayesi-ankara": {},
 "t20261208-evgeny-grinko": {
 "sanatci": "Evgeny Grinko ya da Yevgeni Grinko, Rus müzisyen, piyanist ve davulcu.",
@@ -1352,6 +1361,8 @@
 },
 "t20261208-keldiva-antep": {},
 "t20261208-sonersarikabadayi-izmir": {},
+"t20261208-toz-istanbul": {},
+"t20261208-zafer-algoz-loading-kirsehir": {},
 "t20261209-akin-aslan-fade": {},
 "t20261209-frankenstein-ankara": {},
 "t20261209-hisseli-harikalar-ankara": {},
@@ -1367,6 +1378,7 @@
 "t20261210-donusum-batman": {},
 "t20261210-edusa": {},
 "t20261210-gun-eksilmesin-ankara": {},
+"t20261210-ibis-in-ruyasi-van-dt-van": {},
 "t20261210-kardesturkuler-izmir": {},
 "t20261210-kaspar-bursa": {
 "mekan": "Bursa Devlet Tiyatrosu, Bursa'da 1957'den bu yana Devlet Tiyatroları Genel Müdürlüğü'ne bağlı olarak faaliyetlerini sürdüren yerleşik bölge tiyatrosu."
@@ -1383,6 +1395,7 @@
 "t20261210-saintlevant": {
 "mekan": "Volkswagen Arena, Almanya'nın VfL Wolfsburg takımının iç saha maçlarını oynadığı stadyumdur."
 },
+"t20261210-sark-discisi-sivas-dt-sivas": {},
 "t20261210-sessizlik-kayittayiz-trabzon": {},
 "t20261210-tosca-izmir": {
 "mekan": "İzmir Devlet Opera ve Balesi, Türkiye'de Devlet Opera ve Balesi Genel Müdürlüğü'ne bağlı olarak faaliyet gösteren altı opera-bale müdürlüğünden biridir."
@@ -1390,6 +1403,7 @@
 "t20261210-yalancinin-mumu-erzurum": {},
 "t20261211-amadeus-bursa": {},
 "t20261211-bulasikcilar-istanbul": {},
+"t20261211-cem-isciler-acik-konusuy-adana": {},
 "t20261211-cemerdost-malatya": {},
 "t20261211-csosostakovic-ankara": {},
 "t20261211-dogu-demirkol-bursa": {},
@@ -1404,12 +1418,16 @@
 "t20261211-liszt-lied-ankara": {},
 "t20261211-nevzat-can-unsal-fade": {},
 "t20261211-olun-bizi-ayirana-dek-ankara": {},
+"t20261211-pamira-ve-agustos-bocegi-izmir": {},
 "t20261211-taha-ercoskun-fade": {},
 "t20261211-teoman-trabzon": {},
 "t20261211-yalin": {
 "mekan": "Volkswagen Arena, Almanya'nın VfL Wolfsburg takımının iç saha maçlarını oynadığı stadyumdur."
 },
+"t20261211-yildiz-tilbe-istanbul": {},
+"t20261212-aycey-grand-illusion-sho-kastamonu": {},
 "t20261212-bikarisik-dogaclama-fade": {},
+"t20261212-bir-idam-mahkumunun-son-aksaray": {},
 "t20261212-bremen-giresun": {},
 "t20261212-buyuk-afrika-sirki-erzincan": {},
 "t20261212-chromas": {},
@@ -1418,9 +1436,11 @@
 "t20261212-hijyenik-asklar-erzincan": {},
 "t20261212-hologramsirki-antep": {},
 "t20261212-huysuz-palyaco-ve-sihirb": {},
+"t20261212-keloglan-meyveler-ulkesi-malatya": {},
 "t20261212-kirac-mersin": {},
 "t20261212-konken-trabzon": {},
 "t20261212-ogun-sanlisoy-konya": {},
+"t20261212-queen-for-strings-istanbul": {},
 "t20261212-soner-arica-kayseri": {},
 "t20261212-televizyon-cumhuriyeti-tekirdag": {},
 "t20261212-uc-kadin-kavanoz-kul-elazig": {},
@@ -1435,11 +1455,13 @@
 "t20261213-marilyn-monroe-bursa": {},
 "t20261213-masa-koca-ayi-izmir": {},
 "t20261213-morkomedyen-stand-up": {},
+"t20261213-murat-boz-istanbul": {},
 "t20261213-oz-buyucusu-adana": {
 "mekan": "Adana Büyükşehir Belediyesi Tiyatro Salonu, Türkiye'nin Adana kentinde bulunan bir tiyatro merkezidir."
 },
 "t20261213-plastik-asklar-balikesir": {},
 "t20261213-soner-sarikabadayi-diyarbakir": {},
+"t20261213-super-patiler-aksaray": {},
 "t20261214-ask-listesi-bolu": {},
 "t20261214-benmiyapmisim-antep": {},
 "t20261214-ilker-ayrik-istanbul": {},
@@ -1464,7 +1486,9 @@
 "t20261215-nizamulmulk": {},
 "t20261215-ozgur-turhan-eskisehir": {},
 "t20261215-saticinin-olumu": {},
+"t20261215-saticinin-olumu-istanbul": {},
 "t20261215-sefiller-ordu": {},
+"t20261215-yeni-turku-konseri-artvin": {},
 "t20261216-ali-congun-kahramanmaras": {},
 "t20261216-emre-fel": {},
 "t20261216-erkek-akli-isparta": {},
@@ -1472,10 +1496,12 @@
 "t20261216-kurtulus-kus-mest-of-ara": {},
 "t20261216-lumera-sezen-aksu-antalya": {},
 "t20261216-morkomedyen-stand-up": {},
+"t20261216-musti-kusti-stand-up-yen-yalova": {},
 "t20261216-ozlemkosif-izmir": {},
 "t20261216-piyango-fade": {},
 "t20261216-plastik-asklar-zonguldak": {},
 "t20261216-triggerfinger-izmir": {},
+"t20261217-beyaz-sivas-dt-sivas": {},
 "t20261217-evgeny-grinko": {
 "sanatci": "Evgeny Grinko ya da Yevgeni Grinko, Rus müzisyen, piyanist ve davulcu.",
 "wp": "tr:Evgeny Grinko"
@@ -1484,8 +1510,11 @@
 "sanatci": "Evgeny Grinko ya da Yevgeni Grinko, Rus müzisyen, piyanist ve davulcu.",
 "wp": "tr:Evgeny Grinko"
 },
+"t20261217-faust-idob-istanbul": {},
 "t20261217-findikkiran-adob-ankara": {},
+"t20261217-karar-van-dt-van": {},
 "t20261217-koma-amed-sanliurfa": {},
+"t20261217-kurk-mantolu-madonna-aksaray": {},
 "t20261217-mahser-i-cumbus": {},
 "t20261217-nazim": {},
 "t20261217-on-ikinci-gece": {},
@@ -1495,6 +1524,7 @@
 "t20261218-anadolu-atesi-mugla": {},
 "t20261218-antalya-dso-bruckner": {},
 "t20261218-ayi-bolu": {},
+"t20261218-bozkir-payidar-muhtar-hatay": {},
 "t20261218-cemadrian-ankara": {},
 "t20261218-csobrahms-ankara": {},
 "t20261218-feridun-duzagac": {},
@@ -1510,6 +1540,7 @@
 "t20261218-kurk-mantolu-madonna": {},
 "t20261218-lumera-trio-sezen-aksu-s": {},
 "t20261218-mahser-i-cumbus": {},
+"t20261218-ozlem-kosif-hayatim-yanl-yalova": {},
 "t20261218-palto": {},
 "t20261218-seksendort-sivas": {},
 "t20261218-selami-sahin": {},
@@ -1544,15 +1575,19 @@
 "mekan": "İzmir Devlet Opera ve Balesi, Türkiye'de Devlet Opera ve Balesi Genel Müdürlüğü'ne bağlı olarak faaliyet gösteren altı opera-bale müdürlüğünden biridir."
 },
 "t20261219-yeni-turku": {},
+"t20261220-amadeus-veda-sezonu-istanbul": {},
 "t20261220-cem-adrian": {},
 "t20261220-cem-eren-ozturk-erte-fade": {},
 "t20261220-dertli-divani-gulcihan-k": {},
 "t20261220-dogu-demirkol-konya": {},
 "t20261220-emrecan-odabas-fade": {},
+"t20261220-ezop-masallari-istanbul": {},
+"t20261220-findikkiran-muzikali-istanbul": {},
 "t20261220-georgia-nutcracker-ankara": {
 "mekan": "Congresium Ankara veya eski adıyla ATO Congresium; Türkiye'nin başkenti Ankara'da bulunan çok amaçlı bir kongre ve gösteri salonu kompleksidir."
 },
 "t20261220-gokhan-turkmen-elazig": {},
+"t20261220-guldur-guldur-show-istanbul": {},
 "t20261220-hamlet-elazig": {},
 "t20261220-hijyenikasklar-antep": {},
 "t20261220-huysuz-palyaco-ve-sihirb": {},
@@ -1574,14 +1609,20 @@
 "t20261222-komsum-iii-vlad-fade": {},
 "t20261222-tom-dick-harry-hatay": {},
 "t20261223-faust-zonguldak": {},
+"t20261223-fosforlu-cevriye-istanbul": {
+"mekan": "Harbiye Muhsin Ertuğurul Sahnesi İstanbul, Harbiye'de yerleşik olan İstanbul Şehir Tiyatroları'nın sahnelerinden biri."
+},
 "t20261223-gokhan-ozen": {},
 "t20261223-himiko-trio-bursa": {},
 "t20261223-ozgur-turhan-duzce": {},
 "t20261223-pinokyo-samsun-dob": {},
 "t20261223-sahane-pazar-sahnede": {},
 "t20261223-sevgili-arsiz-olum-dirmi": {},
+"t20261224-berlin-berlin-duvarin-go-sivas": {},
 "t20261224-etekler-ve-pantolonlar": {},
+"t20261224-figaro-nun-dugunu-izdob-izmir": {},
 "t20261224-haybeden-gercekustu-ask": {},
+"t20261224-julius-caesar-trabzon-dt-trabzon": {},
 "t20261224-karar": {},
 "t20261224-kerbela-elazig": {},
 "t20261224-kuyucakli-yusuf": {},
@@ -1595,21 +1636,26 @@
 "mekan": "Volkswagen Arena, Almanya'nın VfL Wolfsburg takımının iç saha maçlarını oynadığı stadyumdur."
 },
 "t20261224-sefiller": {},
+"t20261224-the-nutcracker-findikkir-istanbul": {},
+"t20261225-dogu-demirkol-stand-up-mardin": {},
 "t20261225-emir-can-igrek": {},
 "t20261225-emre-fel": {},
 "t20261225-evin-dulek": {},
 "t20261225-harry-s-magic-symphony": {},
+"t20261225-idso-yeni-yil-esintileri-izmir": {},
 "t20261225-kalben-yeni-yil-konseri": {},
 "t20261225-kerimcan-durmaz": {},
 "t20261225-lumera-amasya": {},
 "t20261225-morkomedyen-bartin": {},
 "t20261225-nurettin-rencber": {},
+"t20261225-romeo-juliet-malatya": {},
 "t20261225-selami-sahin": {},
 "t20261225-uclu-standup-fade": {},
 "t20261226-buyuk-afrika-sirki-burdur": {},
 "t20261226-cem-adrian": {},
 "t20261226-ersay-uner": {},
 "t20261226-gaye-su-akyol": {},
+"t20261226-haybeden-gercekustu-ask-erzurum": {},
 "t20261226-kari-koca-isleri-osmaniye": {},
 "t20261226-levent-yuksel": {},
 "t20261226-nilgun-belgun-ask-ve-kom": {},
@@ -1619,6 +1665,10 @@
 },
 "t20261226-yilbasi-konseri-antalya": {},
 "t20261227-cok-guzel-hareketler-sanliurfa": {},
+"t20261227-fatih-erkoc-kerem-gorsev-izmir": {
+"sanatci": "Mehmet Fatih Erkoç, Türk müzisyen.",
+"wp": "tr:Fatih Erkoç"
+},
 "t20261227-fazli-polat-bursa": {},
 "t20261227-gilgamis-destani-fade": {},
 "t20261227-hansel-gretel-corum": {
@@ -1626,9 +1676,14 @@
 },
 "t20261227-huysuz-palyaco-bolu": {},
 "t20261227-iki-sehrin-hikayesi": {},
+"t20261227-ketcapli-spagetti-istanbul": {
+"mekan": "Kağıthane Sadabad Sahnesi, İstanbul'un Kâğıthane ilçesinde yerleşik olan İstanbul Şehir Tiyatroları'nın sahnelerinden biri."
+},
 "t20261227-nilgun-belgun-ask-ve-kom": {},
 "t20261228-bir-idam-mahkumu-bartin": {},
+"t20261228-luz-casal-izmir": {},
 "t20261228-uyarlariz-bir-seyler-fade": {},
+"t20261229-izdob-yeni-yil-konseri-izmir": {},
 "t20261229-oguz-pasaoglu-fade": {},
 "t20261229-yeni-yil-konseri-mersin": {},
 "t20261231-aycin-asan-yilbasi": {},
@@ -2479,6 +2534,22 @@
 "yonetmen": [
 "Caner Alper",
 "Mehmet Binay"
+]
+},
+"wd-Q111598306": {
+"imdb": "tt15676170",
+"konu": "Atatürk, Mehmet Ada Öztekin tarafından yönetilen, Saner Ayar ve Cengiz Çağatay'ın yönetici yapımcılığını yaptığı 2023 çıkışlı Türk tarihî dönem dramasıdır. Başrolünde Aras Bulut İynemli'nin yer aldığı yapımda Mustafa Kemal Atatürk'ün gençlik hayatından bir kesit anlatılmaktadır.\nDisney+ dizisi olarak yayımlanması beklenen proje daha sonra iki filme dönüştürüldü ve ilki Atatürk 1881 - 1919 ismi ile 29 Ekim 2023 tarihinde FOX kanalında gösterildikten sonra 3 Kasım'da Türkiye'de sinemalarda gösterime girdi. Devamı Atatürk II 1881 - 1919 başlığı ile 5 Ocak 2024 tarihinde gösterime girdi.",
+"oyuncu": [
+"Aras Bulut İynemli"
+],
+"tur": [
+"tarih"
+],
+"ulke": [
+"Türkiye"
+],
+"yonetmen": [
+"Mehmet Ada Öztekin"
 ]
 },
 "wd-Q111955137": {
