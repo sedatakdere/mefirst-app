@@ -23321,5 +23321,258 @@ const _h=falHTML;falHTML=function(){const out=_h.apply(this,arguments);try{if(KF
   return res;}catch(e){console.error(e);return out;}};
 }catch(e){console.error(e);}})();
 </script>
+<style>
+/* ===== v2.9 Halkalar + Can dostum ===== */
+.bn-halka{--a:#FFB37A;--b:#8E5BE8;--sh:#6E3FC9}
+.bn-halka .bn-art svg{width:150px;height:84px}
+.bn-halka .hk-dot{position:absolute;right:12px;top:12px;min-width:22px;height:22px;padding:0 6px;border-radius:99px;background:#fff;color:#C2357A;font:800 12px/22px var(--f-body);text-align:center;box-shadow:0 4px 10px rgba(0,0,0,.18)}
+.hk-sh .shs-c{padding:0;height:100dvh;max-height:100dvh;border-radius:0;background:#FBF6FF;color:#2E2442;overflow-y:auto}
+html[data-mf="dusk"] .hk-sh .shs-c{background:#171221;color:#F4ECFF}
+.hk-hero{position:relative;overflow:hidden;padding:calc(env(safe-area-inset-top,0px) + 14px) 18px 22px;color:#fff;background:radial-gradient(90% 80% at 100% 0,rgba(255,196,140,.7),transparent 60%),radial-gradient(80% 90% at 0 100%,rgba(255,120,170,.55),transparent 60%),linear-gradient(140deg,#6E3FC9,#B64FB6 55%,#F07B6E);border-radius:0 0 30px 30px}
+.hk-top{display:flex;justify-content:space-between;align-items:center}
+.hk-x{width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.22);color:#fff;display:grid;place-items:center;font-size:20px;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.hk-x svg{width:22px;height:22px}
+.hk-hero h2{margin:10px 0 2px;font-family:var(--f-display);font-weight:400;font-size:38px;line-height:1.05}
+.hk-hero p{margin:0;font-size:14.5px;opacity:.92}
+.hk-art{position:absolute;right:-8px;bottom:-6px;width:190px;height:120px;opacity:.95;pointer-events:none}
+.hk-art .hk-o{transform-origin:95px 62px;animation:hkSpin 38s linear infinite}
+@keyframes hkSpin{to{transform:rotate(360deg)}}
+.hk-body{padding:16px 16px calc(env(safe-area-inset-bottom,0px) + 28px)}
+.hk-sec{margin:18px 2px 10px;font:800 11.5px/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:#8A6FB0}
+html[data-mf="dusk"] .hk-sec{color:#B9A3DA}
+.hk-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hk-card{position:relative;text-align:left;border:0;cursor:pointer;font:inherit;color:#2E2442;padding:14px 13px 12px;border-radius:22px;background:#fff;box-shadow:0 10px 24px -18px rgba(80,40,140,.6),0 0 0 1px rgba(142,91,232,.1);display:flex;flex-direction:column;gap:6px;min-height:150px;transition:transform .15s}
+.hk-card:active{transform:scale(.97)}
+html[data-mf="dusk"] .hk-card{background:#231B31;color:#F4ECFF;box-shadow:0 0 0 1px rgba(255,255,255,.08)}
+.hk-card b{font-size:16px;line-height:1.2}
+.hk-card small{font-size:12.5px;line-height:1.35;color:#76698C}
+html[data-mf="dusk"] .hk-card small{color:#BFB0D6}
+.hk-card .hk-ft{margin-top:auto;display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:#6E3FC9}
+html[data-mf="dusk"] .hk-card .hk-ft{color:#CDB5FF}
+.hk-ic{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,var(--a),var(--b));box-shadow:0 8px 16px -8px var(--b)}
+.hk-ic svg{width:26px;height:26px;stroke-width:2}
+.hk-ic.big{width:84px;height:84px;border-radius:28px}.hk-ic.big svg{width:46px;height:46px}
+.hk-card.in{box-shadow:0 0 0 2px var(--b),0 10px 24px -16px var(--b)}
+.hk-un{position:absolute;right:10px;top:10px;min-width:22px;height:22px;padding:0 6px;border-radius:99px;background:#E0457F;color:#fff;font:800 12px/22px var(--f-body);text-align:center}
+.hk-chip{position:absolute;right:10px;top:12px;font-size:10px;font-weight:800;letter-spacing:.04em;padding:3px 8px;border-radius:99px;background:#FFE3EE;color:#B5306A}
+html[data-mf="dusk"] .hk-chip{background:rgba(255,158,196,.16);color:#FFB3CF}
+.hk-last{font-size:12.5px;color:#5A4A72;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html[data-mf="dusk"] .hk-last{color:#D9CBEE}
+.hk-note{margin:18px 4px 0;font-size:12.5px;line-height:1.5;color:#8A7FA0;text-align:center}
+.hk-soon{margin:14px 0 0;padding:12px 14px;border-radius:16px;background:#FFF1D9;color:#7A4A12;font-size:13.5px;line-height:1.45}
+/* oda */
+.hk-room{align-items:stretch}
+.hk-room .shs-c{height:100dvh;max-height:100dvh;border-radius:0;padding:0;display:flex;flex-direction:column}.hk-room .shs-grab{display:none}
+.hk-room .sf-chat{flex:1 1 auto;min-height:0;}
+.hk-room #hr-snd{background:linear-gradient(135deg,#8E5BE8,#C04FB0);color:#fff}
+.hk-room .sf-chat{background:linear-gradient(180deg,#FBF6FF,#F3EAFE)}
+html[data-mf="dusk"] .hk-room .sf-chat{background:linear-gradient(180deg,#1B1526,#151020)}
+.hk-room .sf-chh{background:rgba(255,255,255,.85);border-bottom:1px solid rgba(142,91,232,.15)}
+html[data-mf="dusk"] .hk-room .sf-chh{background:rgba(35,27,49,.92);border-color:rgba(255,255,255,.08)}
+.hk-room .sf-chw{display:flex;align-items:center;gap:10px;flex:1;min-width:0;color:inherit}
+.hk-room .sf-chw .hk-ic{width:40px;height:40px;border-radius:13px}.hk-room .sf-chw .hk-ic svg{width:22px;height:22px}
+.hk-room .sf-chw b{display:block;font-size:16px}.hk-room .sf-chw small{display:block;font-size:12px;color:#7E6F96}
+html[data-mf="dusk"] .hk-room .sf-chw small{color:#BFB0D6}
+.hk-mem{display:flex;align-items:center;gap:0;padding:8px 14px;overflow-x:auto;scrollbar-width:none}
+.hk-mem::-webkit-scrollbar{display:none}
+.hk-mem .sf-av{width:30px;height:30px;margin-right:-6px;border:2px solid #fff;flex:none;font-size:12px}
+.hk-mem em{font-style:normal;font-size:12px;font-weight:700;margin-left:14px;color:#7E6F96;white-space:nowrap}
+.hk-pre{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:26px 22px}
+.hk-pre h3{margin:6px 0 0;font-family:var(--f-display);font-weight:400;font-size:28px}
+.hk-pre p{margin:0;font-size:14.5px;line-height:1.5;color:#5E5276;max-width:300px}
+html[data-mf="dusk"] .hk-pre p{color:#D3C6E8}
+.hk-join{margin-top:8px;border:0;border-radius:99px;padding:15px 28px;font:800 16px var(--f-body);color:#fff;background:linear-gradient(135deg,var(--a),var(--b));box-shadow:0 12px 24px -12px var(--b);cursor:pointer}
+.hk-join:disabled{opacity:.6}
+.hk-rules{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:8px;text-align:left;font-size:13px;color:#5E5276}
+html[data-mf="dusk"] .hk-rules{color:#D3C6E8}
+.hk-rules li{display:flex;gap:8px;align-items:flex-start}.hk-rules svg{width:18px;height:18px;flex:none;color:#8E5BE8;margin-top:1px}
+.hk-room .sf-b.me{background:linear-gradient(135deg,#8E5BE8,#C04FB0);color:#fff}
+.hk-room .sf-b.ot{background:#fff;color:#2E2442}
+html[data-mf="dusk"] .hk-room .sf-b.ot{background:#2A2138;color:#F4ECFF}
+.hk-room .yb-n{display:block;font-style:normal;font-size:12px;font-weight:800;color:#8E5BE8;margin-bottom:2px}
+.hk-room .sf-b.ot{cursor:pointer}
+.hk-menu .shs-c{padding:14px 16px calc(env(safe-area-inset-bottom,0px) + 16px)}
+.hk-menu button.hk-mi{display:flex;width:100%;align-items:center;gap:10px;border:0;background:none;font:700 15.5px var(--f-body);color:inherit;padding:14px 6px;border-bottom:1px solid rgba(0,0,0,.06);cursor:pointer;text-align:left}
+.hk-menu button.hk-mi svg{width:20px;height:20px}
+.hk-menu button.hk-mi.red{color:#C2354F}
+.hk-menu .hk-q{margin:2px 6px 8px;padding:10px 12px;border-radius:12px;background:rgba(142,91,232,.08);font-size:14px;line-height:1.4}
+.hk-cins{display:flex;gap:8px;justify-content:center;margin-top:4px}
+.hk-cins button{border:1.5px solid rgba(142,91,232,.35);background:transparent;color:inherit;border-radius:99px;padding:10px 16px;font:700 14px var(--f-body);cursor:pointer}
+/* Can dostum: bağ seçimi */
+.bd-seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 4px}
+.bd-seg button{border:1.5px solid rgba(224,69,127,.25);background:rgba(255,255,255,.6);border-radius:16px;padding:10px 10px 9px;font:inherit;color:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.bd-seg button b{font-size:15px}.bd-seg button small{font-size:11.5px;opacity:.75;line-height:1.3}
+.bd-seg button[aria-pressed="true"]{border-color:#E0457F;background:linear-gradient(135deg,#FFE3EE,#FFF1E6);box-shadow:0 6px 14px -10px #E0457F}
+html[data-mf="dusk"] .bd-seg button{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.14)}
+html[data-mf="dusk"] .bd-seg button[aria-pressed="true"]{background:rgba(224,69,127,.18);border-color:#FF8AB5}
+.bd-row{display:flex;align-items:center;justify-content:center;gap:6px;margin:10px 0 0;font-size:12.5px;opacity:.85}
+.bd-row button{border:0;background:rgba(224,69,127,.1);color:inherit;border-radius:99px;padding:5px 11px;font:700 12px var(--f-body);cursor:pointer}
+.bd-row button[aria-pressed="true"]{background:#E0457F;color:#fff}
+.hk-cta{display:flex;align-items:center;gap:12px;width:100%;margin:14px 0 0;border:0;border-radius:20px;padding:14px;text-align:left;cursor:pointer;color:#fff;font:inherit;background:linear-gradient(135deg,#6E3FC9,#C04FB0 60%,#F07B6E);box-shadow:0 12px 24px -16px #6E3FC9}
+.hk-cta b{display:block;font-size:15.5px}.hk-cta small{display:block;font-size:12.5px;opacity:.9}
+.hk-cta .hk-ic{background:rgba(255,255,255,.2);box-shadow:none;flex:none}
+</style>
+<script>
+/* ===== v2.9: Halkalar (ilgi halkaları) ===== */
+Object.assign(YI,{
+ paw:'<ellipse cx="12" cy="15.5" rx="4.2" ry="3.6"/><circle cx="6.2" cy="10.2" r="1.9"/><circle cx="9.6" cy="6.6" r="1.9"/><circle cx="14.4" cy="6.6" r="1.9"/><circle cx="17.8" cy="10.2" r="1.9"/>',
+ ring:'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="3.5" r="2" fill="currentColor"/><circle cx="19.4" cy="16.2" r="2" fill="currentColor"/><circle cx="4.6" cy="16.2" r="2" fill="currentColor"/>',
+ film:'<rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M3.5 9h17M3.5 15h17M8 5v4M12 5v4M16 5v4M8 15v4M12 15v4M16 15v4"/>',
+ friends:'<circle cx="8.5" cy="8" r="3"/><circle cx="16" cy="9" r="2.5"/><path d="M3 19c.6-3.4 2.8-5.2 5.5-5.2s4.9 1.8 5.5 5.2M14 14.2c2.6-.4 5.2 1 6 4.8"/>',
+ dots:'<circle cx="5" cy="12" r="1.6" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><circle cx="19" cy="12" r="1.6" fill="currentColor"/>',
+ trash:'<path d="M4.5 7h15M9.5 7V4.8h5V7M6.5 7l1 12.2h9l1-12.2"/>',
+ out:'<path d="M14 4.5h4.5v15H14M10 8l-4 4 4 4M6 12h9"/>',
+ check:'<path d="M5 12.5l4.5 4.5L19 7.5"/>'
+});
+const HALKA=[
+ ["kitap","Kitap kulübü","Ne okuyorsun, ne öneriyorsun?","book","#F7A86B","#D9573E",0,["Şu an ne okuyorsunuz?","Bu ay ne okusak?","Son bitirdiğim kitap…"]],
+ ["kosu","Sabah koşucuları","Erken kalkanların neşesi","run","#FFC861","#F0733A",0,["Bugün kaç km?","Hafta sonu koşu var mı?","Günaydın koşucular!"]],
+ ["pati","Pati sahipleri","Mama, oyun, veteriner sohbeti","paw","#7FD3B8","#2A9D8F",0,["Benimki bugün…","Mama önerisi lazım","Pati fotoğrafı sırası!"]],
+ ["film","Film gecesi","Bu akşam ne izlesek?","film","#9EA8FF","#5A4FCF",0,["Bu akşam ne izlesek?","Az önce bitirdim…","Vizyonda ne var?"]],
+ ["doga","Doğa yürüyüşü","Patika, kamp, temiz hava","leaf","#A6DD7A","#3E9A4E",0,["Bu hafta nereye?","Güzel bir rota buldum","Kamp önerisi?"]],
+ ["mutfak","Mutfak sırları","Tarif, püf noktası, sofra","bowl","#FFB59A","#E05A5A",0,["Bugün ne pişirsem?","Pratik bir tarif lazım","Denedim, harika oldu"]],
+ ["yildiz","Yıldız tozu","Burç, fal, ay döngüsü","stars","#C9A6FF","#7A3FC9",0,["Bugün ay nerede?","Kimin burcu ne?","Falımda kuş çıktı!"]],
+ ["foto","Fotoğraf yürüyüşü","Gördüğünü paylaş, birlikte çek","camera","#8FD0F2","#2F7FC0",0,["Bugünün karesi","Işık çok güzeldi","Hangi telefon?"]],
+ ["anne","Anneler kahvesi","Çocuklar, okul, biraz da biz","coffee","#FFB3C9","#C2457A",1,["Bizimki bugün…","Okul önerisi?","Biraz nefes molası"]],
+ ["kizkiza","Kız kıza","Dertleş, gül, birbirine destek ol","heart","#FF9EC4","#B5306A",1,["Kızlar, bir fikir lazım","Bugün kendime iyi baktım","Günün en güzel anı?"]]];
+const HK={list:{},at:0,chat:null,poll:null,badge:0,missing:false};
+const hkDef=id=>HALKA.find(h=>h[0]===id);
+const hkIc=(d,cls)=>`<span class="hk-ic ${cls||""}" style="--a:${d[4]};--b:${d[5]}">${ySvg(d[3])}</span>`;
+const HK_E={yavas:"Biraz yavaşla; kısa bir süre sonra tekrar dene.","halkada degilsin":"Yazmak için önce halkaya katıl.","kadinlara ozel":"Bu halka kadınlara özel.","cok halka":"En fazla 10 halkada olabilirsin.",kisitli:"Hesabın kısıtlandı. Bir yanlışlık olduğunu düşünüyorsan Fikrini söyle'den bize yaz.","mesaj bos":"Önce bir şey yaz","giris yok":"Bağlanamadım; internetini kontrol et.",net:"Bağlanamadım; internetini kontrol et.",offline:"İnternet bağlantın yok gibi.",auth:"Bağlanamadım; tekrar dener misin?"};
+function hkErr(e){e=String(e||"");if(/PGRST202|Could not find|http 404/.test(e))return "Halkalar çok yakında açılıyor.";for(const k in HK_E)if(e.includes(k))return HK_E[k];return "Bir sorun çıktı, tekrar dener misin?";}
+async function hkRpc(fn,a){const r=await sfRpc(fn,a);if(r&&r.err&&(r.code===404||/PGRST202|Could not find/.test(r.err)))HK.missing=true;else if(r&&!r.err)HK.missing=false;return r;}
+function hkOk(){try{return localStorage.getItem("mf-hk-ok")==="1"&&sbPublic()&&sbPublic().ok;}catch(e){return false;}}
+function hkCins(){return ((st.prof||{}).cins)||"";}
+const HK_RULES=()=>`<ul class="hk-rules"><li>${ySvg("heart")}<span><b>Nazik ol.</b> Burada herkes keyif için.</span></li><li>${ySvg("lock")}<span><b>Telefon ve adresini paylaşma.</b> Tanışmak istersen önce halkada konuşun.</span></li><li>${ySvg("flag")}<span><b>Rahatsız olursan</b> mesaja dokun; şikâyet et ya da engelle. 3 şikâyet alan mesaj kalkar.</span></li><li>${ySvg("age")}<span><b>Halkalar 18 yaş ve üstü içindir.</b></span></li></ul>`;
+function hkGate(){if(hkOk())return Promise.resolve(true);return new Promise(res=>{const P=sbPublic();const m=document.createElement("div");m.className="sbm ygate";const nm=(P&&P.name)||((st.name||(st.prof&&st.prof.name)||"").split(" ")[0]);
+ m.innerHTML=`<div class="sbm-c"><h3>Halkalara hoş geldin</h3><p>Halka sohbetlerinde bu adla görüneceksin.</p>
+  <div class="av">${PH.me?`<img src="${PH.me}" alt="">`:`<span class="yg-av">${ySvg("friends")}</span>`}<input type="text" id="hg-n" maxlength="20" value="${esc(nm||"")}" placeholder="Adın ya da takma adın"></div>
+  ${PH.me&&!(P&&P.ok)?`<label class="ck"><input type="checkbox" id="hg-ph" checked> Profil fotoğrafım görünsün</label>`:""}${HK_RULES()}
+  <button type="button" class="go" id="hg-go">Kurallara uyuyorum, katılalım</button><button type="button" class="no" id="hg-no">Şimdi değil</button></div>`;
+ document.body.appendChild(m);const cl=v=>{m.remove();res(v);};m.querySelector("#hg-no").onclick=()=>cl(false);
+ m.querySelector("#hg-go").onclick=async()=>{const n=(m.querySelector("#hg-n").value||"").trim();if(!n){m.querySelector("#hg-n").focus();return;}const b=m.querySelector("#hg-go");b.textContent="Bağlanıyorum…";b.disabled=true;
+  const S=await sbAuth();if(!S){b.textContent="Bağlanamadım; internetini kontrol et";b.disabled=false;return;}
+  if(!(P&&P.ok&&P.name===n)){const ph=m.querySelector("#hg-ph");const useP=ph?ph.checked:!!(P&&P.photo);const av=useP?await sbAvatar():undefined;const body={id:S.uid,name:n};if(av!==undefined)body.avatar=av;
+   const r=await sbReq("POST","profiles?on_conflict=id",body,"resolution=merge-duplicates,return=minimal");if(r===null){b.textContent="Bir sorun çıktı, tekrar dener misin?";b.disabled=false;return;}
+   try{localStorage.setItem("mf-sbp",JSON.stringify({ok:1,name:n,photo:useP}));}catch(e){}}
+  try{localStorage.setItem("mf-hk-ok","1");}catch(e){}cl(true);};});}
+
+async function hkLoad(){if(!sbSess()&&!hkOk())return;const r=await hkRpc("halka_list",{});if(r.data){HK.list=r.data;HK.at=Date.now();HK.badge=Object.values(r.data).reduce((a,x)=>a+(x&&x.unread||0),0);hkBadgeUI();}return r;}
+async function hkBadgePull(){if(!hkOk()||navigator.onLine===false||HK.missing)return;const r=await hkRpc("halka_badge",{});if(r.data){HK.badge=r.data.unread|0;hkBadgeUI();}}
+function hkBadgeUI(){const t=document.querySelector("#bento .bn-halka");if(!t)return;let d=t.querySelector(".hk-dot");if(!HK.badge){if(d)d.remove();return;}if(!d){d=document.createElement("span");d.className="hk-dot";t.appendChild(d);}d.textContent=HK.badge>99?"99+":HK.badge;}
+
+function hkCard(d){const L=HK.list[d[0]]||{};const n=L.n|0;const ft=L.in?`${ySvg("check")}Halkadasın · ${n} kişi`:n?`${n} kişi sohbette`:"İlk sen katıl";
+ const last=L.in&&L.last?`<span class="hk-last">${L.last.sys?esc(hkSys(L.last.body,L.last.name)):`${L.last.mine?"Sen":esc((L.last.name||"").split(" ")[0])}: ${esc(L.last.body)}`}</span>`:"";
+ return `<button type="button" class="hk-card${L.in?" in":""}" data-hk="${d[0]}" style="--a:${d[4]};--b:${d[5]}">${hkIc(d)}${L.unread?`<span class="hk-un">${L.unread}</span>`:d[6]?`<span class="hk-chip">KADINLARA</span>`:""}<b>${d[1]}</b><small>${d[2]}</small>${last}<span class="hk-ft">${ft}</span></button>`;}
+function hkSys(b,name){const n=(name||"").split(" ")[0]||"Biri";return ({katildi:`${n} halkaya katıldı`,ayrildi:`${n} halkadan ayrıldı`})[b]||b;}
+const HK_ART=`<svg class="hk-art" viewBox="0 0 190 120" aria-hidden="true"><defs><radialGradient id="hkg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF4D6"/><stop offset="1" stop-color="#FFF4D6" stop-opacity="0"/></radialGradient></defs><circle cx="95" cy="62" r="46" fill="url(#hkg)" opacity=".55"/><g class="hk-o" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="3 6" opacity=".7"><circle cx="95" cy="62" r="44"/></g>
+ <g class="hk-o">${[0,60,120,180,240,300].map((a,i)=>{const r=a*Math.PI/180,x=95+44*Math.cos(r),y=62+44*Math.sin(r);const C=["#FFD27A","#FF9EC4","#9EE6CF","#C9A6FF","#FFB59A","#9FD3FF"][i];return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="11" fill="${C}"/><circle cx="${x.toFixed(1)}" cy="${(y-2.5).toFixed(1)}" r="3.6" fill="#fff" opacity=".9"/><path d="M${(x-6).toFixed(1)} ${(y+6).toFixed(1)}q6-6 12 0" stroke="#fff" stroke-width="2" fill="none" opacity=".9"/>`;}).join("")}</g>
+ <path d="M95 52c-4-6-14-3-12 5 1.5 5 12 11 12 11s10.5-6 12-11c2-8-8-11-12-5z" fill="#fff"/></svg>`;
+async function hkOpen(){const O=ySheet("hksh",`<div class="hk-hero">${HK_ART}<div class="hk-top"><button type="button" class="hk-x" id="hk-x" aria-label="Kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button></div><h2>Halkalar</h2><p>Aynı şeyi sevenlerle sohbet et.</p></div><div class="hk-body" id="hk-b"></div>`,"hk-sh");
+ O.querySelector("#hk-x").onclick=O._close;hkPaint();if(sbSess()||hkOk()){await hkLoad();hkPaint();}}
+function hkPaint(){const B=document.getElementById("hk-b");if(!B)return;const mine=HALKA.filter(d=>(HK.list[d[0]]||{}).in),rest=HALKA.filter(d=>!(HK.list[d[0]]||{}).in);
+ B.innerHTML=`${HK.missing?`<p class="hk-soon">Halkalar çok yakında açılıyor; şimdiden göz atabilirsin.</p>`:""}${mine.length?`<div class="hk-sec">Halkalarım</div><div class="hk-grid">${mine.map(hkCard).join("")}</div>`:""}
+  <div class="hk-sec">${mine.length?"Keşfet":"Sana göre halkalar"}</div><div class="hk-grid">${rest.map(hkCard).join("")}</div>
+  <p class="hk-note">Halkalarda yalnızca grup sohbeti var; kimse sana özelden yazamaz.</p>`;
+ B.querySelectorAll("[data-hk]").forEach(b=>b.onclick=()=>hkRoom(b.dataset.hk));}
+
+/* --- halka odası --- */
+async function hkRoom(id){const d=hkDef(id);if(!d)return;clearInterval(HK.poll);const C=HK.chat={id,last:0,T:null,shown:0};
+ const O=ySheet("hkroom",`<div class="sf-chat" style="--a:${d[4]};--b:${d[5]}"><div class="sf-chh"><button type="button" class="sf-back" id="hr-back" aria-label="Geri">‹</button><div class="sf-chw">${hkIc(d)}<span><b>${d[1]}</b><small id="hr-n">${d[2]}</small></span></div><button type="button" class="sf-more" id="hr-more" aria-label="Seçenekler" hidden>${ySvg("dots")}</button></div>
+  <div class="hk-mem" id="hr-mem"></div><div class="sf-msgs" id="hr-m"><div class="sf-load"><span class="ksh-dots"><i></i><i></i><i></i></span></div></div><div class="sf-chq" id="hr-q"></div>
+  <div class="sf-comp" id="hr-c" hidden><textarea id="hr-tx" rows="1" maxlength="600" placeholder="Halkaya yaz…" enterkeyhint="send"></textarea><button type="button" id="hr-snd" aria-label="Gönder"><span class="no-mi">➤</span></button></div></div>`,"sf-full ychat hk-room");
+ O._onclose=()=>{clearInterval(HK.poll);if(HK.chat===C)HK.chat=null;hkLoad().then(hkPaint);};O.querySelector("#hr-back").onclick=O._close;
+ const tx=O.querySelector("#hr-tx");tx.oninput=()=>{tx.style.height="auto";tx.style.height=Math.min(120,tx.scrollHeight)+"px";};
+ tx.onkeydown=e=>{if(e.key==="Enter"&&!e.shiftKey&&!/Mobi|Android|iPhone/.test(navigator.userAgent)){e.preventDefault();hkSend();}};O.querySelector("#hr-snd").onclick=hkSend;
+ O.querySelector("#hr-more").onclick=()=>hkRoomMenu(d);
+ await hkPull(true);HK.poll=setInterval(()=>{if(document.hidden||HK.chat!==C||!(C.T&&C.T.in))return;hkPull(false);},4000);}
+async function hkPull(first){const C=HK.chat;if(!C)return;const d=hkDef(C.id);let r={data:null};if(sbSess()||hkOk())r=await hkRpc("halka_thread",{p_h:C.id,p_after:first?0:C.last});if(HK.chat!==C)return;
+ const T=r.data||{in:false,n:(HK.list[C.id]||{}).n|0,members:[],msgs:[]};C.T=Object.assign({},T,{msgs:(first||!C.T?[]:C.T.msgs).concat(T.msgs||[])});if(T.msgs&&T.msgs.length)C.last=T.msgs[T.msgs.length-1].id;
+ const n=T.n|0;const nEl=document.getElementById("hr-n");if(nEl)nEl.textContent=n?`${n} kişi`:d[2];
+ const mem=document.getElementById("hr-mem");if(mem)mem.innerHTML=T.members&&T.members.length?T.members.slice(0,12).map(m=>sfAv(m.name,m.avatar)).join("")+`<em>${n>12?`+${n-12} kişi daha`:T.in?"halkadasınız":"halkada"}</em>`:"";
+ document.getElementById("hr-more").hidden=!T.in;document.getElementById("hr-c").hidden=!T.in;
+ const Q=document.getElementById("hr-q");if(first){Q.innerHTML=T.in?d[7].map(t=>`<button type="button">${esc(t)}</button>`).join(""):"";Q.querySelectorAll("button").forEach(b=>b.onclick=()=>{const t=document.getElementById("hr-tx");t.value=b.textContent;t.oninput();t.focus();});}
+ if(!T.in){hkPreview(d,r.err);return;}
+ if(first||(T.msgs&&T.msgs.length))hkMsgs(first);}
+function hkPreview(d,err){const M=document.getElementById("hr-m");if(!M)return;const lock=d[6]&&hkCins()!=="k";
+ M.innerHTML=`<div class="hk-pre" style="--a:${d[4]};--b:${d[5]}">${hkIc(d,"big")}<h3>${d[1]}</h3><p>${d[2]}${/[?.!]$/.test(d[2])?"":"."}${d[6]?" Bu halka kadınlara özel.":""} Katılınca sohbeti görür, yazabilirsin.</p>
+  ${d[6]&&hkCins()===""?`<p><b>Bu halka kadınlara özel.</b></p><div class="hk-cins"><button type="button" data-c="k">Kadınım</button><button type="button" data-c="e">Değilim</button></div>`:lock?`<p><b>Bu halka kadınlara özel.</b> Senin için başka güzel halkalar var.</p>`:`<button type="button" class="hk-join" id="hr-join">Halkaya katıl</button>`}
+  ${HK.missing||(err&&/PGRST202|404/.test(err))?`<p class="hk-soon">Halkalar çok yakında açılıyor.</p>`:""}${HK_RULES()}</div>`;
+ M.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{st.prof=st.prof||{kacin:[]};st.prof.cins=b.dataset.c;save();hkPreview(d,err);});
+ const j=M.querySelector("#hr-join");if(j)j.onclick=async()=>{if(!(await hkGate()))return;j.disabled=true;j.textContent="Katılıyorsun…";const r=await hkRpc("halka_join",{p_h:d[0],p_cins:hkCins()});
+  if(r.err){j.disabled=false;j.textContent="Halkaya katıl";sfToast(hkErr(r.err));return;}try{mfConfetti&&mfConfetti(`${d[1]} halkasına hoş geldin`,[d[4],d[5],"#fff"],`linear-gradient(135deg,${d[4]},${d[5]})`);}catch(e){}
+  (HK.list[d[0]]=HK.list[d[0]]||{}).in=true;HK.chat.last=0;await hkPull(true);};}
+function hkMsgs(first){const C=HK.chat;const T=C.T;const M=document.getElementById("hr-m");if(!M)return;if(first)C.shown=T.msgs.reduce((x,m)=>Math.max(x,m.id),0);const atB=M.scrollHeight-M.scrollTop-M.clientHeight<80;let day="",out="",prev=null;
+ const today=new Date().toLocaleDateString("tr-TR",{day:"numeric",month:"long"});
+ T.msgs.forEach(m=>{const dd=new Date(m.created_at).toLocaleDateString("tr-TR",{day:"numeric",month:"long"});if(dd!==day){day=dd;prev=null;out+=`<div class="sf-day">${dd===today?"Bugün":dd}</div>`;}
+  if(m.sys){prev=null;out+=`<div class="sf-sys">${esc(hkSys(m.body,m.name))}</div>`;return;}
+  const who=!m.mine&&prev!==m.uid;prev=m.mine?null:m.uid;
+  out+=`<div class="sf-b ${m.mine?"me":"ot"} yb${m.id<0||m.id>C.shown?" nw":""}" data-mid="${m.id}">${who?`<em class="yb-n">${esc((m.name||"").split(" ")[0])}</em>`:""}<p>${esc(m.body).replace(/\n/g,"<br>")}</p><small>${sfHM(m.created_at)}</small></div>`;});
+ if(M.dataset.h!==out){M.innerHTML=out||`<p class="sf-hint">Halkaya ilk mesajı sen yaz</p>`;M.dataset.h=out;M.querySelectorAll("[data-mid]").forEach(b=>b.onclick=()=>{const m=T.msgs.find(x=>String(x.id)===b.dataset.mid);if(m&&m.id>0)hkMsgMenu(m);});}
+ C.shown=T.msgs.reduce((x,m)=>Math.max(x,m.id),C.shown);if(first||atB)M.scrollTop=M.scrollHeight;}
+async function hkSend(){const C=HK.chat;if(!C||!C.T)return;const t=document.getElementById("hr-tx");const v=t.value.trim();if(!v)return;
+ if(/(\b0?5\d{2}[\s.-]?\d{3}[\s.-]?\d{2}[\s.-]?\d{2}\b)/.test(v)&&!C.phoneOk){C.phoneOk=1;sfToast("Numaranı herkese açık bir halkada paylaşmak üzeresin. Eminsen tekrar gönder.");return;}
+ const b=document.getElementById("hr-snd");b.disabled=true;const tmp={id:-1,body:v,mine:true,sys:false,created_at:new Date().toISOString()};C.T.msgs.push(tmp);t.value="";t.oninput();hkMsgs(false);
+ const r=await hkRpc("halka_send",{p_h:C.id,p_body:v});b.disabled=false;C.T.msgs=C.T.msgs.filter(m=>m!==tmp);if(r.err){sfToast(hkErr(r.err));t.value=v;hkMsgs(false);return;}await hkPull(false);}
+function hkMsgMenu(m){const nm=esc((m.name||"").split(" ")[0]||"Bu kişi");
+ const O=ySheet("hkm",`<p class="hk-q">${esc(m.body).slice(0,160)}</p>${m.mine?`<button type="button" class="hk-mi red" data-a="del">${ySvg("trash")}Mesajımı sil</button>`:`<button type="button" class="hk-mi" data-a="rep">${ySvg("flag")}Mesajı şikâyet et</button><button type="button" class="hk-mi red" data-a="blk">${ySvg("lock")}${nm} kişisini engelle</button>`}<button type="button" class="hk-mi" data-a="x">Vazgeç</button>`,"hk-menu");
+ O.querySelectorAll("[data-a]").forEach(b=>b.onclick=async()=>{const a=b.dataset.a;if(a==="x"){O._close();return;}
+  if(a==="del"){await hkRpc("halka_del",{p_id:m.id});HK.chat.T.msgs=HK.chat.T.msgs.filter(x=>x.id!==m.id);hkMsgs(false);O._close();return;}
+  if(a==="rep"){const why=prompt("Neden şikâyet ediyorsun? (isteğe bağlı)")||"";await hkRpc("halka_report",{p_id:m.id,p_reason:why});sfToast("Teşekkürler, inceleyeceğiz");O._close();return;}
+  if(a==="blk"){if(!b.dataset.sure){b.dataset.sure=1;b.lastChild.textContent="Emin misin? Mesajlarını artık görmezsin";return;}await hkRpc("sahaf_block",{p_uid:m.uid,p_on:true});sfToast("Engellendi");O._close();HK.chat.T.msgs=HK.chat.T.msgs.filter(x=>x.uid!==m.uid);HK.chat.last=0;hkPull(true);}});}
+function hkRoomMenu(d){const O=ySheet("hkm",`<button type="button" class="hk-mi" data-a="rules">${ySvg("shield")}Halka kuralları</button><button type="button" class="hk-mi red" data-a="out">${ySvg("out")}Halkadan ayrıl</button><button type="button" class="hk-mi" data-a="x">Vazgeç</button>`,"hk-menu");
+ O.querySelectorAll("[data-a]").forEach(b=>b.onclick=async()=>{const a=b.dataset.a;if(a==="x"){O._close();return;}
+  if(a==="rules"){O._close();ySheet("hkm",`<div class="shs-h"><div><small>Halkalar</small><b>Halka kuralları</b></div><button type="button" class="shs-x" aria-label="Kapat">✕</button></div>${HK_RULES()}`,"hk-menu");return;}
+  if(a==="out"){if(!b.dataset.sure){b.dataset.sure=1;b.lastChild.textContent="Emin misin? Dokun, ayrıl";return;}await hkRpc("halka_leave",{p_h:d[0]});(HK.list[d[0]]=HK.list[d[0]]||{}).in=false;O._close();const R=document.getElementById("hkroom");if(R&&R._close)R._close();sfToast(`${d[1]} halkasından ayrıldın`);}});}
+
+/* --- ana sayfa kutusu --- */
+const BN_HALKA=`<svg viewBox="0 0 150 84"><g fill="none" stroke="#fff" stroke-width="1.6" stroke-dasharray="2 5" opacity=".6"><ellipse cx="96" cy="44" rx="40" ry="30"/></g>
+ ${[[56,44,"#FFD27A"],[76,18,"#FF9EC4"],[116,18,"#9EE6CF"],[136,44,"#C9A6FF"],[116,70,"#FFB59A"],[76,70,"#9FD3FF"]].map(([x,y,c])=>`<circle cx="${x}" cy="${y}" r="10" fill="${c}"/><circle cx="${x}" cy="${y-2.4}" r="3.3" fill="#fff"/><path d="M${x-5.5} ${y+5.5}q5.5-5 11 0" stroke="#fff" stroke-width="1.8" fill="none"/>`).join("")}
+ <path d="M96 38c-3.6-5.4-12.6-2.7-10.8 4.5 1.3 4.5 10.8 9.9 10.8 9.9s9.5-5.4 10.8-9.9c1.8-7.2-7.2-9.9-10.8-4.5z" fill="#fff"/></svg>`;
+(function(){const _b=bentoRender;bentoRender=function(){_b.apply(this,arguments);try{const el=document.getElementById("bento");if(!el||el.querySelector(".bn-halka"))return;const love=el.querySelector(".bn-love");
+ const mine=HALKA.filter(d=>(HK.list[d[0]]||{}).in).length;const sub=mine?`${mine} halkadasın`:"Kitap kulübü, koşu, pati, film…";
+ const b=document.createElement("button");b.type="button";b.className="bn bn-halka wide";b.style.setProperty("--i",love?love.style.getPropertyValue("--i"):"9");
+ b.innerHTML=`<span class="bn-art" aria-hidden="true">${BN_HALKA}</span><span class="bn-tx"><b>Halkalar</b><small>${esc(sub)}</small></span>${localStorage.getItem("mf-hk-seen")?"":`<span class="bn-lock bn-new">YENİ</span>`}`;
+ b.onclick=()=>{try{localStorage.setItem("mf-hk-seen","1");}catch(_){}const n=b.querySelector(".bn-new");if(n)n.remove();hkOpen();};if(love)love.after(b);else el.appendChild(b);hkBadgeUI();}catch(e){console.error(e);}};
+ try{if(step===0)bentoRender();}catch(e){}
+ setTimeout(()=>{if(hkOk())hkLoad();},4000);setInterval(()=>{if(document.visibilityState==="visible")hkBadgePull();},90000);})();
+
+/* ===== v2.9: Can dostum — Biz ikimiz sevgiliyle de, en yakın dostla da açılır ===== */
+(function(){try{const u=new URL(location.href);const t=u.searchParams.get("tur");if(t){localStorage.setItem("mf-davet-tur",t==="dost"?"dost":"ruh");u.searchParams.delete("tur");history.replaceState(null,"",u.pathname+(u.search||"")+u.hash);}}catch(e){}})();
+function bond(){try{if(CP.c){const b=(CP.items||[]).find(x=>x.kind==="bag");if(b&&b.data&&b.data.t)return b.data.t==="dost"?"dost":"ruh";}return localStorage.getItem("mf-bond")==="dost"?"dost":"ruh";}catch(e){return "ruh";}}
+function bondPend(){try{return localStorage.getItem("mf-bond-pend")==="dost"?"dost":"ruh";}catch(e){return "ruh";}}
+let BOND_NOW=null;
+function bondSync(){const b=bond();try{localStorage.setItem("mf-bond",b);}catch(e){}if(BOND_NOW!==null&&BOND_NOW!==b){BOND_NOW=b;bondRefresh();return;}BOND_NOW=b;if(b==="dost")bondSwapAll();}
+function bondRefresh(){try{if(BOND_NOW==="dost")bondSwapAll();else location.reload();}catch(e){}}
+/* "ruh eşi" → "can dostu" (Türkçe ekleriyle) */
+function bondText(s){return s.replace(/([Rr])uh ([Ee])ş([a-zçğıöşü]*)/g,(all,r,e,suf)=>{let o;if(/^ler/.test(suf))o="lar"+suf.slice(3).replace(/i/g,"ı").replace(/e/g,"a");else o=suf.replace(/[iı]/g,"u").replace(/e/g,"a").replace(/ü/g,"u").replace(/ö/g,"o");return (r==="R"?"C":"c")+"an "+(e==="E"?"D":"d")+"ost"+o;});}
+function bondSwap(root){if(!root)return;if(root.nodeType===3){if(/uh [Ee]ş/.test(root.nodeValue)){const p=root.parentNode;if(p&&!/^(TEXTAREA|INPUT|SCRIPT|STYLE)$/.test(p.nodeName))root.nodeValue=bondText(root.nodeValue);}return;}
+ if(root.nodeType!==1||/^(TEXTAREA|INPUT|SCRIPT|STYLE)$/.test(root.nodeName))return;
+ const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;const L=[];while((n=w.nextNode()))if(/uh [Ee]ş/.test(n.nodeValue))L.push(n);L.forEach(bondSwap);
+ root.querySelectorAll&&root.querySelectorAll("[placeholder],[aria-label]").forEach(e=>{["placeholder","aria-label"].forEach(a=>{const v=e.getAttribute(a);if(v&&/uh [Ee]ş/.test(v))e.setAttribute(a,bondText(v));});});}
+function bondSwapAll(){bondSwap(document.body);}
+new MutationObserver(ms=>{if(BOND_NOW!=="dost")return;for(const m of ms){if(m.type==="characterData")bondSwap(m.target);else m.addedNodes.forEach(bondSwap);}}).observe(document.documentElement,{childList:true,subtree:true,characterData:true});
+try{BOND_NOW=bond();if(BOND_NOW==="dost")document.addEventListener("DOMContentLoaded",bondSwapAll);setTimeout(()=>{if(BOND_NOW==="dost")bondSwapAll();},50);}catch(e){}
+
+(function(){const _c=cpCardHTML;cpCardHTML=function(){let h=_c.apply(this,arguments);try{
+  if(!CP.c&&!CP.pend){const b=bondPend();
+   h=h.replace(/<b>Biz ikimiz, ruh eşinle açılır<\/b><small>[\s\S]*?<\/small>/,`<b>Biz ikimiz, ${b==="dost"?"can dostunla":"ruh eşinle"} açılır</b><small>Sevgilin de olur, en yakın dostun da. Davet kodunu gönder, o girsin; ikiniz bağlanın.</small>`);
+   h=h.replace(/<div class="cp-acts">/,`<div class="bd-seg" role="radiogroup" aria-label="Kimi davet ediyorsun?"><button type="button" data-bd="ruh" aria-pressed="${b==="ruh"}"><b>Ruh eşim</b><small>Sevgilin, eşin</small></button><button type="button" data-bd="dost" aria-pressed="${b==="dost"}"><b>Can dostum</b><small>En yakın arkadaşın, kardeşin</small></button></div><div class="cp-acts">`);}
+  if(CP.pend&&bondPend()==="dost")h=h.replace("<b>Davetin hazır</b>","<b>Can dostuna davetin hazır</b>");
+ }catch(e){}return h;};
+ const _p=cpPaint;cpPaint=function(){_p.apply(this,arguments);try{const W=document.getElementById("cp-w");if(!W)return;
+  W.querySelectorAll("[data-bd]").forEach(x=>x.onclick=()=>{try{localStorage.setItem("mf-bond-pend",x.dataset.bd);}catch(e){}cpPaint();});
+  const sh=W.querySelector("#cp-share");if(sh&&CP.pend){const tur=bondPend();sh.onclick=()=>{const nm=(st.name||"").split(" ")[0];const link=`https://mefirst.app/app/?davet=${CP.pend.code}${tur==="dost"?"&tur=dost":""}`;
+   const t=tur==="dost"?`${nm?nm+" seni":"Seni"} Me First'te can dostu olarak Biz ikimiz'e davet ediyor 🤝\n\nBağlantıya dokun ya da uygulamada "Bende davet kodu var" deyip bu kodu gir: ${CP.pend.code}\n\n${link}`:`${nm?nm+" seni":"Seni"} Me First'te Biz ikimiz'e davet ediyor 💞\n\nBağlantıya dokun ya da uygulamada "Bende davet kodu var" deyip bu kodu gir: ${CP.pend.code}\n\n${link}`;
+   if(navigator.share)navigator.share({text:t}).catch(()=>{});else window.open("https://wa.me/?text="+encodeURIComponent(t),"_blank","noopener");};}
+  if(CP.c){/* bağ türü: ikiniz de değiştirebilirsiniz */let R=W.querySelector(".bd-row");if(!R){R=document.createElement("div");R.className="bd-row";const card=W.querySelector(".cp-card");(card||W).appendChild(R);}
+   const b=bond();R.innerHTML=`<span>Bağınız:</span><button type="button" data-bs="ruh" aria-pressed="${b==="ruh"}">Ruh eşim</button><button type="button" data-bs="dost" aria-pressed="${b==="dost"}">Can dostum</button>`;
+   R.querySelectorAll("[data-bs]").forEach(x=>x.onclick=async()=>{if(x.dataset.bs===bond())return;x.disabled=true;const ok=await cpSend("bag",{t:x.dataset.bs});x.disabled=false;if(!ok){sfToast("Bağlanamadım, tekrar dener misin?");return;}sfToast(x.dataset.bs==="dost"?"Artık can dostusunuz":"Artık ruh eşisiniz");bondSync();cpPaint();});}
+  else if(!W.querySelector(".hk-cta")){const c=document.createElement("button");c.type="button";c.className="hk-cta";c.innerHTML=`${hkIc(["","","","friends","#fff","#fff"])}<span><b>Kalabalığı mı seversin?</b><small>Halkalarda aynı şeyi sevenlerle sohbet et</small></span>`;c.onclick=hkOpen;W.appendChild(c);}
+ }catch(e){console.error(e);}};
+ const _l=cpLoad;cpLoad=async function(){const r=await _l.apply(this,arguments);try{if(CP.c&&Array.isArray(CP.items)&&!CP.items.some(x=>x.kind==="bag")){let t=null;try{t=localStorage.getItem("mf-davet-tur")||(CP.c.i_invited?localStorage.getItem("mf-bond-pend"):null);}catch(e){}
+   if(t==="dost"){await cpSend("bag",{t:"dost"});try{localStorage.removeItem("mf-davet-tur");}catch(e){}cpPaint();}}bondSync();}catch(e){}return r;};
+})();
+</script>
 </body>
 </html>
