@@ -23261,5 +23261,62 @@ const MF_CFG={ver:"0.9",wa:"905326608118",mail:"destek@mefirst.app"};
 })();
 
 </script>
+<style>
+/* v2.8.2 fal: okunur renkler + falcı anlatımı */
+#zsh .kf-fal2,#zsh .kf-fal2 .g-box{color:#3A2233}
+#zsh .kf-fal2 .kf-hero p,#zsh .kf-fal2 .fine,#zsh .kf-fal2 .kf-r3t,#zsh .kf-fal2 .kf-more small{color:#7A5A6E}
+#zsh .kf-fal2 .kf-more,#zsh .kf-fal2 .kf-more b{color:#3A2233}
+#zsh .kf-fal2 .m-act .pill{color:#5A2A48;background:#fff;border:1.5px solid #F3C9DA}
+html[data-mf="dusk"] #zsh .kf-fal2,html[data-mf="dusk"] #zsh .kf-fal2 .g-box{color:#F7EEF6}
+html[data-mf="dusk"] #zsh .kf-fal2 .kf-hero p,html[data-mf="dusk"] #zsh .kf-fal2 .fine,html[data-mf="dusk"] #zsh .kf-fal2 .kf-r3t,html[data-mf="dusk"] #zsh .kf-fal2 .kf-more small{color:#D9C3D3}
+html[data-mf="dusk"] #zsh .kf-fal2 .kf-more,html[data-mf="dusk"] #zsh .kf-fal2 .kf-more b{color:#F7EEF6}
+html[data-mf="dusk"] #zsh .kf-fal2 .m-act .pill{color:#F7EEF6;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18)}
+#zsh .kf-res.kf-tale{gap:0!important;padding:20px 20px 18px!important}
+.kf-tale .kf-open{font-family:var(--f-display);font-size:21px;line-height:1.4;margin:0 0 12px;color:#8A3B66}
+.kf-tale .kf-tell{display:block;margin:0;padding:12px 0 0;border:0;font-size:16px;line-height:1.75;color:inherit}
+.kf-tale .kf-tell+.kf-tell{margin-top:6px}
+.kf-tale .kf-tell::before{content:"";display:block;width:26px;height:2px;border-radius:2px;margin:0 0 12px;background:linear-gradient(90deg,#F49AB8,#E9A23B)}
+.kf-tale .kf-open+.kf-tell::before{display:none}
+.kf-tale .kf-sy{font-style:normal;font-weight:700;color:#C2578A;background:linear-gradient(transparent 62%,rgba(244,154,184,.32) 0)}
+.kf-tale .kf-cw{color:#9A5A0E}
+.kf-tale .kf-close{margin:14px 0 0;padding-top:14px;border-top:1px dashed rgba(194,87,138,.35);font-family:var(--f-display);font-size:18px;line-height:1.5;color:#8A3B66}
+html[data-mf="dusk"] .kf-tale .kf-open,html[data-mf="dusk"] .kf-tale .kf-close{color:#FFD1E3}
+html[data-mf="dusk"] .kf-tale .kf-sy{color:#FFB3CF;background:linear-gradient(transparent 62%,rgba(244,154,184,.22) 0)}
+html[data-mf="dusk"] .kf-tale .kf-cw{color:#F5C77E}
+</style>
+<script>
+/* v2.8.2: fal sonucu falcı ağzından, akan bir anlatım */
+(function(){try{
+const lc=t=>t?t.charAt(0).toLocaleLowerCase("tr-TR")+t.slice(1):t;
+const noEmo=t=>String(t||"").replace(/[\s‍️]*(?:\p{Extended_Pictographic}[‍️]*)+\s*$/u,"").trim();
+const RI=[["Önce fincanının dibine baktım, en derinden başlayayım…","Fincanının dibinde telve koyulaşmış, bak…","Dipten başlıyorum; orası içinde taşıdıkların…"],
+ ["Biraz yukarı çıktım, fincanın ortasına…","Ortaya geldim; burası senin şu anki hâlin.","Şimdi gözümü fincanın ortasına çeviriyorum…"],
+ ["Kenara doğru telve incelmiş; orası yakın günlerin…","Fincanın ağzına yakın, kenarda bir hareket var…","Kenara geldiğimde gözüm hemen takıldı…"],
+ ["Kulp tarafına döndüm; orası evin, sevdiklerin…","Kulbun hemen yanına bakalım, ev oradan görünür…","Şimdi kulp tarafı… orası senin yuvan."],
+ ["Gelelim tabağa… tabak niyetinin cevabıdır.","Tabağı kaldırdım, bak ne bırakmış…","En son tabağa baktım; dileğin orada saklı."]];
+const S1=[n=>`Bir ${n} gördüm, net mi net.`,n=>`Telvenin içinden bir ${n} çıktı karşıma.`,n=>`Bak, şurada bir ${n} var.`,n=>`İlk gözüme çarpan bir ${n} oldu.`,n=>`Orada bir ${n} şekli duruyor.`];
+const S2=[n=>`Hemen yanında bir ${n} beliriyor.`,n=>`Biraz ötesinde de bir ${n} var.`,n=>`Sonra bir ${n} gördüm, ufak ama belirgin.`,n=>`Onun yanı başında bir ${n} seçiliyor.`,n=>`Şuraya bak, bir ${n} çizilmiş.`];
+const MM=[m=>`Bu bana şunu söylüyor: ${lc(m)}`,m=>`Bunun anlamı belli canım; ${lc(m)}`,m=>`Yani… ${lc(m)}`,m=>`Bak ne diyor: ${lc(m)}`,m=>`Ben bunu şöyle okurum: ${lc(m)}`];
+const SC=[n=>`Ama bir şey daha var, gözümden kaçmadı: bir ${n}.`,n=>`Şurada küçük bir ${n} gözüme takıldı, onu da söyleyeyim.`,n=>`Bir ${n} gördüm, hafif gölgeli.`];
+const MC=[c=>`Korkma, kötü bir şey değil; sadece şunu bil: ${lc(c)}`,c=>`Üzme kendini, biraz dikkatli ol yeter; ${lc(c)}`,c=>`Bunu kulağına küpe et: ${lc(c)}`];
+function tell(){const seed=ksSeed(),cau=ksCaut();const H=(a,b)=>((seed^Math.imul(a+1,2654435761)^Math.imul(b+5,40503))>>>0);
+  const paras=[],plain=[];
+  KF.rounds.forEach((rd,k)=>{const r=Math.min(k,RI.length-1);let h=[],t=[];const intro=RI[r][H(k,91)%RI[r].length];h.push(intro);t.push(intro);
+    rd.forEach((i,j)=>{const nm=KSYM[i][1].toLocaleLowerCase("tr-TR"),hh=H(k*7+j,i),c=cau.has(i)&&KCAU[KSYM[i][1]];
+      if(c){const cw=c[seed%c.length];const a=SC[hh%SC.length],b=MC[(hh>>>3)%MC.length];
+        h.push(a(`<em class="kf-sy">${nm}</em>`)+` <span class="kf-cw">${b(cw)}</span>`);t.push(a(nm)+" "+b(cw));}
+      else{const a=(j?S2:S1)[hh%5],b=MM[(hh>>>4)%MM.length],m=ksM(i,k);h.push(a(`<em class="kf-sy">${nm}</em>`)+" "+b(m));t.push(a(nm)+" "+b(m));}});
+    paras.push(`<p class="kf-tell">${h.join(" ")}</p>`);plain.push(t.join(" "));});
+  return {paras,plain};}
+const _h=falHTML;falHTML=function(){const out=_h.apply(this,arguments);try{if(KF.st!=="res"||!(KF.rounds&&KF.rounds.length))return out;
+  const a=out.indexOf('<div class="g-box kf-res">');const ci=out.indexOf('<p class="kf-close">',a);const b=ci<0?-1:out.indexOf('</div>',out.indexOf('</p>',ci));if(a<0||b<0)return out;
+  const op=noEmo(ksPick(KOPEN2,1)),cl=noEmo(ksPick(KCLOSE2,2)),T=tell();const end=KF.n?`Niyetine gelince… ${cl}`:`Son sözüm şu: ${cl}`;
+  const box=`<div class="g-box kf-res kf-tale"><p class="kf-open">${op}</p>${T.paras.join("")}<p class="kf-close">${end}</p></div>`;
+  let res=out.slice(0,a)+box+out.slice(b+6);
+  const txt=["☕ Fincanıma baktılar:",op,...T.plain,end,"— Me First"].join("\n\n");
+  res=res.replace(/href="https:\/\/wa\.me\/\?text=[^"]*"/,`href="https://wa.me/?text=${encodeURIComponent(txt)}"`);
+  return res;}catch(e){console.error(e);return out;}};
+}catch(e){console.error(e);}})();
+</script>
 </body>
 </html>
