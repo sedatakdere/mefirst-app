@@ -23812,8 +23812,9 @@ function dzHTML(){const S=dzSt();const f=dzWeekPick();const fe=S.l[f.id];let H="
  H+=`<label class="dz-search">${ySvg("dzsrch")}<input type="search" id="dz-q" placeholder="Bir dizi ara: adını yaz" value="${esc(DZS.q)}" enterkeyhint="search" autocomplete="off"></label><div id="dz-res"></div>`;
  H+=`<div class="dz-chips" role="group" aria-label="Ruh hâli">${Object.entries(DZ_MOOD).map(([k,[ic,l]])=>`<button type="button" data-dzm="${k}" aria-pressed="${DZS.mood===k}">${ySvg(ic)}${l}</button>`).join("")}</div>`;
  H+=`<div class="dz-chips gn" role="group" aria-label="Tür">${Object.entries(DZ_GEN).map(([k,[ic,l]])=>`<button type="button" data-dzg="${k}" aria-pressed="${DZS.gen===k}">${ySvg(ic)}${l}</button>`).join("")}</div>`;
+ H+=`<div class="dz-chips cy" role="group" aria-label="Nereden">${Object.entries(DZ_CY).map(([k,[ic,l]])=>`<button type="button" data-dzc="${k}" aria-pressed="${DZS.cty===k}">${ySvg(ic)}${l}</button>`).join("")}</div>`;
  H+=`<div class="dz-chips pl" role="group" aria-label="Platform"><button type="button" data-dzl="" aria-pressed="${!DZS.pl}">Hepsi</button>${Object.entries(DZ_PL).map(([k,l])=>`<button type="button" data-dzl="${k}" aria-pressed="${DZS.pl===k}">${l}</button>`).join("")}</div>`;
- const A=dzAll();if(DZS.mood||DZS.pl||DZS.gen){const L=A.filter(d=>(!DZS.mood||d.m.includes(DZS.mood))&&(!DZS.gen||d.g.includes(DZS.gen))&&(!DZS.pl||d.pl===DZS.pl));H+=L.length?`<div class="sp-grid">${L.map(d=>dzCard(d)).join("")}</div>`:`<p class="dz-empty">Bu seçimde dizi yok; başka bir ruh hâli dene.</p>`;}
+ const A=dzAll();if(DZS.mood||DZS.pl||DZS.gen||DZS.cty){const L=A.filter(d=>(!DZS.mood||d.m.includes(DZS.mood))&&(!DZS.gen||d.g.includes(DZS.gen))&&(!DZS.cty||dzCty(d)===DZS.cty)&&(!DZS.pl||d.pl===DZS.pl));H+=L.length?`<div class="sp-grid">${L.map(d=>dzCard(d)).join("")}</div>`:`<p class="dz-empty">Bu seçimde dizi yok; başka bir ruh hâli dene.</p>`;}
  else{const day=(L,k)=>{try{return spDayPick(L,12,k);}catch(e){return L;}};
   H+=dzRow("Ruh Eşimle Dizi Gecesi",day(A.filter(d=>d.m.includes("esim")),11),"ikiniz için");
   H+=dzRow("Yerli yapımlar",day(A.filter(d=>d.tr),12));
@@ -23821,7 +23822,9 @@ function dzHTML(){const S=dzSt();const f=dzWeekPick();const fe=S.l[f.id];let H="
   H+=dzRow("Kız kıza maraton",day(A.filter(d=>d.m.includes("kiz")),13));
   H+=dzRow("Kahkaha garantili",day(A.filter(d=>d.m.includes("gul")),14));
   H+=dzRow("Bırakamayacaksın",day(A.filter(d=>d.m.includes("sur")),15),"bir bölüm daha…");
-  H+=dzRow("Kore rüzgârı",day(A.filter(d=>d.g.includes("kore")),16),"k-drama");
+  H+=dzRow("Kore rüzgârı",day(A.filter(d=>dzCty(d)==="kr"),16),"k-drama");
+  H+=dzRow("Hint esintisi",day(A.filter(d=>dzCty(d)==="in"),19),"Bollywood ruhu");
+  H+=dzRow("Olé!",day(A.filter(d=>dzCty(d)==="es"),20),"İspanyol & Latin");
   H+=dzRow("Işıkları kapat",day(A.filter(d=>d.g.includes("korku")),17),"korku");
   H+=dzRow("Gelecekten haberler",day(A.filter(d=>d.g.includes("bk")),18),"bilim kurgu");}
  H+=dzTvRoomHTML();
@@ -23840,6 +23843,7 @@ function dzBind(P){P.querySelectorAll("[data-dz]").forEach(b=>b.onclick=ev=>{if(
  P.querySelectorAll("[data-dzm]").forEach(b=>b.onclick=()=>{DZS.mood=DZS.mood===b.dataset.dzm?"":b.dataset.dzm;spRender();});
  P.querySelectorAll("[data-dzl]").forEach(b=>b.onclick=()=>{DZS.pl=b.dataset.dzl;spRender();});
  P.querySelectorAll("[data-dzg]").forEach(b=>b.onclick=()=>{DZS.gen=DZS.gen===b.dataset.dzg?"":b.dataset.dzg;spRender();});
+ P.querySelectorAll("[data-dzc]").forEach(b=>b.onclick=()=>{DZS.cty=DZS.cty===b.dataset.dzc?"":b.dataset.dzc;spRender();});
  P.querySelectorAll("[data-dze]").forEach(b=>b.onclick=()=>{const i=+b.dataset.dze;if(i===DZS.era)return;DZS.era=i;const sec=P.querySelector(".dz-tvr");if(!sec)return;const t=document.createElement("div");t.innerHTML=dzTvRoomHTML();sec.replaceWith(t.firstElementChild);dzBind(P.querySelector(".dz-tvr"));const sc=document.getElementById("dz-scr");if(sc){sc.classList.add("zap");setTimeout(()=>sc.classList.remove("zap"),900);}try{navigator.vibrate&&navigator.vibrate(12);}catch(e){}});
  const q=P.querySelector("#dz-q");if(q){let T=null;q.oninput=()=>{DZS.q=q.value;clearTimeout(T);T=setTimeout(dzSearch,450);};if(DZS.q&&DZS.res)dzResPaint();}
  dzObserve(P);}
@@ -23965,11 +23969,11 @@ Object.assign(YI,{
  dzrocket:'<path d="M12 3c3 2.4 4.5 6 4 10l-2 3h-4l-2-3c-.5-4 1-7.6 4-10z"/><circle cx="12" cy="9.5" r="1.6"/><path d="M8 13l-2.5 2.5V19L9 17M16 13l2.5 2.5V19L15 17M11 19.5h2"/>',
  dzfan:'<path d="M12 19L4.5 9.5A10 10 0 0 1 19.5 9.5z"/><path d="M12 19V8.2M12 19L8 8.8M12 19l4-10.2"/>'
 });
-const DZ_GEN={korku:["dzghost","Korku"],bk:["dzrocket","Bilim kurgu"],kore:["dzfan","Kore yapımı"],suc:["key","Suç & gerilim"],fant:["stars","Fantastik"],donem:["crown","Tarih & dönem"],komedi:["smile","Komedi"],romantik:["heart","Romantik"]};
+const DZ_GEN={korku:["dzghost","Korku"],bk:["dzrocket","Bilim kurgu"],suc:["key","Suç & gerilim"],fant:["stars","Fantastik"],donem:["crown","Tarih & dönem"],komedi:["smile","Komedi"],romantik:["heart","Romantik"]};
 const DZ_G={kulup:["donem"],kubra:["suc"],atiye:["fant"],sahsiyet:["suc"],alef:["suc"],prens:["fant"],yargi:["suc"],cukurova:["donem"],bridgerton:["donem"],crown:["donem"],wednesday:["fant"],stranger:["bk","korku"],gambit:["donem"],dark:["bk"],casa:["suc"],crash:["kore"],annee:["donem"],adolescence:["suc"],squid:["kore","suc"],onlymurders:["suc"],shogun:["donem"],severance:["bk"],slowhorses:["suc"],maisel:["donem"],biglittle:["suc"],lastofus:["bk","korku"],downton:["donem"],sherlock:["suc"],pp95:["donem"],
  hillhouse:["korku"],midnightmass:["korku"],yellowjackets:["korku"],kingdom:["korku","kore","donem"],allofus:["korku","kore"],sweethome:["korku","kore"],blackmirror:["bk"],threebody:["bk"],yakamoz:["bk"],silo:["bk"],fallout:["bk"],lovedeath:["bk"],goblin:["kore","fant"],attorneywoo:["kore"],chachacha:["kore"],proposal:["kore"],k2521:["kore"],reply88:["kore"],glory:["kore","suc"],queentears:["kore"],moving:["kore","fant"],goodomens:["fant"],mindhunter:["suc"]};
 function dzGenres(id,m){const g=(DZ_G[id]||[]).slice();if(m&&m.includes("gul"))g.push("komedi");if(m&&m.includes("ask"))g.push("romantik");return g;}
-function dzGenTv(M){const map={Horror:"korku","Science-Fiction":"bk",Crime:"suc",Thriller:"suc",Fantasy:"fant",History:"donem",Comedy:"komedi",Romance:"romantik"};const g=[...new Set((M.g||[]).map(x=>map[x]).filter(Boolean))];if(M.lang==="Korean")g.push("kore");return g;}
+function dzGenTv(M){const map={Horror:"korku","Science-Fiction":"bk",Crime:"suc",Thriller:"suc",Fantasy:"fant",History:"donem",Comedy:"komedi",Romance:"romantik"};const g=[...new Set((M.g||[]).map(x=>map[x]).filter(Boolean))];return g;}
 DZ.push(
  ["hillhouse","Hill House'un Hortlaması","The Haunting of Hill House","netflix",2018,2018,0,["sur","agla"],"Çocukluğunu perili bir evde geçiren beş kardeş, yıllar sonra o evin gölgesinde yeniden buluşuyor.","#4A5A6A","#0E1218","home",1],
  ["midnightmass","Midnight Mass","Midnight Mass","netflix",2021,2021,0,["sur"],"Küçük bir ada kasabasına gelen genç bir rahiple başlayan ürpertici mucizeler.","#6A3A2A","#140A08","moon",1],
@@ -23994,7 +23998,7 @@ DZ.push(
  ["moving","Moving","Moving","disney",2023,2023,0,["sur","agla"],"Süper güçlerini saklayan anne babalar ve o güçleri miras alan çocukları.","#7A9AC8","#14203A","bike"],
  ["goodomens","Good Omens","Good Omens","prime",2019,0,0,["gul","esim"],"Kıyameti engellemeye çalışan bir melek ile bir iblis; en tuhaf dostluk.","#E9C46A","#3A1A0A","stars"],
  ["mindhunter","Mindhunter","Mindhunter","netflix",2017,2019,0,["sur"],"70'lerde FBI'da suçluların zihnini anlamaya çalışan iki ajan.","#4A5A4A","#0E140E","eye"]);
-(function(){const _m=dzMetaOf;dzMetaOf=function(s){const m=_m.apply(this,arguments);m.lang=s.language||"";return m;};})();
+(function(){const _m=dzMetaOf;dzMetaOf=function(s){const m=_m.apply(this,arguments);m.lang=s.language||"";const ch=s.network||s.webChannel||{};m.cc=(ch.country&&ch.country.code)||"";return m;};})();
 function dzPol(e){if(!e)return null;if(e.pol)return e.pol;if(e.st==="bitti"&&e.d)return {cm:e.cm,rt:e.rt,d:e.d,ps:e.ps,fin:true,se:e.se,ep:e.ep};return null;}
 function dzPolList(){const S=dzSt();return Object.keys(S.l).map(id=>({d:dzGet(id),e:dzPol(S.l[id])})).filter(o=>o.d&&o.e).sort((a,b)=>(b.e.d||"").localeCompare(a.e.d||""));}
 /* --- Listem: kısa, derli toplu; film + dizi birlikte --- */
@@ -24020,6 +24024,35 @@ function lsItem(t,id,name,poster){return `<button type="button" class="ls-it" da
  const P=dzPolList();if(P.length){const wall=`<div class="kthead"><span>Dizi polaroidlerim</span><small>${P.length}</small></div><div class="mhat sp-pols dz-pols">${P.map(({d,e})=>{const ph=PH["dz:"+d.id];return `<button type="button" class="mpol" data-dz="${esc(d.id)}" style="--a:${d.a};--b:${d.b}"><span class="clip"></span><span class="im">${ph?`<img src="${ph}" alt="">`:dzPoster(d,"in")}</span><b>${esc(e.cm||d.n)}</b><small>${e.fin?spHearts(e.rt)+" · "+mmDay(e.d):`S${e.se}·B${e.ep} · ${mmDay(e.d)}`}</small></button>`;}).join("")}</div>`;
   const g=H.indexOf('<div class="kthead"><span>Gittiğim sahneler');H=g>=0?H.slice(0,g)+wall+H.slice(g):H+wall;}
  }catch(e){console.error(e);}return H;};})();
+
+/* --- v2.11.2: ülke süzgeci (Yerli, Kore, Hint, İspanyol & Latin, Japon, İngiliz, Amerikan) --- */
+Object.assign(YI,{dzglobe:'<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.8 5.3 3.8 8.5s-1.2 6.1-3.8 8.5c-2.6-2.4-3.8-5.3-3.8-8.5s1.2-6.1 3.8-8.5z"/>',dzlotus2:'<path d="M12 19c-4 0-7-2.5-8-6 3 0 5.5 1.2 8 4 2.5-2.8 5-4 8-4-1 3.5-4 6-8 6z"/><path d="M12 17c-1.8-2.2-2.5-5-1.6-8.5L12 6l1.6 2.5c.9 3.5.2 6.3-1.6 8.5z"/>',dzsun2:'<circle cx="12" cy="12" r="4"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"/>'});
+const DZ_CY={tr:["home","Yerli"],kr:["dzfan","Kore"],in:["dzlotus2","Hint"],es:["dzsun2","İspanyol & Latin"],jp:["dzglobe","Japon"],uk:["coffee","İngiliz"],us:["dzglobe","Amerikan"]};
+const DZ_CM={crash:"kr",squid:"kr",kingdom:"kr",allofus:"kr",sweethome:"kr",goblin:"kr",attorneywoo:"kr",chachacha:"kr",proposal:"kr",k2521:"kr",reply88:"kr",glory:"kr",queentears:"kr",moving:"kr",
+ casa:"es",dark:"de",crown:"uk",downton:"uk",sherlock:"uk",fleabag:"uk",normalpeople:"uk",pp95:"uk",slowhorses:"uk",goodomens:"uk",blackmirror:"uk",adolescence:"uk",threebody:"us",annee:"ca",
+ sacred:"in",delhicrime:"in",madeinheaven:"in",panchayat:"in",familyman:"in",mirzapur:"in",kotafactory:"in",heeramandi:"in",mismatched:"in",
+ elite:"es",velvet:"es",cablegirls:"es",berlin:"es",cafearoma:"es",aot:"jp",deathnote:"jp",firstlove:"jp"};
+Object.assign(DZ_G,{sacred:["suc"],delhicrime:["suc"],mirzapur:["suc"],familyman:["suc"],heeramandi:["donem"],elite:["suc"],velvet:["donem"],cablegirls:["donem"],berlin:["suc"],aot:["fant"],deathnote:["suc","fant"]});
+const DZ_LC={Korean:"kr",Hindi:"in",Spanish:"es",Japanese:"jp",Turkish:"tr"},DZ_CC={KR:"kr",IN:"in",ES:"es",MX:"es",CO:"es",AR:"es",JP:"jp",GB:"uk",IE:"uk",US:"us",TR:"tr"};
+function dzCty(d){if(!d)return "";if(d.tr)return "tr";if(DZ_CM[d.id])return DZ_CM[d.id];const L=(dzSt().l[d.id]||{}).meta;if(L)return DZ_LC[L.lang]||DZ_CC[L.cc]||"";return DZ.find(x=>x[0]===d.id)?"us":"";}
+DZ.push(
+ ["sacred","Sacred Games","Sacred Games","netflix",2018,2019,0,["sur"],"Mumbai'de dürüst bir polis ve ona telefonla 25 gün içinde şehrin yok olacağını söyleyen bir yeraltı babası.","#C8702E","#2A0E08","key"],
+ ["delhicrime","Delhi Crime","Delhi Crime","netflix",2019,0,0,["sur","agla"],"Delhi polisinin sarsıcı bir davayı çözmek için verdiği zorlu mücadele.","#6A5A4A","#14100A","shield"],
+ ["madeinheaven","Made in Heaven","Made in Heaven","prime",2019,0,0,["kiz","ask"],"Delhi'nin en görkemli düğünlerini düzenleyen iki planlamacı ve perde arkasındaki sırlar.","#E07AB0","#5A1E4A","ring"],
+ ["panchayat","Panchayat","Panchayat","prime",2020,0,0,["gul","hafif","esim"],"Şehirli bir mühendis, uzak bir köyün muhtarlık sekreteri olunca başlayan tatlı komedi.","#A6C86A","#2A4A14","home"],
+ ["familyman","The Family Man","The Family Man","prime",2019,0,0,["sur","gul","esim"],"Gizli ajan bir babanın hem terörle hem de evdeki sıradan dertlerle savaşı.","#4A6A8A","#14202A","shield"],
+ ["mirzapur","Mirzapur","Mirzapur","prime",2018,0,0,["sur"],"Küçük bir kasabada silah ve güç üzerine kurulu bir aile imparatorluğu.","#8A3A2A","#1A0A08","crown"],
+ ["kotafactory","Kota Factory","Kota Factory","netflix",2019,0,0,["hafif","agla"],"Sınava hazırlık şehri Kota'da öğrenciler, dershaneler ve hayaller; siyah-beyaz bir hikâye.","#8A8A8A","#1A1A1A","book"],
+ ["heeramandi","Heeramandi","Heeramandi: The Diamond Bazaar","netflix",2024,0,0,["ask","sur","kiz"],"Bağımsızlık öncesi Lahor'da saraylar gibi konaklar, güçlü kadınlar ve büyük tutkular.","#C9A64A","#4A1E14","crown"],
+ ["mismatched","Mismatched","Mismatched","netflix",2020,2024,0,["ask","hafif"],"Kodlama kampında tanışan, birbirine hiç uymayan iki gencin aşkı.","#F2A0B8","#5A2A6A","heart"],
+ ["elite","Elite","Elite","netflix",2018,2024,0,["sur"],"Madrid'in en seçkin okuluna burslu gelen üç öğrenci ve bir cinayet.","#C8A46A","#1A140A","crown"],
+ ["velvet","Velvet","Velvet","tv",2014,2016,0,["ask","kiz","nost"],"50'lerin Madrid'inde bir moda mağazasında terzi bir kız ve patronun oğlunun aşkı.","#8FB6E8","#2A3A6A","dress"],
+ ["cablegirls","Las Chicas del Cable","Las Chicas del Cable","netflix",2017,2020,0,["kiz","ask","nost"],"1920'lerin Madrid'inde telefon santralinde çalışan dört kadının özgürlük hikâyesi.","#C2507A","#3A1E3A","chat"],
+ ["berlin","Berlin","Berlin","netflix",2023,0,0,["sur","ask"],"La Casa de Papel'in efsane Berlin'i, Paris'te bir mücevher soygununun peşinde.","#E9A23B","#3A1A0A","key"],
+ ["cafearoma","Kahve Kokulu Kadın","Café con aroma de mujer","netflix",2021,2021,0,["ask","agla"],"Kolombiya'nın kahve tarlalarında bir işçi kız ile çiftlik sahibinin oğlu.","#8A5A3A","#2A140A","coffee"],
+ ["aot","Attack on Titan","Attack on Titan","tv",2013,2023,0,["sur"],"Devasa duvarların ardında yaşayan insanlık ve dışarıdaki devler; efsane bir anime.","#8A6A4A","#1A120A","shield"],
+ ["deathnote","Death Note","Death Note","tv",2006,2007,0,["sur"],"İçine adı yazılan ölen bir defter bulan bir öğrenci ve onu kovalayan dâhi dedektif.","#3A3A3A","#0A0A0A","pen"],
+ ["firstlove","First Love","First Love","netflix",2022,2022,0,["ask","agla","nost"],"İki insanın 90'lardaki ilk aşkı ve yıllar sonra yeniden kesişen yolları.","#8FB6E8","#2A4A6A","heart",1]);
 const LSF={f:"",all:false};
 (function(){const _r=spRender;spRender=function(){const r=_r.apply(this,arguments);try{if(SP.tab==="liste"){const P=document.getElementById("sppanel");if(!P)return r;dzBind(P);
   P.querySelectorAll("[data-lsf]").forEach(b=>b.onclick=()=>{LSF.f=b.dataset.lsf;const w=P.querySelector(".ls-wl");if(w)w.dataset.f=LSF.f;P.querySelectorAll("[data-lsf]").forEach(x=>x.setAttribute("aria-pressed",x===b));});
