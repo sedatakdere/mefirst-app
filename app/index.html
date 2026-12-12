@@ -23574,5 +23574,345 @@ try{BOND_NOW=bond();if(BOND_NOW==="dost")document.addEventListener("DOMContentLo
    if(t==="dost"){await cpSend("bag",{t:"dost"});try{localStorage.removeItem("mf-davet-tur");}catch(e){}cpPaint();}}bondSync();}catch(e){}return r;};
 })();
 </script>
+<style>
+/* ===== v2.10 Perde > Dizi ===== */
+.dz-hidden{display:none!important}
+.dz-feat{position:relative;display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:center;width:100%;text-align:left;border:0;border-radius:24px;padding:14px;font:inherit;color:#fff;cursor:pointer;margin:4px 0 8px;overflow:hidden;background:radial-gradient(80% 90% at 100% 0,rgba(255,214,140,.35),transparent 60%),linear-gradient(140deg,var(--a),var(--b));box-shadow:0 18px 34px -22px var(--b)}
+.dz-feat .dzf-t{display:flex;flex-direction:column;gap:4px;min-width:0}
+.dz-feat .dzf-t>small{font:800 11px/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.dz-feat strong{font-family:var(--f-display);font-weight:400;font-size:26px;line-height:1.1}
+.dz-feat em{font-style:normal;font-size:13.5px;line-height:1.4;opacity:.92}
+.dz-feat .dzf-a{margin-top:6px;align-self:flex-start;background:rgba(255,255,255,.22);border-radius:99px;padding:6px 12px;font-size:13px;font-weight:800}
+.dz-search{display:flex;align-items:center;gap:8px;margin:6px 0 10px;padding:0 14px;height:46px;border-radius:99px;background:#fff;border:1.5px solid rgba(142,30,54,.16);box-shadow:0 6px 16px -12px rgba(90,15,34,.5)}
+.dz-search svg{width:20px;height:20px;color:#8E1E36;flex:none}
+.dz-search input{flex:1;border:0;background:none;font:500 15.5px var(--f-body);color:#3A1A22;outline:none;min-width:0}
+html[data-mf="dusk"] .dz-search{background:#2A1C22;border-color:rgba(255,255,255,.12)}html[data-mf="dusk"] .dz-search input{color:#F7EAEA}
+.dz-chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 8px}.dz-chips::-webkit-scrollbar{display:none}
+.dz-chips button{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;border:1.5px solid rgba(142,30,54,.2);background:rgba(255,255,255,.7);color:#6A1A2E;border-radius:99px;padding:8px 13px;font:700 13px var(--f-body);cursor:pointer}
+.dz-chips button svg{width:16px;height:16px}
+.dz-chips button[aria-pressed="true"]{background:linear-gradient(135deg,#B8304E,#5A0F22);border-color:transparent;color:#fff}
+.dz-chips.pl button{padding:6px 11px;font-size:12px}
+html[data-mf="dusk"] .dz-chips button{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);color:#F2D9DF}
+html[data-mf="dusk"] .dz-chips button[aria-pressed="true"]{background:linear-gradient(135deg,#B8304E,#5A0F22);border-color:transparent;color:#fff}
+.dz-card{position:relative;border:0;padding:0;background:none;font:inherit;cursor:pointer;flex:0 0 118px;transition:transform .15s;text-align:left}
+.dz-card:active{transform:scale(.96)}
+.dz-prog{position:absolute;left:8px;right:8px;bottom:8px;height:5px;border-radius:9px;background:rgba(255,255,255,.35);overflow:hidden;z-index:3}
+.dz-prog i{display:block;height:100%;border-radius:9px;background:#FFD37A}
+.dz-card .spp small{padding-bottom:8px}
+.dz-cont{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:6px 2px 10px}.dz-cont::-webkit-scrollbar{display:none}
+.dz-cw{flex:0 0 236px;display:grid;grid-template-columns:72px 1fr;gap:10px;align-items:center;padding:10px;border-radius:18px;background:#fff;box-shadow:0 10px 22px -18px rgba(90,15,34,.7),0 0 0 1px rgba(142,30,54,.08);cursor:pointer;text-align:left;border:0;font:inherit;color:#3A1A22}
+html[data-mf="dusk"] .dz-cw{background:#2A1C22;color:#F7EAEA}
+.dz-cw .spp{border-radius:10px;padding:6px}.dz-cw .spp b,.dz-cw .spp small{display:none}
+.dz-cw b{display:block;font-size:15px;line-height:1.2}
+.dz-cw small{display:block;font-size:12px;opacity:.75;margin-top:2px}
+.dz-cw .dz-bar{height:6px;border-radius:9px;background:rgba(142,30,54,.12);margin:8px 0 6px;overflow:hidden}.dz-cw .dz-bar i{display:block;height:100%;background:linear-gradient(90deg,#E9C46A,#C2304A)}
+.dz-cw .dz-p1{display:inline-flex;align-items:center;gap:4px;border:0;border-radius:99px;padding:5px 10px;font:800 12px var(--f-body);color:#fff;background:linear-gradient(135deg,#B8304E,#5A0F22);cursor:pointer}
+.dz-cw .dz-p1 svg{width:14px;height:14px}
+.dz-cw .dz-pt{font-size:11.5px;font-weight:700;color:#B8304E;margin-top:4px}
+html[data-mf="dusk"] .dz-cw .dz-pt{color:#FFB3C4}
+/* tüplü televizyon: nostalji odası */
+.dz-tvr{margin:18px 0 8px}
+.dz-tvset{position:relative;margin:8px auto 0;max-width:420px;padding:16px 16px 52px;border-radius:30px;background:linear-gradient(160deg,#B07A4A,#7A4A2A 55%,#5A341E);box-shadow:inset 0 2px 0 rgba(255,255,255,.25),inset 0 -8px 18px rgba(0,0,0,.3),0 22px 40px -22px rgba(60,30,10,.9)}
+.dz-tvset::before{content:"";position:absolute;inset:6px;border-radius:26px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 3px,transparent 3px 9px);pointer-events:none}
+.dz-ant{position:absolute;left:50%;top:-38px;width:120px;height:44px;transform:translateX(-50%);pointer-events:none}
+.dz-screen{position:relative;overflow:hidden;border-radius:26px/22px;background:radial-gradient(120% 100% at 50% 40%,#3B5A57,#13201F 75%);box-shadow:inset 0 0 0 6px #2A1A10,inset 0 0 40px rgba(0,0,0,.8);padding:18px 14px 14px;min-height:236px;color:#EAFBF4}
+.dz-screen::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px),radial-gradient(100% 80% at 50% 50%,transparent 60%,rgba(0,0,0,.45));mix-blend-mode:multiply}
+.dz-scrh{display:flex;flex-direction:column;gap:2px;font-family:"Oswald",var(--f-body);text-transform:uppercase;letter-spacing:.08em;text-shadow:0 0 8px rgba(160,255,220,.6)}
+.dz-scrh b{font-size:24px;font-weight:600}.dz-scrh small{font-size:12px;opacity:.8}
+.dz-chan{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:12px 2px 4px;position:relative;z-index:1}.dz-chan::-webkit-scrollbar{display:none}
+.dz-show{flex:0 0 146px;border:0;border-radius:14px;padding:12px 11px;text-align:left;font:inherit;cursor:pointer;color:#14201F;background:linear-gradient(160deg,#F7EBC8,#E8C98E);box-shadow:0 6px 0 rgba(0,0,0,.25);display:flex;flex-direction:column;gap:4px;min-height:118px}
+.dz-show b{font-family:"Playfair Display",var(--f-display);font-size:17px;line-height:1.15}
+.dz-show small{font-size:11.5px;font-weight:700;opacity:.7}
+.dz-show em{font-style:normal;font-size:12px;line-height:1.35;opacity:.85}
+.dz-show.on{outline:3px solid #FFD37A}
+.dz-knobs{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:10px}
+.dz-knobs button{border:0;cursor:pointer;font:800 12px/1 "Oswald",var(--f-body);letter-spacing:.06em;color:#3A2210;padding:8px 13px;border-radius:99px;background:radial-gradient(circle at 35% 30%,#F4E3C2,#C9A46E);box-shadow:inset 0 -2px 0 rgba(0,0,0,.25),0 3px 0 rgba(0,0,0,.3)}
+.dz-knobs button[aria-pressed="true"]{background:radial-gradient(circle at 35% 30%,#FFE9A8,#E9A23B);transform:translateY(2px);box-shadow:inset 0 -2px 0 rgba(0,0,0,.25),0 1px 0 rgba(0,0,0,.3)}
+.dz-static{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0;background:repeating-radial-gradient(circle at 17% 32%,#fff 0 1px,transparent 1px 3px),repeating-radial-gradient(circle at 63% 71%,#999 0 1px,transparent 1px 2px),#555;background-size:7px 7px,5px 5px}
+.dz-screen.zap .dz-static{animation:dzZap .45s steps(6) both}
+@keyframes dzZap{0%{opacity:1;background-position:0 0,0 0}50%{opacity:1;background-position:3px 2px,-2px 4px}100%{opacity:0;background-position:6px 4px,-4px 8px}}
+.dz-screen.zap .dz-chan{animation:dzIn .5s ease both .3s}
+@keyframes dzIn{from{opacity:0;transform:scaleY(.04)}to{opacity:1;transform:none}}
+/* dizi sayfası */
+.dz-hd{position:relative;margin:-16px -16px 0;padding:22px 18px 18px;display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:end;color:#fff;overflow:hidden;background:linear-gradient(160deg,var(--a),var(--b))}
+.dz-hd .dz-bg{position:absolute;inset:-20px;background-size:cover;background-position:center;filter:blur(22px) saturate(1.2);opacity:.55}
+.dz-hd>*{position:relative}
+.dz-hd .shs-x{position:absolute;right:12px;top:12px;z-index:2}
+.dz-hd h3{margin:0;font-family:var(--f-display);font-weight:400;font-size:28px;line-height:1.1}
+.dz-hd p{margin:6px 0 0;font-size:13px;opacity:.9}
+.dz-bd{padding:14px 2px 6px}
+.dz-line{font-size:15.5px;line-height:1.55;margin:0 0 10px}
+.dz-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.dz-tags span{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;padding:5px 10px;border-radius:99px;background:rgba(142,30,54,.08);color:#8E1E36}
+.dz-tags svg{width:14px;height:14px}
+html[data-mf="dusk"] .dz-tags span{background:rgba(255,255,255,.08);color:#FFC7D3}
+.dz-acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 10px}
+.dz-acts .mcta,.dz-acts .mbtn{justify-content:center}
+.dz-trk{margin:8px 0 12px;padding:14px;border-radius:20px;background:linear-gradient(160deg,#FFF6E6,#FCE7EA);box-shadow:0 0 0 1px rgba(142,30,54,.1)}
+html[data-mf="dusk"] .dz-trk{background:#2A1C22}
+.dz-trk h4{margin:0 0 8px;font-size:14px;display:flex;justify-content:space-between;align-items:center}
+.dz-trk h4 small{font-weight:700;color:#B8304E}
+.dz-seas{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-bottom:10px}.dz-seas::-webkit-scrollbar{display:none}
+.dz-seas button{flex:0 0 auto;border:1.5px solid rgba(142,30,54,.25);background:transparent;color:inherit;border-radius:99px;padding:6px 12px;font:700 12.5px var(--f-body);cursor:pointer}
+.dz-seas button[aria-pressed="true"]{background:#8E1E36;border-color:#8E1E36;color:#fff}
+.dz-eps{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px}
+.dz-eps button{aspect-ratio:1;border:0;border-radius:11px;font:800 13px var(--f-body);cursor:pointer;background:rgba(142,30,54,.08);color:#8E1E36}
+.dz-eps button.w{background:linear-gradient(135deg,#E9C46A,#C2304A);color:#fff}
+.dz-eps button.p{box-shadow:0 0 0 2.5px #5A86D6 inset}
+html[data-mf="dusk"] .dz-eps button{background:rgba(255,255,255,.07);color:#FFC7D3}
+.dz-man{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap}
+.dz-man label{display:flex;align-items:center;gap:6px;font-weight:700;font-size:14px}
+.dz-man button{width:36px;height:36px;border-radius:50%;border:0;background:rgba(142,30,54,.1);color:#8E1E36;font:800 18px var(--f-body);cursor:pointer}
+.dz-man b{min-width:26px;text-align:center;font-size:18px}
+.dz-plus{display:flex;width:100%;justify-content:center;align-items:center;gap:8px;margin-top:12px}
+.dz-ortak{display:flex;align-items:center;gap:10px;margin:10px 0;padding:12px 14px;border-radius:16px;background:rgba(224,69,127,.08);cursor:pointer;border:0;width:100%;font:inherit;color:inherit;text-align:left}
+.dz-ortak b{display:block;font-size:14.5px}.dz-ortak small{display:block;font-size:12px;opacity:.75}
+.dz-sw{margin-left:auto;width:46px;height:28px;border-radius:99px;background:rgba(0,0,0,.18);position:relative;flex:none;transition:background .2s}
+.dz-sw::after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:transform .2s;box-shadow:0 2px 4px rgba(0,0,0,.2)}
+.dz-ortak[aria-pressed="true"] .dz-sw{background:#E0457F}.dz-ortak[aria-pressed="true"] .dz-sw::after{transform:translateX(18px)}
+.dz-spoil{margin:8px 0 12px;padding:12px 14px;border-radius:16px;font-size:14px;line-height:1.45;display:flex;gap:10px;align-items:flex-start;background:#FFF1D6;color:#6A3A0A}
+.dz-spoil.ahead{background:#E8F0FF;color:#1E3A6A}
+html[data-mf="dusk"] .dz-spoil{background:rgba(233,162,59,.16);color:#FFE1A8}html[data-mf="dusk"] .dz-spoil.ahead{background:rgba(90,134,214,.18);color:#CFE0FF}
+.dz-spoil svg{width:20px;height:20px;flex:none;margin-top:1px}
+.dz-spoil button{margin-top:6px;border:0;border-radius:99px;padding:6px 12px;font:800 12.5px var(--f-body);background:rgba(0,0,0,.1);color:inherit;cursor:pointer}
+.dz-pair{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;margin:6px 0 2px;font-size:12.5px;text-align:center}
+.dz-pair b{display:block;font-size:15px}
+.dz-res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:2px 0 12px}
+.dz-empty{text-align:center;padding:18px 10px;font-size:14px;opacity:.8}
+.dz-src{font-size:11px;opacity:.6;text-align:center;margin:14px 0 4px}
+.dz-pols{margin-top:6px}
+</style>
+<script>
+/* ===== v2.10: Perde > Dizi — öneriler, bölüm takibi, birlikte izleme, nostalji TV odası ===== */
+Object.assign(YI,{
+ dztv:'<rect x="3" y="6.5" width="18" height="12.5" rx="2.5"/><path d="M8.5 3l3.5 3.5L15.5 3M8 21.5h8"/>',
+ dzsrch:'<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/>',
+ dzplus:'<path d="M12 5v14M5 12h14"/>',
+ dzwave:'<path d="M3 12h2l2-5 3 10 3-8 2 5 2-2h4"/>',
+ dzsush:'<circle cx="12" cy="12" r="8.5"/><path d="M9 10h.01M15 10h.01M9.5 15.5h5"/>',
+ dzrun:'<path d="M5 12h9M10 7l5 5-5 5M19 5v14"/>'
+});
+const DZ_MOOD={esim:["heart","Ruh eşimle"],kisa:["clock","40 dakikam var"],hafif:["sun","Kafamı boşaltayım"],gul:["smile","Gülmek istiyorum"],agla:["rain","Ağlamak istiyorum"],sur:["flame","Sürükleyici"],ask:["ring","Aşk"],kiz:["coffee","Kız kıza"],nost:["reel","Nostalji"]};
+const DZ_PL={netflix:"Netflix",disney:"Disney+",prime:"Prime Video",hbo:"HBO / Max",apple:"Apple TV+",tr:"Türk platformları",tv:"TV kanalları"};
+/* [id, ad, orijinal ad (arama için), platform, başlangıç, bitiş, yerli?, ruh halleri, tek cümle, renk1, renk2, ikon, mini?] */
+const DZ=[
+ ["kulup","Kulüp","Kulüp","netflix",2021,2023,1,["agla","sur","kiz","nost"],"50'lerin İstanbul'unda bir gazino, hapisten yeni çıkmış bir anne ve kızının ona açılmayan kalbi.","#B8304E","#3A0A16","music"],
+ ["birbaskadir","Bir Başkadır","Bir Başkadır","netflix",2020,2020,1,["agla"],"Bir terapistin koltuğunda kesişen birbirine hiç benzemeyen hayatlar; tek sezon, derin bir nefes.","#C8702E","#4A1E14","leaf",1],
+ ["kusucusu","Kuş Uçuşu","Kuş Uçuşu","netflix",2023,2024,1,["ask","hafif","kiz"],"Sosyal medya, kariyer ve aşk arasında sıkışmış İstanbullu gençlerin tatlı karmaşası.","#E07A9A","#6A1E46","heart"],
+ ["ersan","Erşan Kuneri","Erşan Kuneri","netflix",2022,2024,1,["gul","nost"],"80'lerin Yeşilçam'ında film çekmeye çalışan efsane bir yapımcı; kahkaha garantili nostalji.","#E9A23B","#6A3A0A","reel"],
+ ["ask101","Aşk 101","Aşk 101","netflix",2020,2021,1,["ask","hafif","nost"],"90'larda bir lise, kovulmak üzere olan dört arkadaş ve bir öğretmeni aşık etme planı.","#F27C8A","#7A2A4A","heart"],
+ ["kubra","Kübra","Kübra","netflix",2024,2025,1,["sur"],"Telefonuna gelen gizemli mesajlar bir mahallenin bütün dengesini değiştiriyor.","#4A6A8A","#14243A","chat"],
+ ["atiye","Atiye","Atiye","netflix",2019,2021,1,["sur","kiz"],"Bir ressamın Göbeklitepe'deki bir sembolle başlayan, geçmişe uzanan büyülü yolculuğu.","#7A5ABA","#241A4A","stars"],
+ ["sahsiyet","Şahsiyet","Şahsiyet","tr",2018,2018,1,["sur"],"Hafızası silinmeye başlayan emekli bir adliye memurunun son büyük hesaplaşması.","#5A6A5A","#1A221A","key",1],
+ ["alef","Alef","Alef","tr",2020,2022,1,["sur"],"İstanbul'da semboller bırakan bir katil ve onu çözmeye çalışan iki dedektif.","#3A5A7A","#101A2A","eye"],
+ ["gibi","Gibi","Gibi","tr",2021,0,1,["gul","kisa"],"İki arkadaşın sıradan günlük meselelerden çıkardığı absürt, dakikası dakikasına kahkaha.","#7FBF6A","#2A5A2A","smile"],
+ ["prens","Prens","Prens","disney",2023,2024,1,["gul","esim"],"Masal krallığında sorumsuz bir prens ve kahkaha dolu bir taht kavgası.","#E9C46A","#7A4A14","crown"],
+ ["masumlar","Masumlar Apartmanı","Masumlar Apartmanı","tv",2020,2022,1,["agla","kiz"],"Temizlik takıntılı kardeşler ve onların kırık geçmişine dokunan bir aşk.","#8AA6C8","#2A3A5A","home"],
+ ["kizilcik","Kızılcık Şerbeti","Kızılcık Şerbeti","tv",2022,0,1,["kiz","hafif"],"Birbirine hiç benzemeyen iki ailenin evlilikle aynı sofraya oturması.","#D94A6A","#5A1426","coffee"],
+ ["yali","Yalı Çapkını","Yalı Çapkını","tv",2022,2025,1,["ask"],"Gaziantep'ten İstanbul'a uzanan, kavgalı başlayıp tutkuyla süren bir evlilik.","#C2507A","#3A1E3A","heart"],
+ ["yargi","Yargı","Yargı","tv",2021,2024,1,["sur","esim"],"Bir savcı, bir avukat ve onları aynı davada karşı karşıya getiren bir cinayet.","#4A5A7A","#141A2A","shield"],
+ ["cukurova","Bir Zamanlar Çukurova","Bir Zamanlar Çukurova","tv",2018,2022,1,["ask","agla"],"Pamuk tarlalarında başlayan bir kaçış; toprak, güç ve aşk üzerine bir destan.","#C8A46A","#5A3A14","sprout"],
+ ["bridgerton","Bridgerton","Bridgerton","netflix",2020,0,0,["ask","kiz"],"Londra sosyetesinde balolar, dedikodu mektupları ve kalp çarptıran evlilik sezonu.","#8FB6E8","#3A4A8A","dress"],
+ ["emily","Emily Paris'te","Emily in Paris","netflix",2020,0,0,["hafif","kiz","kisa"],"Chicago'dan Paris'e taşınan bir pazarlamacı; kruvasan, moda ve karmakarışık aşklar.","#F2A0B8","#8A2A5A","heart"],
+ ["crown","The Crown","The Crown","netflix",2016,2023,0,["sur"],"Bir kraliçenin genç yaşta taç giymesinden itibaren saray içinden bir ömür.","#C9A64A","#3A2A0A","crown"],
+ ["wednesday","Wednesday","Wednesday","netflix",2022,0,0,["sur","kiz"],"Addams ailesinin en soğukkanlı kızı yatılı okulda bir gizemin peşinde.","#5A5A6A","#141418","moon"],
+ ["stranger","Stranger Things","Stranger Things","netflix",2016,2025,0,["sur","nost","esim"],"80'lerde küçük bir kasaba, kaybolan bir çocuk ve bisikletli dört arkadaş.","#C2304A","#1A0A10","bike"],
+ ["gambit","Vezir Gambiti","The Queen's Gambit","netflix",2020,2020,0,["sur","kiz"],"Yetimhanede satrancı keşfeden bir kızın dünya şampiyonluğuna uzanan yolu.","#4F7A6A","#1E3A33","crown",1],
+ ["dark","Dark","Dark","netflix",2017,2020,0,["sur","esim"],"Alman bir kasabada kaybolan çocuklar ve zamanın içinde düğümlenen dört aile.","#3A4A5A","#0A1018","clock"],
+ ["casa","La Casa de Papel","La Casa de Papel","netflix",2017,2021,0,["sur","esim"],"Kırmızı tulumlar, Dalí maskeleri ve Profesör'ün kusursuz soygun planı.","#C2304A","#3A0A10","mask"],
+ ["crash","Crash Landing on You","Crash Landing on You","netflix",2019,2020,0,["ask","agla"],"Yamaç paraşütüyle Kuzey Kore'ye düşen bir varis ve onu saklayan bir asker.","#E07A9A","#4A1E3A","heart"],
+ ["virgin","Virgin River","Virgin River","netflix",2019,0,0,["ask","hafif"],"Yeni bir başlangıç için küçük bir dağ kasabasına taşınan bir hemşire.","#6A9A7A","#1E3A2A","leaf"],
+ ["ginny","Ginny & Georgia","Ginny & Georgia","netflix",2021,0,0,["kiz","hafif"],"Genç bir anne ve ergen kızı; yeni bir şehir, eski sırlar.","#F2A06A","#7A3A2A","home"],
+ ["annee","Anne with an E","Anne with an E","netflix",2017,2019,0,["agla","hafif","kiz"],"Kızıl saçlı, hayal gücü taşan bir yetim ve onu evlat edinen kardeşler.","#E9A26A","#5A3A1E","book"],
+ ["adolescence","Adolescence","Adolescence","netflix",2025,2025,0,["agla","sur"],"Tek planda çekilmiş dört bölüm; bir ailenin en zor gününe yakından bakış.","#5A6A7A","#14181E","home",1],
+ ["squid","Squid Game","Squid Game","netflix",2021,2025,0,["sur"],"Borç batağındaki insanlar, çocuk oyunları ve ölümcül bir ödül.","#E0457F","#14403A","stars"],
+ ["onlymurders","Only Murders in the Building","Only Murders in the Building","disney",2021,0,0,["gul","sur","esim","kisa"],"Aynı apartmanda oturan üç podcast meraklısı bir cinayeti çözmeye girişiyor.","#E9A23B","#5A2A0A","mic"],
+ ["bear","The Bear","The Bear","disney",2022,0,0,["sur","kisa"],"Ailesinden kalan dağınık sandviç dükkânını ayağa kaldırmaya çalışan bir şef.","#4A6A8A","#14202A","meal"],
+ ["modern","Modern Family","Modern Family","tv",2009,2020,0,["gul","kisa","esim"],"Üç ailenin birbirine karışan, kameraya itiraflı tatlı kaosu.","#7FBFD8","#2A5A7A","home"],
+ ["shogun","Shōgun","Shogun","disney",2024,0,0,["sur","esim"],"1600'lerin Japonya'sında bir lord, bir denizci ve iki dünya arasında bir tercüman.","#8A2A2A","#1A0A0A","mountain"],
+ ["himym","Annenizle Nasıl Tanıştım","How I Met Your Mother","tv",2005,2014,0,["gul","ask","kisa","esim"],"Ted, çocuklarına annelerini nasıl bulduğunu anlatıyor; dokuz sezon sürüyor.","#E9A26A","#5A3A1E","coffee"],
+ ["greys","Grey's Anatomy","Grey's Anatomy","tv",2005,0,0,["ask","agla","kiz"],"Seattle'da bir hastane, nöbetler, ameliyatlar ve hiç bitmeyen aşk dramları.","#6AA6C8","#1E3A5A","heart"],
+ ["tedlasso","Ted Lasso","Ted Lasso","apple",2020,0,0,["gul","hafif"],"Futboldan anlamayan iyi kalpli bir Amerikalı İngiliz takımının başına geçiyor.","#E9C46A","#2A4A8A","smile"],
+ ["severance","Severance","Severance","apple",2022,0,0,["sur","esim"],"İş hafızasını evden ayıran bir ameliyat; ofisteki sen, evdeki seni tanımıyor.","#6A8AA6","#14202A","key"],
+ ["slowhorses","Slow Horses","Slow Horses","apple",2022,0,0,["sur"],"Gözden düşmüş casusların sürgün edildiği ofisten çıkan beklenmedik kahramanlar.","#7A6A4A","#1E1A10","eye"],
+ ["fleabag","Fleabag","Fleabag","prime",2016,2019,0,["gul","kisa","kiz"],"Londra'da kafesini ayakta tutmaya çalışan, bize göz kırpan dağınık bir kadın.","#C2304A","#3A0A16","coffee"],
+ ["maisel","Muhteşem Bayan Maisel","The Marvelous Mrs. Maisel","prime",2017,2023,0,["gul","kiz","nost"],"50'lerin New York'unda ev hanımlığından stand-up sahnesine.","#E07A9A","#2A4A7A","mic"],
+ ["whitelotus","The White Lotus","The White Lotus","hbo",2021,0,0,["sur","esim"],"Lüks bir tatil otelinde bir hafta; misafirler, çalışanlar ve bir ceset.","#6AC8B8","#1E4A5A","sun"],
+ ["biglittle","Big Little Lies","Big Little Lies","hbo",2017,2019,0,["sur","kiz"],"Sahil kasabasında beş anne, bir okul kavgası ve bir sır.","#5A8AA6","#14283A","wave"],
+ ["lastofus","The Last of Us","The Last of Us","hbo",2023,0,0,["sur","agla","esim"],"Yıkılmış bir dünyada bir kaçakçı ve korumak zorunda olduğu bir kız.","#6A7A4A","#1A2010","road"],
+ ["satc","Sex and the City","Sex and the City","hbo",1998,2004,0,["kiz","gul","nost","kisa"],"New York'ta dört kadın arkadaş, kahvaltılar, aşklar ve ayakkabılar.","#E07AB0","#5A1E4A","shoe"],
+ ["friends","Friends","Friends","tv",1994,2004,0,["gul","nost","kisa","esim"],"Central Perk'te kahve, altı arkadaş ve on sezonluk kahkaha.","#E9A23B","#7A2A4A","coffee"],
+ ["gilmore","Gilmore Girls","Gilmore Girls","tv",2000,2007,0,["hafif","kiz","nost"],"Hızlı konuşan bir anne-kız, kahve bağımlılığı ve Stars Hollow kasabası.","#E9A26A","#7A3A1E","coffee"],
+ ["downton","Downton Abbey","Downton Abbey","tv",2010,2015,0,["nost","kiz","esim"],"İngiliz bir şatoda aristokrat bir aile ve alt kattaki hizmetkârlar.","#8A7A5A","#2A2010","home"],
+ ["normalpeople","Normal People","Normal People","tv",2020,2020,0,["ask","agla"],"İrlanda'da okuldan üniversiteye uzanan, gidip gelen ilk aşk.","#7A9A8A","#1E2A2A","heart",1],
+ ["sherlock","Sherlock","Sherlock","tv",2010,2017,0,["sur","esim"],"Modern Londra'da Sherlock Holmes ve Dr. Watson; her bölüm bir film gibi.","#3A4A5A","#0A1018","key"],
+ ["pp95","Aşk ve Gurur","Pride and Prejudice","tv",1995,1995,0,["ask","nost","kiz"],"Elizabeth Bennet ve Bay Darcy; klasik romanın en sevilen uyarlaması.","#C8A46A","#4A3A1E","quill",1],
+ ["office","The Office","The Office","tv",2005,2013,0,["gul","kisa"],"Sıkıcı bir kâğıt şirketinin ofisinde belgesel kamerası ve utanç verici bir patron.","#8AA6C8","#2A3A5A","pen"]];
+/* nostalji TV odası: [id, ad, yıllar, tek cümle] */
+const DZ_ERA=[["90'lar","Tüplü televizyon, Pazar akşamı",[
+  ["n-bizimkiler","Bizimkiler","1989–2002","Bir apartmanın bütün komşuları; Türkiye'nin ortak salonu."],["n-superbaba","Süper Baba","1993–1997","Eşini kaybetmiş bir babanın üç çocukla imtihanı."],["n-muhtarlar","Mahallenin Muhtarları","1992–2004","Sapsızlar ve Kadıköy'ün en sevilen mahallesi."],["n-demet","Bir Demet Tiyatro","1995–2002","Sahne arkası kavgalar, Ziya ve Ofelya."],["n-ferhunde","Ferhunde Hanımlar","1993–1994","Kız kardeşler, yalı ve bitmeyen atışmalar."],["n-cicek","Çiçek Taksi","1995–1999","Bir taksi durağından mahalle dostluğu."]]],
+ ["2000'ler","Kumandası kayıp, akşamlar uzun",[
+  ["n-yedi","Yedi Numara","2000–2003","Bir apartmanın 7 numarasında koca bir aile."],["n-tatli","Tatlı Hayat","2001–2004","Kaynana, gelin ve ev içi komedi."],["n-cocuklar","Çocuklar Duymasın","2002–2010","Haluk ile Meltem'in bitmeyen kavgası."],["n-ekmek","Ekmek Teknesi","2002–2005","Bir mahalle fırını ve İzzet'in hikâyesi."],["n-avrupa","Avrupa Yakası","2004–2009","Nişantaşı'nda Burhan Altıntop ve tayfası."],["n-yabanci","Yabancı Damat","2004–2007","Rodos'tan gelen damat, Gaziantepli bir aile."],["n-sihirli","Sihirli Annem","2003–2009","Büyü yapabilen bir anne; çocuklukların klasiği."],["n-gumus","Gümüş","2005–2007","Saf bir kızın zengin bir ailenin gelini olması."],["n-askimemnu","Aşk-ı Memnu","2008–2010","Bihter, Behlül ve yalıda yasak bir aşk."],["n-yaprak","Yaprak Dökümü","2006–2010","Ali Rıza Bey'in ailesi ve dağılan değerler."]]],
+ ["2010'lar","Ekranlar inceldi, diziler uzadı",[
+  ["n-ezel","Ezel","2009–2011","İhanete uğrayan bir adamın yeni yüzle dönüşü."],["n-fatmagul","Fatmagül'ün Suçu Ne?","2010–2012","Hayatı bir gecede değişen bir kızın direnişi."],["n-leyla","Leyla ile Mecnun","2011–2013","Absürt mizahın kült dizisi; Erdal Bakkal'a selam."],["n-behzat","Behzat Ç.","2010–2013","Ankara'da huysuz bir komiser ve ekibi."],["n-muhtesem","Muhteşem Yüzyıl","2011–2014","Kanuni'nin sarayı, Hürrem ve entrikalar."],["n-medcezir","Medcezir","2013–2015","Sahil kasabasından zengin bir dünyaya."],["n-kardes","Kardeş Payı","2014–2015","Aile ve para üzerine kahkaha dolu bölümler."],["n-kiralik","Kiralık Aşk","2015–2017","Parayla başlayan bir oyun, gerçek bir aşka döner."]]]];
+const DZS={tab:0,mood:"",pl:"",q:"",res:null,era:1,pr:{},prAt:0};
+function dzSt(){let S;try{S=JSON.parse(localStorage.getItem("mf-dizi")||"null");}catch(e){}S=S||{};S.l=S.l||{};S.tv=S.tv||{};S.row=S.row||{};return S;}
+function dzSave(S){try{localStorage.setItem("mf-dizi",JSON.stringify(S));}catch(e){}}
+function dzNost(id){for(const E of DZ_ERA)for(const x of E[2])if(x[0]===id)return x;return null;}
+function dzGet(id){const S=dzSt();const c=DZ.find(x=>x[0]===id);if(c)return {id,n:c[1],q:c[2],pl:c[3],y0:c[4],y1:c[5],tr:c[6],m:c[7],line:c[8],a:c[9],b:c[10],ic:c[11],mini:!!c[12]};
+ const n=dzNost(id);if(n){const [y0,y1]=n[2].split("–").map(Number);return {id,n:n[1],q:n[1],pl:"tv",y0,y1,tr:1,m:["nost"],line:n[3],a:"#C8A46A",b:"#5A3A14",ic:"dztv"};}
+ const L=S.l[id];if(L&&L.meta){const M=L.meta;return {id,n:M.n,q:M.n,pl:"",net:M.net,y0:M.y0,y1:M.y1,tr:0,m:[],line:M.line||"",a:"#8A5A9A",b:"#2A1A3A",ic:"dztv",img:M.img,tid:M.tid};}return null;}
+function dzYears(d){return d.y0?(d.y1===d.y0?String(d.y0):d.y0+"–"+(d.y1?d.y1:"")):"";}
+function dzPlName(d){return d.net||DZ_PL[d.pl]||"";}
+function dzImgOf(d){const S=dzSt();const t=S.tv[d.id];return d.img||(t&&t.img)||"";}
+function dzPoster(d,cls){const u=dzImgOf(d);const src=u?spImg(u,cls==="hd"||cls==="big"?520:340):"";
+ return `<span class="spp ${src?"has-img ":""}${cls||""}" style="--a:${d.a};--b:${d.b}" data-dzp="${esc(d.id)}">${src?`<img class="spp-img" src="${src}" alt="" loading="lazy" decoding="async" onerror="this.closest('.spp').classList.remove('has-img');this.remove()">`:""}<span class="spp-g" aria-hidden="true"></span><span class="spp-m">${ySvg(d.ic)}</span><b>${esc(d.n)}</b><small>${dzYears(d)}${dzPlName(d)?" · "+esc(dzPlName(d)):""}</small></span>`;}
+/* --- TVMaze: afiş ve bölüm listesi (anahtarsız, ücretsiz) --- */
+const DZQ={q:[],busy:false};
+async function dzTvFetch(u){try{const r=await fetch("https://api.tvmaze.com"+u);if(r.status===404)return null;if(!r.ok)return undefined;return await r.json();}catch(e){return undefined;}}
+function dzTvNeed(id){const t=dzSt().tv[id];return !t||(!t.tid&&Date.now()-(t.at||0)>7*864e5);}
+function dzTvQueue(id,pri){if(!dzTvNeed(id))return;const k=DZQ.q.indexOf(id);if(k>=0){if(!pri)return;DZQ.q.splice(k,1);}pri?DZQ.q.unshift(id):DZQ.q.push(id);dzTvRun();}
+async function dzTvRun(){if(DZQ.busy)return;DZQ.busy=true;while(DZQ.q.length){const id=DZQ.q.shift();const d=dzGet(id);if(!d||!dzTvNeed(id))continue;
+  const j=await dzTvFetch("/singlesearch/shows?q="+encodeURIComponent(d.q));if(j===undefined){DZQ.q.unshift(id);await new Promise(r=>setTimeout(r,4000));if(navigator.onLine===false)break;continue;}
+  const S=dzSt();const y=j&&j.premiered?+j.premiered.slice(0,4):0;const ok=j&&(!d.y0||!y||Math.abs(y-d.y0)<=2);
+  S.tv[id]=ok?{tid:j.id,img:(j.image&&(j.image.original||j.image.medium))||"",at:Date.now()}:{tid:0,at:Date.now()};dzSave(S);
+  if(ok&&S.tv[id].img)document.querySelectorAll(`[data-dzp="${CSS.escape(id)}"]`).forEach(el=>{if(el.classList.contains("has-img"))return;const im=document.createElement("img");im.className="spp-img";im.alt="";im.src=spImg(S.tv[id].img,el.classList.contains("hd")||el.classList.contains("big")?520:340);im.onerror=()=>{el.classList.remove("has-img");im.remove();};el.prepend(im);el.classList.add("has-img");});
+  await new Promise(r=>setTimeout(r,450));}DZQ.busy=false;}
+async function dzEps(d){const S=dzSt();const t=S.tv[d.id]||{};const tid=d.tid||t.tid;if(!tid)return null;if(t.ns&&Date.now()-(t.nsAt||0)<3*864e5)return t.ns;
+ const j=await dzTvFetch(`/shows/${tid}/episodes`);if(!Array.isArray(j))return t.ns||null;const ns=[];j.forEach(e=>{if(e.season>0&&e.number>0)ns[e.season-1]=Math.max(ns[e.season-1]||0,e.number);});for(let i=0;i<ns.length;i++)ns[i]=ns[i]||0;
+ const S2=dzSt();S2.tv[d.id]=Object.assign(S2.tv[d.id]||{tid,at:Date.now()},{ns,nsAt:Date.now()});dzSave(S2);return ns;}
+function dzObserve(P){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);dzTvQueue(e.target.dataset.dzp);}}),{rootMargin:"300px"});P.querySelectorAll("[data-dzp]").forEach(el=>{if(!el.classList.contains("has-img"))io.observe(el);});}
+/* --- ilerleme --- */
+const dzV=e=>e?(e.se||1)*1000+(e.ep||0):0;
+const dzLbl=e=>e&&e.ep?`${e.se||1}. sezon · ${e.ep}. bölüm`:"Henüz başlamadın";
+function dzPct(d,e){const t=dzSt().tv[d.id];const ns=t&&t.ns;if(!e||!e.ep)return 0;if(!ns||!ns.length)return Math.min(.95,.08+(e.se-1)*.2+e.ep*.02);const tot=ns.reduce((a,b)=>a+b,0)||1;let done=0;for(let i=0;i<(e.se||1)-1;i++)done+=ns[i]||0;return Math.min(1,(done+e.ep)/tot);}
+function dzCard(d,cls){const S=dzSt();const e=S.l[d.id];const pct=e&&e.st==="izliyor"?dzPct(d,e):0;
+ return `<button type="button" class="dz-card ${cls||""}" data-dz="${esc(d.id)}">${dzPoster(d)}${pct?`<span class="dz-prog"><i style="width:${Math.round(pct*100)}%"></i></span>`:""}${e&&e.st==="bitti"?`<i class="spc-ok">${ySvg("check")}</i>`:e&&e.st==="liste"?`<i class="spc-ok w">${ySvg("bookmark")}</i>`:e&&e.st==="izliyor"?`<i class="spc-ok w">${ySvg("eye")}</i>`:""}</button>`;}
+const dzRow=(t,L,sub)=>L.length?`<div class="kthead"><span>${t}</span>${sub?`<small>${sub}</small>`:""}</div><div class="ktrow sprow">${L.map(d=>dzCard(d)).join("")}</div>`:"";
+function dzAll(){return DZ.map(x=>dzGet(x[0]));}
+function dzWeekPick(){const L=dzAll().filter(d=>d.m.includes("esim")||d.m.includes("ask"));return L[Math.floor(Date.now()/(7*864e5))%L.length];}
+/* --- ruh eşinin ilerlemesi (Biz ikimiz) --- */
+const dzMe=()=>(sbSess()||{}).uid;
+async function dzPrPull(force){if(!CP.c||navigator.onLine===false)return;if(!force&&Date.now()-DZS.prAt<60000)return;DZS.prAt=Date.now();
+ const r=await sbReq("GET",`couple_items?select=id,author,data,updated_at&couple_id=eq.${CP.c.id}&kind=eq.dizi&order=updated_at.desc&limit=200`);if(!Array.isArray(r))return;
+ const me=dzMe(),P={},S=dzSt();r.forEach(x=>{const d=x.data||{};if(!d.id)return;if(x.author===me){if(!S.row[d.id])S.row[d.id]=x.id;}else if(!P[d.id])P[d.id]=Object.assign({},d,{at:x.updated_at});});dzSave(S);DZS.pr=P;}
+async function dzPrPush(id){if(!CP.c)return;const S=dzSt(),e=S.l[id],d=dzGet(id);if(!e||!d||e.st==="yok")return;const data={id,n:d.n,st:e.st,se:e.se||1,ep:e.ep||0,ortak:!!e.ortak,meta:S.l[id].meta||null};
+ const rid=S.row[id];if(rid){const r=await sbReq("PATCH",`couple_items?id=eq.${rid}`,{data,updated_at:new Date().toISOString()},"return=minimal");if(r!==null)return;}
+ const r=await sbReq("POST","couple_items",{couple_id:CP.c.id,kind:"dizi",data},"return=representation");if(Array.isArray(r)&&r[0]){const S2=dzSt();S2.row[id]=r[0].id;dzSave(S2);}}
+function dzSet(id,patch,meta){const S=dzSt();const e=S.l[id]=Object.assign(S.l[id]||{se:1,ep:0},patch,{at:Date.now()});if(meta)e.meta=meta;dzSave(S);dzPrPush(id);return e;}
+
+/* --- Dizi sekmesi --- */
+function dzHTML(){const S=dzSt();const f=dzWeekPick();const fe=S.l[f.id];let H="";
+ const cont=Object.keys(S.l).filter(id=>S.l[id].st==="izliyor").map(dzGet).filter(Boolean).sort((a,b)=>(S.l[b.id].at||0)-(S.l[a.id].at||0));
+ const pr=Object.values(DZS.pr||{}).filter(p=>p.ortak||(S.l[p.id]&&S.l[p.id].ortak));
+ if(pr.length&&CP.c){const pn=(CP.c.partner_name||"Ruh eşin").split(" ")[0];H+=`<div class="kthead"><span>Birlikte izlediklerimiz</span><small>${esc(pn)} ile</small></div><div class="dz-cont">${pr.map(p=>{const d=dzGet(p.id)||(p.meta?{id:p.id,n:p.n,a:"#8A5A9A",b:"#2A1A3A",ic:"dztv",img:p.meta.img,y0:p.meta.y0,m:[]}:null);if(!d)return "";const e=S.l[p.id];const me=dzV(e),o=dzV(p);
+   return `<button type="button" class="dz-cw" data-dz="${esc(p.id)}" data-meta='${p.meta?esc(JSON.stringify(p.meta)).replace(/'/g,"&#39;"):""}'>${dzPoster(d,"xs")}<span><b>${esc(d.n)}</b><small>Sen: ${e&&e.ep?`S${e.se}·B${e.ep}`:"—"} · ${esc(pn)}: ${p.ep?`S${p.se}·B${p.ep}`:"—"}</small><span class="dz-pt">${!e||!e.ep?"Seni bekliyor":me>o?"Öndesin, spoiler yok":me<o?`${esc(pn)} önde`:"Aynı bölümdesiniz"}</span></span></button>`;}).join("")}</div>`;}
+ if(cont.length)H+=`<div class="kthead"><span>Kaldığın yerden</span><small>${cont.length}</small></div><div class="dz-cont">${cont.map(d=>{const e=S.l[d.id];return `<div class="dz-cw" data-dz="${esc(d.id)}" role="button" tabindex="0">${dzPoster(d,"xs")}<span><b>${esc(d.n)}</b><small>${dzLbl(e)}</small><span class="dz-bar"><i style="width:${Math.round(dzPct(d,e)*100)}%"></i></span><button type="button" class="dz-p1" data-dzp1="${esc(d.id)}">${ySvg("dzplus")}1 bölüm</button></span></div>`;}).join("")}</div>`;
+ H+=`<button type="button" class="dz-feat" data-dz="${f.id}" style="--a:${f.a};--b:${f.b}">${dzPoster(f,"big")}<span class="dzf-t"><small>Bu haftanın dizisi</small><strong>${esc(f.n)}</strong><em>${esc(f.line)}</em><span class="dzf-a">${fe&&fe.st==="izliyor"?dzLbl(fe):fe&&fe.st==="bitti"?"Bitirdin":"Bu akşam başla →"}</span></span></button>`;
+ H+=`<label class="dz-search">${ySvg("dzsrch")}<input type="search" id="dz-q" placeholder="Bir dizi ara: adını yaz" value="${esc(DZS.q)}" enterkeyhint="search" autocomplete="off"></label><div id="dz-res"></div>`;
+ H+=`<div class="dz-chips" role="group" aria-label="Ruh hâli">${Object.entries(DZ_MOOD).map(([k,[ic,l]])=>`<button type="button" data-dzm="${k}" aria-pressed="${DZS.mood===k}">${ySvg(ic)}${l}</button>`).join("")}</div>`;
+ H+=`<div class="dz-chips pl" role="group" aria-label="Platform"><button type="button" data-dzl="" aria-pressed="${!DZS.pl}">Hepsi</button>${Object.entries(DZ_PL).map(([k,l])=>`<button type="button" data-dzl="${k}" aria-pressed="${DZS.pl===k}">${l}</button>`).join("")}</div>`;
+ const A=dzAll();if(DZS.mood||DZS.pl){const L=A.filter(d=>(!DZS.mood||d.m.includes(DZS.mood))&&(!DZS.pl||d.pl===DZS.pl));H+=L.length?`<div class="sp-grid">${L.map(d=>dzCard(d)).join("")}</div>`:`<p class="dz-empty">Bu seçimde dizi yok; başka bir ruh hâli dene.</p>`;}
+ else{const day=(L,k)=>{try{return spDayPick(L,12,k);}catch(e){return L;}};
+  H+=dzRow("Ruh Eşimle Dizi Gecesi",day(A.filter(d=>d.m.includes("esim")),11),"ikiniz için");
+  H+=dzRow("Yerli yapımlar",day(A.filter(d=>d.tr),12));
+  H+=dzRow("Bir oturuşta biter",A.filter(d=>d.mini),"mini diziler");
+  H+=dzRow("Kız kıza maraton",day(A.filter(d=>d.m.includes("kiz")),13));
+  H+=dzRow("Kahkaha garantili",day(A.filter(d=>d.m.includes("gul")),14));
+  H+=dzRow("Bırakamayacaksın",day(A.filter(d=>d.m.includes("sur")),15),"bir bölüm daha…");}
+ H+=dzTvRoomHTML();
+ const done=Object.keys(S.l).filter(id=>S.l[id].st==="bitti").map(id=>({d:dzGet(id),e:S.l[id]})).filter(o=>o.d).sort((a,b)=>(b.e.d||"").localeCompare(a.e.d||""));
+ const want=Object.keys(S.l).filter(id=>S.l[id].st==="liste").map(dzGet).filter(Boolean);
+ if(want.length)H+=dzRow("İzleyeceğim diziler",want);
+ if(done.length)H+=`<div class="kthead"><span>Dizi polaroidlerim</span><small>${done.length}</small></div><div class="mhat sp-pols dz-pols">${done.map(({d,e})=>{const ph=PH["dz:"+d.id];return `<button type="button" class="mpol" data-dz="${esc(d.id)}" style="--a:${d.a};--b:${d.b}"><span class="clip"></span><span class="im">${ph?`<img src="${ph}" alt="">`:dzPoster(d,"in")}</span><b>${esc(e.cm||d.n)}</b><small>${spHearts(e.rt)} · ${mmDay(e.d)}</small></button>`;}).join("")}</div>`;
+ H+=`<p class="dz-src">Afiş ve bölüm bilgileri TVMaze'den gelir.</p>`;return H;}
+function dzTvRoomHTML(){const E=DZ_ERA[DZS.era]||DZ_ERA[1];const S=dzSt();
+ return `<section class="dz-tvr"><div class="kthead"><span>Nostalji TV odası</span><small>kanal çevir</small></div><div class="dz-tvset">
+  <svg class="dz-ant" viewBox="0 0 120 44" aria-hidden="true"><path d="M60 42L22 4M60 42L98 4" stroke="#3A2210" stroke-width="3" stroke-linecap="round"/><circle cx="22" cy="4" r="3.5" fill="#3A2210"/><circle cx="98" cy="4" r="3.5" fill="#3A2210"/><ellipse cx="60" cy="42" rx="14" ry="5" fill="#5A341E"/></svg>
+  <div class="dz-screen" id="dz-scr"><div class="dz-static"></div><div class="dz-scrh"><b>${E[0]}</b><small>${E[1]}</small></div><div class="dz-chan">${E[2].map(x=>`<button type="button" class="dz-show${S.l[x[0]]?" on":""}" data-dz="${x[0]}"><b>${esc(x[1])}</b><small>${x[2]}</small><em>${esc(x[3])}</em></button>`).join("")}</div></div>
+  <div class="dz-knobs">${DZ_ERA.map((e,i)=>`<button type="button" data-dze="${i}" aria-pressed="${i===DZS.era}">${e[0]}</button>`).join("")}</div></div></section>`;}
+function dzBind(P){P.querySelectorAll("[data-dz]").forEach(b=>b.onclick=ev=>{if(ev.target.closest("[data-dzp1]"))return;let m=null;try{m=b.dataset.meta?JSON.parse(b.dataset.meta):null;}catch(e){}dzOpen(b.dataset.dz,m);});
+ P.querySelectorAll("[data-dzp1]").forEach(b=>b.onclick=ev=>{ev.stopPropagation();dzStep(b.dataset.dzp1,1);});
+ P.querySelectorAll("[data-dzm]").forEach(b=>b.onclick=()=>{DZS.mood=DZS.mood===b.dataset.dzm?"":b.dataset.dzm;spRender();});
+ P.querySelectorAll("[data-dzl]").forEach(b=>b.onclick=()=>{DZS.pl=b.dataset.dzl;spRender();});
+ P.querySelectorAll("[data-dze]").forEach(b=>b.onclick=()=>{const i=+b.dataset.dze;if(i===DZS.era)return;DZS.era=i;const sec=P.querySelector(".dz-tvr");if(!sec)return;const t=document.createElement("div");t.innerHTML=dzTvRoomHTML();sec.replaceWith(t.firstElementChild);dzBind(P.querySelector(".dz-tvr"));const sc=document.getElementById("dz-scr");if(sc){sc.classList.add("zap");setTimeout(()=>sc.classList.remove("zap"),900);}try{navigator.vibrate&&navigator.vibrate(12);}catch(e){}});
+ const q=P.querySelector("#dz-q");if(q){let T=null;q.oninput=()=>{DZS.q=q.value;clearTimeout(T);T=setTimeout(dzSearch,450);};if(DZS.q&&DZS.res)dzResPaint();}
+ dzObserve(P);}
+async function dzSearch(){const q=DZS.q.trim();const R=document.getElementById("dz-res");if(!R)return;if(q.length<2){DZS.res=null;R.innerHTML="";return;}
+ const loc=DZ.filter(x=>trN(x[1]).includes(trN(q))||trN(x[2]).includes(trN(q))).map(x=>x[0]);R.innerHTML=`<p class="dz-empty">Arıyorum…</p>`;
+ const j=await dzTvFetch("/search/shows?q="+encodeURIComponent(q));if(DZS.q.trim()!==q)return;
+ DZS.res={loc,tv:Array.isArray(j)?j.slice(0,12).map(x=>x.show).filter(s=>s&&s.id):[] ,err:j===undefined};dzResPaint();}
+function dzMetaOf(s){const y0=s.premiered?+s.premiered.slice(0,4):0,y1=s.ended?+s.ended.slice(0,4):0;return {n:s.name,tid:s.id,img:(s.image&&(s.image.original||s.image.medium))||"",y0,y1:s.status==="Ended"?y1:0,net:(s.webChannel&&s.webChannel.name)||(s.network&&s.network.name)||"",g:(s.genres||[]).slice(0,3)};}
+function dzResPaint(){const R=document.getElementById("dz-res");if(!R||!DZS.res)return;const {loc,tv,err}=DZS.res;const S=dzSt();
+ const knownT=new Set(DZ.map(x=>(S.tv[x[0]]||{}).tid).filter(Boolean));
+ const items=loc.map(id=>({id,d:dzGet(id)})).concat(tv.filter(s=>!knownT.has(s.id)).map(s=>{const m=dzMetaOf(s);const id="tv"+s.id;return {id,m,d:{id,n:m.n,y0:m.y0,y1:m.y1,net:m.net,a:"#8A5A9A",b:"#2A1A3A",ic:"dztv",img:m.img,m:[]}};}));
+ R.innerHTML=items.length?`<div class="dz-res">${items.map(o=>`<button type="button" class="dz-card" data-dz="${esc(o.id)}" data-meta='${o.m?esc(JSON.stringify(o.m)).replace(/'/g,"&#39;"):""}'>${dzPoster(o.d)}</button>`).join("")}</div>`:`<p class="dz-empty">${err?"Şu an arayamadım; internetini kontrol eder misin?":"Bulamadım; başka türlü yazmayı dene."}</p>`;
+ dzBind(R);}
+
+/* --- dizi sayfası --- */
+function dzOpen(id,meta){let d=dzGet(id);if(!d&&meta){dzSet(id,{st:"yok"},meta);d=dzGet(id);}if(!d)return;const S=dzSt();const e=S.l[id]&&S.l[id].st!=="yok"?S.l[id]:null;
+ const u=dzImgOf(d);const yt="https://www.youtube.com/results?search_query="+encodeURIComponent(d.q+" "+(d.y0||"")+" fragman");
+ const p=(DZS.pr||{})[id];const pn=CP.c?(CP.c.partner_name||"Ruh eşin").split(" ")[0]:"";
+ let spoil="";if(CP.c&&p&&e&&(e.ortak||p.ortak)&&p.ep){const me=dzV(e),o=dzV(p);if(me>o)spoil=`<div class="dz-spoil">${ySvg("dzsush")}<span><b>Sus, spoiler yok!</b> ${esc(pn)} henüz ${p.se}. sezon ${p.ep}. bölümde; sen öndesin.<br><button type="button" id="dz-durt">${esc(pn)}’i dürt</button></span></div>`;
+  else if(me<o)spoil=`<div class="dz-spoil ahead">${ySvg("eye")}<span><b>${esc(pn)} senden önde!</b> ${p.se}. sezon ${p.ep}. bölüme gelmiş… Bensiz mi izledin diye sor bakalım.<br><button type="button" id="dz-durt">${esc(pn)}’e yaz</button></span></div>`;}
+ const O=ySheet("ysheet",`<div class="dz-hd" style="--a:${d.a};--b:${d.b}">${u?`<span class="dz-bg" style="background-image:url('${spImg(u,300)}')"></span>`:""}<button type="button" class="shs-x" aria-label="Kapat">✕</button>${dzPoster(d,"hd")}<div><h3>${esc(d.n)}</h3><p>${[dzYears(d),dzPlName(d),d.tr?"Yerli":"",d.mini?"Mini dizi":""].filter(Boolean).map(esc).join(" · ")}</p></div></div>
+  <div class="y-bd dz-bd">${d.line?`<p class="dz-line">${esc(d.line)}</p>`:""}${d.m&&d.m.length?`<div class="dz-tags">${d.m.map(k=>DZ_MOOD[k]?`<span>${ySvg(DZ_MOOD[k][0])}${DZ_MOOD[k][1]}</span>`:"").join("")}</div>`:""}
+  ${spoil}<div id="dz-trk"></div>
+  ${e&&e.st==="bitti"?`<div class="spf-seen"><div class="mep-pol sp-pol"><span class="clip"></span><span class="im">${PH["dz:"+id]?`<img src="${PH["dz:"+id]}" alt="">`:dzPoster(d,"in")}</span><p>${esc(e.cm||"")}</p><small>${spHearts(e.rt)} · ${mmDay(e.d)}</small></div>
+    <button type="button" class="mbtn mpz-sh" id="dz-sh"><span class="bk-pzi" aria-hidden="true"></span><b class="bk-pzw">Story'de Polaroidle</b><span class="bk-sharr" aria-hidden="true">↗</span></button><button type="button" class="sf-lnk" id="dz-edit">Düzenle</button></div>`
+   :`<div class="dz-acts">${e&&e.st==="izliyor"?`<button type="button" class="mcta" id="dz-fin">${ySvg("check")}Bitirdim</button>`:`<button type="button" class="mcta" id="dz-start">${ySvg("eye")}İzlemeye başla</button>`}<button type="button" class="mbtn${e&&e.st==="liste"?" on":""}" id="dz-want">${ySvg("bookmark")}${e&&e.st==="liste"?"Listemde":e&&e.st==="izliyor"?"Ara verdim":"İzleyeceğim"}</button></div>`}
+  ${CP.c?`<button type="button" class="dz-ortak" id="dz-ortak" aria-pressed="${!!(e&&e.ortak)}">${ySvg("heart")}<span><b>Ruh eşimle birlikte izliyoruz</b><small>Bölümlerinizi görürsünüz; öndeysen spoiler uyarısı gelir</small></span><span class="dz-sw"></span></button>`:""}
+  <a class="mbtn spf-yt" href="${yt}" target="_blank" rel="noopener">${ySvg("reel")}Fragmanı ara ↗</a></div>`,"spfilm");
+ const g=s=>O.querySelector(s);const bd=g(".dz-bd");
+ try{bd.prepend(rsBtn({k:"dizi",id,t:d.n,s:[dzYears(d),dzPlName(d)].filter(Boolean).join(" · "),meta:S.l[id]&&S.l[id].meta||null}));}catch(e){}
+ if(!u)dzTvQueue(id,1);
+ const re=()=>{dzOpen(id);if(step===96)spRender();};
+ if(g("#dz-start"))g("#dz-start").onclick=()=>{dzSet(id,{st:"izliyor"});re();};
+ if(g("#dz-want"))g("#dz-want").onclick=()=>{const c=dzSt().l[id];dzSet(id,{st:c&&c.st==="liste"?"yok":"liste"});re();};
+ if(g("#dz-fin"))g("#dz-fin").onclick=()=>dzDoneForm(id);if(g("#dz-edit"))g("#dz-edit").onclick=()=>dzDoneForm(id);if(g("#dz-sh"))g("#dz-sh").onclick=()=>dzShare(id);
+ if(g("#dz-ortak"))g("#dz-ortak").onclick=()=>{const c=dzSt().l[id];const on=!(c&&c.ortak);dzSet(id,{ortak:on,st:c&&c.st&&c.st!=="yok"?c.st:"izliyor"});if(on)sfToast(`${pn||"Ruh eşin"} artık bu dizide nerede olduğunu görecek`);re();};
+ if(g("#dz-durt"))g("#dz-durt").onclick=async ev=>{const b=ev.target;b.disabled=true;const me=dzSt().l[id];const t=dzV(me)>dzV(p)?`${d.n}'de seni bekliyorum! Ben ${me.se}. sezon ${me.ep}. bölümdeyim, sen de yetiş, spoiler vermem 🍿`:`${d.n}'de benden öndesin! Bensiz mi izledin? 😄 Ben ${me.se}. sezon ${me.ep}. bölümdeyim.`;const ok=await cpSend("msg",{t});b.textContent=ok?"Gönderildi":"Gönderemedim";};
+ if(e&&e.st==="izliyor")dzTrack(id);}
+async function dzTrack(id){const W=document.getElementById("dz-trk");if(!W)return;const d=dzGet(id);const e=dzSt().l[id]||{se:1,ep:0};let ns=(dzSt().tv[id]||{}).ns||null;
+ const paint=()=>{const e=dzSt().l[id]||{se:1,ep:0};const p=(DZS.pr||{})[id];const pv=p&&(p.ortak||e.ortak)?p:null;const se=W.dataset.se?+W.dataset.se:(e.se||1);
+  let body;if(ns&&ns.length){const n=ns[se-1]||0;body=`<div class="dz-seas">${ns.map((c,i)=>c?`<button type="button" data-dzs="${i+1}" aria-pressed="${i+1===se}">${i+1}. sezon</button>`:"").join("")}</div><div class="dz-eps">${Array.from({length:n},(_,k)=>{const v=se*1000+k+1;return `<button type="button" data-dzep="${k+1}" class="${v<=dzV(e)?"w":""}${pv&&v===dzV(pv)?" p":""}" aria-label="${se}. sezon ${k+1}. bölüm">${k+1}</button>`;}).join("")}</div>`;}
+  else body=`<div class="dz-man"><label>Sezon <button type="button" data-dzm2="se-">−</button><b>${e.se||1}</b><button type="button" data-dzm2="se+">+</button></label><label>Bölüm <button type="button" data-dzm2="ep-">−</button><b>${e.ep||0}</b><button type="button" data-dzm2="ep+">+</button></label></div>`;
+  W.innerHTML=`<div class="dz-trk"><h4>Neredeyim?<small>${dzLbl(e)}</small></h4>${pv?`<div class="dz-pair"><span><b>${e.ep?`S${e.se}·B${e.ep}`:"—"}</b>Sen</span>${ySvg("heart")}<span><b>${pv.ep?`S${pv.se}·B${pv.ep}`:"—"}</b>${esc((CP.c&&CP.c.partner_name||"O").split(" ")[0])}</span></div>`:""}${body}<button type="button" class="mcta dz-plus" id="dz-p1">${ySvg("dzplus")}Bir bölüm daha izledim</button>${pv?`<p class="dz-src">Mavi çerçeve: ruh eşinin bölümü</p>`:""}</div>`;
+  W.querySelectorAll("[data-dzs]").forEach(b=>b.onclick=()=>{W.dataset.se=b.dataset.dzs;paint();});
+  W.querySelectorAll("[data-dzep]").forEach(b=>b.onclick=()=>{const ep=+b.dataset.dzep;const cur=dzSt().l[id]||{};const same=cur.se===se&&cur.ep===ep;dzSet(id,same?{se,ep:ep-1}:{se,ep});paint();dzEndCheck(id,ns);});
+  W.querySelectorAll("[data-dzm2]").forEach(b=>b.onclick=()=>{const c=Object.assign({se:1,ep:0},dzSt().l[id]);const a=b.dataset.dzm2;if(a==="se+"){c.se++;c.ep=0;}if(a==="se-"&&c.se>1){c.se--;}if(a==="ep+")c.ep++;if(a==="ep-"&&c.ep>0)c.ep--;dzSet(id,{se:c.se,ep:c.ep});paint();});
+  W.querySelector("#dz-p1").onclick=()=>{dzStep(id,1,ns);delete W.dataset.se;paint();};};
+ paint();if(!ns){if(!dzSt().tv[id])await new Promise(r=>{dzTvQueue(id,1);let k=0;const t=setInterval(()=>{if(dzSt().tv[id]||++k>16){clearInterval(t);r();}},400);});ns=await dzEps(d);if(ns&&document.getElementById("dz-trk")===W){paint();}}}
+function dzStep(id,n,ns){ns=ns||(dzSt().tv[id]||{}).ns;const c=Object.assign({se:1,ep:0},dzSt().l[id]);c.ep+=n;if(ns&&ns[c.se-1]&&c.ep>ns[c.se-1]&&ns[c.se]){c.se++;c.ep=1;}dzSet(id,{st:"izliyor",se:c.se,ep:c.ep});
+ sfToast(`${dzGet(id).n}: ${c.se}. sezon ${c.ep}. bölüm`);if(step===96&&SP.tab==="dizi"&&!document.getElementById("dz-trk"))spRender();dzEndCheck(id,ns);}
+function dzEndCheck(id,ns){if(!ns||!ns.length)return;const e=dzSt().l[id];if(e&&e.se===ns.length&&e.ep>=ns[ns.length-1]&&!dzEndCheck.shown){dzEndCheck.shown=1;setTimeout(()=>{dzEndCheck.shown=0;sfToast("Son bölüm! Bitirdim deyip polaroidle 🎬");},600);}}
+/* --- bitirdim → polaroidle (her köşedeki gibi: önce uygulamada as, sonra story) --- */
+function dzDoneForm(id){const d=dzGet(id),S=dzSt(),old=S.l[id]||{};let rt=old.rt||0,ph=PH["dz:"+id]||null,ps=ph?(old.ps||"gal"):"poster";
+ const O=ySheet("ysheet",`<div class="shs-h"><div><small>Bitirdim</small><b>${esc(d.n)}</b></div><button type="button" class="shs-x" aria-label="Kapat">✕</button></div>
+  <div class="mm-form"><div class="sp-rt" id="dz-rt">${[1,2,3,4,5].map(n=>`<button type="button" data-rt="${n}" aria-label="${n}">${ySvg("heart")}</button>`).join("")}</div>
+  <div class="bk-pick2 mpick"><span class="bp-l">Polaroidinde ne görünsün?</span><div class="bp-o" id="dz-pk"></div></div>
+  <textarea class="sf-in" id="dz-cm" rows="2" maxlength="140" placeholder="Bir cümleyle: bu dizi sende ne bıraktı?">${esc(old.cm||"")}</textarea>
+  <button type="button" class="mcta bk-hang mpz-hang" id="dz-ok"><span class="bk-pzi" aria-hidden="true"></span><b class="bk-pzw">Polaroidle</b></button></div>`);
+ const q=s=>O.querySelector(s);const drawRt=()=>O.querySelectorAll("[data-rt]").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.rt<=rt));drawRt();O.querySelectorAll("[data-rt]").forEach(b=>b.onclick=()=>{rt=+b.dataset.rt;drawRt();});
+ const pk=()=>{const B=q("#dz-pk");B.innerHTML=`<button type="button" data-ps="poster" aria-pressed="${ps==="poster"}"><span class="bp-i">${dzPoster(d,"xs")}</span>Afiş</button><button type="button" data-ps="me" aria-pressed="${ps==="me"}"><span class="bp-i">${PH.me?`<img src="${PH.me}" alt="">`:ySvg("smile")}</span>Ben</button><label data-ps="gal" aria-pressed="${ps==="gal"}" role="button"><input type="file" accept="image/*" hidden><span class="bp-i">${ps==="gal"&&ph?`<img src="${ph}" alt="">`:ySvg("camera")}</span>Galeriden</label>`;
+  B.querySelectorAll("[data-ps]").forEach(b=>{const inp=b.querySelector("input");if(inp){inp.onchange=()=>{const fl=inp.files&&inp.files[0];if(!fl)return;phRead(fl,x=>{ph=x;ps="gal";pk();},{w:900,h:900});};return;}b.onclick=()=>{ps=b.dataset.ps;ph=ps==="me"?(PH.me||null):null;pk();};});};pk();
+ q("#dz-ok").onclick=async()=>{const first=old.st!=="bitti";if(ps==="poster"){const u=dzImgOf(d);if(u){const x=await dzImgData(spImg(u,700));if(x)ph=x;}}
+  dzSet(id,{st:"bitti",cm:(q("#dz-cm").value||"").trim(),rt,d:old.d||dkey(),ps});if(ph){PH["dz:"+id]=ph;if(!phSave())delete PH["dz:"+id];}else{delete PH["dz:"+id];try{phSave();}catch(_){}}
+  O._close();if(first)try{mfConfetti("Bir dizi daha bitti!",["#E9C46A","#C2304A","#fff","#FFB38A"],"linear-gradient(135deg,#8E1E36,#3A0A16)");}catch(_){}setTimeout(()=>dzOpen(id),280);if(step===96)spRender();};}
+async function dzImgData(src){try{const r=await fetch(src);if(!r.ok)return null;const b=await r.blob();return await new Promise(res=>{const f=new FileReader();f.onload=()=>res(f.result);f.onerror=()=>res(null);f.readAsDataURL(b);});}catch(e){return null;}}
+function dzPosterCanvas(d){try{return spPosterCanvas([d.id,d.n,"",d.y0||"","",[],"","",d.a,d.b,YI[d.ic]?d.ic:"reel"]);}catch(e){return null;}}
+async function dzShare(id){const d=dzGet(id),e=dzSt().l[id]||{};const img=PH["dz:"+id]||dzPosterCanvas(d);
+ const cv=await mStory({img,cm:e.cm||"",kind:"Dizi maratonum",title:d.n,desc:d.line||"",meta:[dzYears(d),dzPlName(d),spHearts(e.rt)].filter(Boolean).join(" · "),c:d.a,scene:"curtain",stamp:{city:"PERDE",e:" ",t:d.n,d:e.d||dkey(),ink:"#8E1E36"},brand:"Sahne & Perde",pz:{ink:"#8E1E36",grad:["#E9C46A","#C2304A","#5A0F22"],bg:"#FFF8EE"}});
+ bkCanvasShare(cv,"dizi.png","#polaroidle #MeFirst");}
+
+/* --- bağla: sekme, ruh eşi önerisi --- */
+RS_K.dizi=["dztv","sana bir dizi önerdi","Birlikte izleyelim mi?"];
+(function(){const _w=rsWhat;rsWhat=function(x){const d=x.data||{};if(x.kind==="oneri"&&d.k==="dizi")return ["dztv","Dizi daveti",d.t||""];return _w.apply(this,arguments);};
+ const _o=rsOpen;rsOpen=function(x){const d=x.data||{};if(d.k==="dizi"){rsCloseAll();setTimeout(()=>{try{dzOpen(d.id,d.meta||null);}catch(e){yToast(d.t||"Dizi");}},320);return;}return _o.apply(this,arguments);};
+ const _r=spRender;spRender=function(){spEnsure();const seg=document.querySelector(".spseg");if(seg&&!seg.querySelector('[data-spt="dizi"]')){const pb=seg.querySelector('[data-spt="perde"]');const b=document.createElement("button");b.type="button";b.setAttribute("role","tab");b.dataset.spt="dizi";b.textContent="Dizi";(pb?pb.after(b):seg.appendChild(b));}
+  const r=_r.apply(this,arguments);try{const dz=SP.tab==="dizi";const sps=document.getElementById("sps");if(sps)sps.classList.toggle("dz-hidden",dz);
+   if(dz){const P=document.getElementById("sppanel");if(!P)return r;const sub=document.getElementById("sp-sub");if(sub)sub.textContent="Bir bölüm daha mı? Tabii ki.";P.innerHTML=dzHTML();dzBind(P);try{rsStrip(P,["dizi"],"Ruh eşinden dizi önerileri");}catch(e){}
+    if(CP.c&&Date.now()-DZS.prAt>60000)dzPrPull().then(()=>{if(step===96&&SP.tab==="dizi"&&!document.querySelector("#ysheet"))spRender();});}}catch(e){console.error(e);}return r;};})();
+</script>
 </body>
 </html>
