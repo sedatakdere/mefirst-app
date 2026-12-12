@@ -23880,7 +23880,7 @@ function dzOpen(id,meta){let d=dzGet(id);if(!d&&meta){dzSet(id,{st:"yok"},meta);
  if(g("#dz-start"))g("#dz-start").onclick=()=>{dzSet(id,{st:"izliyor"});re();};
  if(g("#dz-want"))g("#dz-want").onclick=()=>{const c=dzSt().l[id];if(c&&c.st==="izliyor"){dzSet(id,{st:"liste"});re();return;}const on=!(c&&c.st==="liste");dzSet(id,{st:on?"liste":"yok"});const b=g("#dz-want");b.classList.toggle("on",on);b.innerHTML=`${ySvg("bookmark")}${on?"Listemde":"İzleyeceğim"}`;sfToast(on?`${d.n} listene eklendi`:"Listenden çıkarıldı");if(step===96)spRender();};
  if(g("#dz-pol"))g("#dz-pol").onclick=()=>dzDoneForm(id,false);
- if(g("#dz-fin"))g("#dz-fin").onclick=()=>dzDoneForm(id,true);if(g("#dz-edit"))g("#dz-edit").onclick=()=>dzDoneForm(id,!!(pol&&pol.fin));if(g("#dz-sh"))g("#dz-sh").onclick=()=>dzShare(id);
+ if(g("#dz-fin"))g("#dz-fin").onclick=()=>dzDoneForm(id,true);if(g("#dz-edit"))g("#dz-edit").onclick=()=>dzDoneForm(id,!!(pol&&pol.fin));if(g("#dz-sh"))g("#dz-sh").onclick=()=>dzStudio(id);
  if(g("#dz-ortak"))g("#dz-ortak").onclick=()=>{const c=dzSt().l[id];const on=!(c&&c.ortak);dzSet(id,{ortak:on,st:c&&c.st&&c.st!=="yok"?c.st:"izliyor"});if(on)sfToast(`${pn||"Ruh eşin"} artık bu dizide nerede olduğunu görecek`);re();};
  if(g("#dz-durt"))g("#dz-durt").onclick=async ev=>{const b=ev.target;b.disabled=true;const me=dzSt().l[id];const t=dzV(me)>dzV(p)?`${d.n}'de seni bekliyorum! Ben ${me.se}. sezon ${me.ep}. bölümdeyim, sen de yetiş, spoiler vermem 🍿`:`${d.n}'de benden öndesin! Bensiz mi izledin? 😄 Ben ${me.se}. sezon ${me.ep}. bölümdeyim.`;const ok=await cpSend("msg",{t});b.textContent=ok?"Gönderildi":"Gönderemedim";};
  if(e&&e.st==="izliyor")dzTrack(id);}
@@ -24053,6 +24053,21 @@ DZ.push(
  ["aot","Attack on Titan","Attack on Titan","tv",2013,2023,0,["sur"],"Devasa duvarların ardında yaşayan insanlık ve dışarıdaki devler; efsane bir anime.","#8A6A4A","#1A120A","shield"],
  ["deathnote","Death Note","Death Note","tv",2006,2007,0,["sur"],"İçine adı yazılan ölen bir defter bulan bir öğrenci ve onu kovalayan dâhi dedektif.","#3A3A3A","#0A0A0A","pen"],
  ["firstlove","First Love","First Love","netflix",2022,2022,0,["ask","agla","nost"],"İki insanın 90'lardaki ilk aşkı ve yıllar sonra yeniden kesişen yolları.","#8FB6E8","#2A4A6A","heart",1]);
+
+/* --- v2.11.3: dizi story'si de diğer köşelerdeki Story Stüdyosu'ndan (Polaroid · Bilet · Işıklı tabela) --- */
+function dzStudio(id){const d=dzGet(id);if(!d)return;const E=dzSt().l[id]||{},P=dzPol(E)||{};const fin=!!P.fin;const dd=new Date((P.d||dkey())+"T00:00");const ep=fin?"":`${P.se||E.se||1}. sezon ${P.ep||E.ep||0}. bölüm`;
+ const o={kind:"dizi",id,title:d.n,sub:[ep,dzYears(d),dzPlName(d)].filter(Boolean).join("  ·  "),img:(P.ps&&P.ps!=="poster"?"":PH["dz:"+id])||dzImgOf(d)||"",c1:d.a,c2:d.b,cm:P.cm||"",rt:P.rt||0,
+  label:fin?"Dizi maratonum":"Şu an izliyorum",eyebrow:"Me First  ·  Dizi",kindS:"Dizi",stamp:fin?"DİZİ":`S${P.se||E.se||1} · B${P.ep||E.ep||0}`,dateS:dd.toLocaleDateString("tr-TR",{day:"2-digit",month:"2-digit",year:"numeric"}),city:""};
+ if(P.ps&&P.ps!=="poster"&&PH["dz:"+id])o.photo=PH["dz:"+id];o.set=SPS_T;o.brand="Sahne & Perde";o.rated=fin;o.cmPh=fin?"ör. Bitti ama aklımda kaldı":"ör. Bir bölüm daha, sonra uyuyacağım";o.pz={ink:"#8E1E36",grad:["#E9C46A","#C2304A","#5A0F22"],bg:"#FFF8EE"};o.theme="sp";o.file="dizi-";
+ o.save=()=>{const S=dzSt(),e=S.l[id];if(e&&e.pol){e.pol.cm=o.cm;if(o.rt)e.pol.rt=o.rt;dzSave(S);}if(o.photo){PH["dz:"+id]=o.photo;try{phSave();}catch(_){}}};
+ studioOpen(o);}
+
+/* afişler story'de kırpılmasın: afişi tam sığdır, boşluğu afişin bulanık hâliyle doldur */
+let SPS_FIT=false;
+(function(){const _c=spsCover;spsCover=function(g,im,x,y,w,h){if(!SPS_FIT||!im||!im.width)return _c.apply(this,arguments);const ra=im.height/im.width,rt=h/w;if(Math.abs(ra-rt)/rt<.08)return _c.apply(this,arguments);
+  g.save();g.beginPath();g.rect(x,y,w,h);g.clip();try{g.filter="blur(18px) brightness(.8) saturate(1.1)";}catch(e){}_c.call(this,g,im,x-20,y-20,w+40,h+40);try{g.filter="none";}catch(e){}g.fillStyle="rgba(0,0,0,.12)";g.fillRect(x,y,w,h);
+  const r=Math.min(w/im.width,h/im.height),dw=im.width*r,dh=im.height*r;g.shadowColor="rgba(0,0,0,.35)";g.shadowBlur=18;g.drawImage(im,x+(w-dw)/2,y+(h-dh)/2,dw,dh);g.restore();};
+ const _r=spsRender;spsRender=async function(o){SPS_FIT=!o.photo&&(o.kind==="film"||o.kind==="dizi");try{return await _r.apply(this,arguments);}finally{SPS_FIT=false;}};})();
 const LSF={f:"",all:false};
 (function(){const _r=spRender;spRender=function(){const r=_r.apply(this,arguments);try{if(SP.tab==="liste"){const P=document.getElementById("sppanel");if(!P)return r;dzBind(P);
   P.querySelectorAll("[data-lsf]").forEach(b=>b.onclick=()=>{LSF.f=b.dataset.lsf;const w=P.querySelector(".ls-wl");if(w)w.dataset.f=LSF.f;P.querySelectorAll("[data-lsf]").forEach(x=>x.setAttribute("aria-pressed",x===b));});
