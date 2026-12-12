@@ -23810,11 +23810,14 @@ function dzHTML(){const S=dzSt();const f=dzWeekPick();const fe=S.l[f.id];let H="
  if(cont.length)H+=`<div class="kthead"><span>Kaldığın yerden</span><small>${cont.length}</small></div><div class="dz-cont">${cont.map(d=>{const e=S.l[d.id];return `<div class="dz-cw" data-dz="${esc(d.id)}" role="button" tabindex="0">${dzPoster(d,"xs")}<span><b>${esc(d.n)}</b><small>${dzLbl(e)}</small><span class="dz-bar"><i style="width:${Math.round(dzPct(d,e)*100)}%"></i></span><button type="button" class="dz-p1" data-dzp1="${esc(d.id)}">${ySvg("dzplus")}1 bölüm</button></span></div>`;}).join("")}</div>`;
  H+=`<button type="button" class="dz-feat" data-dz="${f.id}" style="--a:${f.a};--b:${f.b}">${dzPoster(f,"big")}<span class="dzf-t"><small>Bu haftanın dizisi</small><strong>${esc(f.n)}</strong><em>${esc(f.line)}</em><span class="dzf-a">${fe&&fe.st==="izliyor"?dzLbl(fe):fe&&fe.st==="bitti"?"Bitirdin":"Bu akşam başla →"}</span></span></button>`;
  H+=`<label class="dz-search">${ySvg("dzsrch")}<input type="search" id="dz-q" placeholder="Bir dizi ara: adını yaz" value="${esc(DZS.q)}" enterkeyhint="search" autocomplete="off"></label><div id="dz-res"></div>`;
- H+=`<div class="dz-chips" role="group" aria-label="Ruh hâli">${Object.entries(DZ_MOOD).map(([k,[ic,l]])=>`<button type="button" data-dzm="${k}" aria-pressed="${DZS.mood===k}">${ySvg(ic)}${l}</button>`).join("")}</div>`;
- H+=`<div class="dz-chips gn" role="group" aria-label="Tür">${Object.entries(DZ_GEN).map(([k,[ic,l]])=>`<button type="button" data-dzg="${k}" aria-pressed="${DZS.gen===k}">${ySvg(ic)}${l}</button>`).join("")}</div>`;
- H+=`<div class="dz-chips cy" role="group" aria-label="Nereden">${Object.entries(DZ_CY).map(([k,[ic,l]])=>`<button type="button" data-dzc="${k}" aria-pressed="${DZS.cty===k}">${ySvg(ic)}${l}</button>`).join("")}</div>`;
- H+=`<div class="dz-chips pl" role="group" aria-label="Platform"><button type="button" data-dzl="" aria-pressed="${!DZS.pl}">Hepsi</button>${Object.entries(DZ_PL).map(([k,l])=>`<button type="button" data-dzl="${k}" aria-pressed="${DZS.pl===k}">${l}</button>`).join("")}</div>`;
- const A=dzAll();if(DZS.mood||DZS.pl||DZS.gen||DZS.cty){const L=A.filter(d=>(!DZS.mood||d.m.includes(DZS.mood))&&(!DZS.gen||d.g.includes(DZS.gen))&&(!DZS.cty||dzCty(d)===DZS.cty)&&(!DZS.pl||d.pl===DZS.pl));H+=L.length?`<div class="sp-grid">${L.map(d=>dzCard(d)).join("")}</div>`:`<p class="dz-empty">Bu seçimde dizi yok; başka bir ruh hâli dene.</p>`;}
+ const fr=(E,cur)=>E.slice().sort((a,b)=>(b[0]===cur)-(a[0]===cur));
+ H+=`<div class="dz-chips cy" role="group" aria-label="Nereden">${fr(Object.entries(DZ_CY),DZS.cty).map(([k,[ic,l]])=>`<button type="button" data-dzc="${k}" aria-pressed="${DZS.cty===k}">${ySvg(ic)}${l}</button>`).join("")}</div>`;
+ H+=`<div class="dz-chips gn" role="group" aria-label="Tür">${fr(Object.entries(DZ_GEN),DZS.gen).map(([k,[ic,l]])=>`<button type="button" data-dzg="${k}" aria-pressed="${DZS.gen===k}">${ySvg(ic)}${l}</button>`).join("")}</div>`;
+ H+=`<div class="dz-chips" role="group" aria-label="Ruh hâli">${fr(Object.entries(DZ_MOOD),DZS.mood).map(([k,[ic,l]])=>`<button type="button" data-dzm="${k}" aria-pressed="${DZS.mood===k}">${ySvg(ic)}${l}</button>`).join("")}</div>`;
+ H+=`<div class="dz-chips pl" role="group" aria-label="Platform"><button type="button" data-dzl="" aria-pressed="${!DZS.pl}">Hepsi</button>${fr(Object.entries(DZ_PL),DZS.pl).map(([k,l])=>`<button type="button" data-dzl="${k}" aria-pressed="${DZS.pl===k}">${l}</button>`).join("")}</div>`;
+ const A=dzAll();if(DZS.mood||DZS.pl||DZS.gen||DZS.cty){const L=A.filter(d=>(!DZS.mood||d.m.includes(DZS.mood))&&(!DZS.gen||d.g.includes(DZS.gen))&&(!DZS.cty||dzCty(d)===DZS.cty)&&(!DZS.pl||d.pl===DZS.pl));const sel=[DZS.cty&&["dzc",DZ_CY[DZS.cty]],DZS.gen&&["dzg",DZ_GEN[DZS.gen]],DZS.mood&&["dzm",DZ_MOOD[DZS.mood]],DZS.pl&&["dzl",[null,DZ_PL[DZS.pl]]]].filter(Boolean);
+  H+=`<div class="fs-wrap">`+fsBar(sel.map(([k,v])=>[k,v[1],v[0]]),L.length,"dizi","dzx");
+  H+=(L.length?`<div class="sp-grid">${L.map(d=>dzCard(d)).join("")}</div>`:`<p class="dz-empty">Bu seçimde dizi yok; bir seçimi kaldırmayı dene.</p>`)+`</div>`;}
  else{const day=(L,k)=>{try{return spDayPick(L,12,k);}catch(e){return L;}};
   H+=dzRow("Ruh Eşimle Dizi Gecesi",day(A.filter(d=>d.m.includes("esim")),11),"ikiniz için");
   H+=dzRow("Yerli yapımlar",day(A.filter(d=>d.tr),12));
@@ -23844,6 +23847,7 @@ function dzBind(P){P.querySelectorAll("[data-dz]").forEach(b=>b.onclick=ev=>{if(
  P.querySelectorAll("[data-dzl]").forEach(b=>b.onclick=()=>{DZS.pl=b.dataset.dzl;spRender();});
  P.querySelectorAll("[data-dzg]").forEach(b=>b.onclick=()=>{DZS.gen=DZS.gen===b.dataset.dzg?"":b.dataset.dzg;spRender();});
  P.querySelectorAll("[data-dzc]").forEach(b=>b.onclick=()=>{DZS.cty=DZS.cty===b.dataset.dzc?"":b.dataset.dzc;spRender();});
+ P.querySelectorAll("[data-dzx]").forEach(b=>b.onclick=()=>{const k=b.dataset.dzx;if(k==="all"){DZS.cty=DZS.gen=DZS.mood=DZS.pl="";}else ({dzc:()=>DZS.cty="",dzg:()=>DZS.gen="",dzm:()=>DZS.mood="",dzl:()=>DZS.pl=""})[k]();spRender();});
  P.querySelectorAll("[data-dze]").forEach(b=>b.onclick=()=>{const i=+b.dataset.dze;if(i===DZS.era)return;DZS.era=i;const sec=P.querySelector(".dz-tvr");if(!sec)return;const t=document.createElement("div");t.innerHTML=dzTvRoomHTML();sec.replaceWith(t.firstElementChild);dzBind(P.querySelector(".dz-tvr"));const sc=document.getElementById("dz-scr");if(sc){sc.classList.add("zap");setTimeout(()=>sc.classList.remove("zap"),900);}try{navigator.vibrate&&navigator.vibrate(12);}catch(e){}});
  const q=P.querySelector("#dz-q");if(q){let T=null;q.oninput=()=>{DZS.q=q.value;clearTimeout(T);T=setTimeout(dzSearch,450);};if(DZS.q&&DZS.res)dzResPaint();}
  dzObserve(P);}
@@ -23927,6 +23931,17 @@ RS_K.dizi=["dztv","sana bir dizi önerdi","Birlikte izleyelim mi?"];
 </script>
 <style>
 /* ===== v2.11 Dizi türleri + derli toplu Listem ===== */
+.fs-bar{position:sticky;top:calc(env(safe-area-inset-top,0px) + 8px);z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:2px 0 12px;padding:8px 10px;border-radius:18px;background:rgba(255,248,238,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 10px 24px -16px rgba(90,15,34,.7),0 0 0 1.5px rgba(142,30,54,.18)}
+html[data-mf="dusk"] .fs-bar{background:rgba(42,28,34,.94);box-shadow:0 0 0 1.5px rgba(255,255,255,.12)}
+.fs-n{font-size:13px;margin-right:2px;color:#6A1A2E}.fs-n b{font-family:"Oswald",var(--f-body);font-size:17px}
+html[data-mf="dusk"] .fs-n{color:#F2D9DF}
+.fs-p{display:inline-flex;align-items:center;gap:5px;border:0;border-radius:99px;padding:6px 8px 6px 11px;font:800 12.5px var(--f-body);color:#fff;background:linear-gradient(135deg,#B8304E,#5A0F22);cursor:pointer;animation:fsIn .25s ease both}
+.fs-p svg{width:14px;height:14px}.fs-p i{font-style:normal;display:grid;place-items:center;width:18px;height:18px;border-radius:50%;background:rgba(255,255,255,.22);font-size:10px}
+.fs-clr{margin-left:auto;border:0;background:none;color:#8E1E36;font:800 12.5px var(--f-body);text-decoration:underline;cursor:pointer}
+html[data-mf="dusk"] .fs-clr{color:#FFB3C4}
+@keyframes fsIn{from{opacity:0;transform:scale(.85)}}
+.dz-chips button[aria-pressed="true"],.sp-moods button[aria-pressed="true"]{box-shadow:0 6px 14px -8px #5A0F22}
+
 .dz-noanim,.dz-noanim *{transition:none!important;animation:none!important}
 .dz-acts .mcta,.dz-acts .mbtn{margin:0;display:flex;align-items:center;justify-content:center;gap:6px;height:50px;padding:0 12px;box-sizing:border-box}
 .dz-acts .mcta{background:linear-gradient(135deg,#B8304E,#5A0F22)!important;color:#fff}
@@ -24068,6 +24083,24 @@ let SPS_FIT=false;
   g.save();g.beginPath();g.rect(x,y,w,h);g.clip();try{g.filter="blur(18px) brightness(.8) saturate(1.1)";}catch(e){}_c.call(this,g,im,x-20,y-20,w+40,h+40);try{g.filter="none";}catch(e){}g.fillStyle="rgba(0,0,0,.12)";g.fillRect(x,y,w,h);
   const r=Math.min(w/im.width,h/im.height),dw=im.width*r,dh=im.height*r;g.shadowColor="rgba(0,0,0,.35)";g.shadowBlur=18;g.drawImage(im,x+(w-dw)/2,y+(h-dh)/2,dw,dh);g.restore();};
  const _r=spsRender;spsRender=async function(o){SPS_FIT=!o.photo&&(o.kind==="film"||o.kind==="dizi");try{return await _r.apply(this,arguments);}finally{SPS_FIT=false;}};})();
+
+/* --- v2.11.4: süzgeç çubuğu — seçtiklerin hep gözünün önünde (dizi + film) --- */
+function fsBar(sel,n,unit,attr){if(!sel.length)return "";return `<div class="fs-bar" role="status"><span class="fs-n"><b>${n}</b> ${unit}</span>${sel.map(([k,l,ic])=>`<button type="button" class="fs-p" data-${attr}="${k}" aria-label="${esc(l)} seçimini kaldır">${ic?ySvg(ic):""}${esc(l)}<i>✕</i></button>`).join("")}${sel.length>1?`<button type="button" class="fs-clr" data-${attr}="all">Temizle</button>`:""}</div>`;}
+const SP_ORG={tr:["home","Yerli"],yc:["reel","Yeşilçam"],dis:["dzglobe","Yabancı"]};
+function spOrgOk(x,o){return !o||(o==="tr"?spIsTr(x)&&!spIsYc(x):o==="yc"?spIsYc(x):!spIsTr(x));}
+(function(){const _ph=spPerdeHTML;spPerdeHTML=function(){const m=SP.mood,o=SP.org||"";if(o&&!m)SP.mood="__all";let H;try{H=_ph.apply(this,arguments);}finally{SP.mood=m;}try{
+  const k=H.indexOf('<div class="sp-moods">');if(k<0)return H;const e=H.indexOf('</div>',k)+6;
+  const fr=(E,cur)=>E.slice().sort((a,b)=>(b[0]===cur)-(a[0]===cur));
+  const rows=`<div class="sp-moods sp-org">${fr(Object.entries(SP_ORG),o).map(([key,[ic,l]])=>`<button type="button" data-spo="${key}" aria-pressed="${o===key}">${ySvg(ic)}${l}</button>`).join("")}</div><div class="sp-moods">${fr(Object.entries(PF_MOOD),m).map(([key,[ic,l]])=>`<button type="button" data-spm="${key}" aria-pressed="${m===key}">${ySvg(ic)}${l}</button>`).join("")}</div>`;
+  let rest=H.slice(e);
+  if(m||o){const S=spSt();const L=(m?spDayPick(PF.filter(x=>x[5].includes(m)),200,9):PF.slice()).filter(x=>spOrgOk(x,o));
+   const grid=L.length?`<div class="sp-grid">${L.slice(0,60).map(x=>`<button type="button" class="spcard" data-spf="${x[0]}">${spPoster(x)}${S.seen[x[0]]?`<i class="spc-ok">${ySvg("check")}</i>`:S.want[x[0]]?`<i class="spc-ok w">${ySvg("bookmark")}</i>`:""}</button>`).join("")}</div>`:`<p class="dz-empty">Bu seçimde film yok; bir seçimi kaldırmayı dene.</p>`;
+   const sel=[o&&["org",SP_ORG[o][1],SP_ORG[o][0]],m&&["mood",PF_MOOD[m][1],PF_MOOD[m][0]]].filter(Boolean);
+   rest=rest.replace(/<div class="sp-grid">[\s\S]*?<\/div>/,"").replace(/^\s*<p class="dz-empty">[\s\S]*?<\/p>/,"");rest=`<div class="fs-wrap">`+fsBar(sel,Math.min(L.length,60),"film","spx")+grid+`</div>`+rest;}
+  return H.slice(0,k)+rows+rest;}catch(err){console.error(err);return H;}};
+ const _r=spRender;spRender=function(){const r=_r.apply(this,arguments);try{if(SP.tab==="perde"){const P=document.getElementById("sppanel");if(!P)return r;
+   P.querySelectorAll("[data-spo]").forEach(b=>b.onclick=()=>{SP.org=SP.org===b.dataset.spo?"":b.dataset.spo;spRender();});
+   P.querySelectorAll("[data-spx]").forEach(b=>b.onclick=()=>{const k=b.dataset.spx;if(k==="all"||k==="org")SP.org="";if(k==="all"||k==="mood")SP.mood="";spRender();});}}catch(e){console.error(e);}return r;};})();
 const LSF={f:"",all:false};
 (function(){const _r=spRender;spRender=function(){const r=_r.apply(this,arguments);try{if(SP.tab==="liste"){const P=document.getElementById("sppanel");if(!P)return r;dzBind(P);
   P.querySelectorAll("[data-lsf]").forEach(b=>b.onclick=()=>{LSF.f=b.dataset.lsf;const w=P.querySelector(".ls-wl");if(w)w.dataset.f=LSF.f;P.querySelectorAll("[data-lsf]").forEach(x=>x.setAttribute("aria-pressed",x===b));});
