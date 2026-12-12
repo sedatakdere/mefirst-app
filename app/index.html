@@ -24127,5 +24127,15 @@ const LSF={f:"",all:false};
   P.querySelectorAll("[data-lsf]").forEach(b=>b.onclick=()=>{LSF.f=b.dataset.lsf;const w=P.querySelector(".ls-wl");if(w)w.dataset.f=LSF.f;P.querySelectorAll("[data-lsf]").forEach(x=>x.setAttribute("aria-pressed",x===b));});
   P.querySelectorAll("[data-lsm]").forEach(b=>b.onclick=()=>{LSF.all=true;spRender();});}}catch(e){console.error(e);}return r;};})();
 </script>
+<script>
+/* v2.11.6 Mabet: mumlar dik yansın — eğim yerçekiminden hesaplanır, küçük eğimler yok sayılır, sarsıntı sadece titretir */
+(function(){try{
+ mbOri=function(e){if(e.beta==null||e.gamma==null)return;const R=Math.PI/180,b=e.beta*R,g=e.gamma*R;const gx=Math.cos(b)*Math.sin(g),gy=Math.sin(b);const pl=Math.hypot(gx,gy);
+  let roll=(pl<.35||Math.abs(e.beta)<25)?0:Math.atan2(gx,Math.abs(gy))/R;if(gy<0)roll=-roll;if(Math.abs(roll)<8)roll=0;else roll-=Math.sign(roll)*8;MBM.tl=Math.max(-28,Math.min(28,-roll*.9));};
+ mbMot=function(e){const a=e.acceleration||{};let m=0;if(a.x!=null){m=Math.hypot(a.x||0,a.y||0,a.z||0);}else{const g=e.accelerationIncludingGravity||{};if(g.x!=null){if(MBM.lastA)m=Math.hypot(g.x-MBM.lastA[0],g.y-MBM.lastA[1],g.z-MBM.lastA[2]);MBM.lastA=[g.x,g.y,g.z];}}if(m>1.5)MBM.ag=Math.min(1,MBM.ag+(m-1.5)*.04);};
+ if(MBM.on){removeEventListener("deviceorientation",MBM._o||(()=>{}));}
+ MBM.tl=MBM.lean=0;
+}catch(e){console.error(e);}})();
+</script>
 </body>
 </html>
