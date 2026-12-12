@@ -23931,6 +23931,11 @@ RS_K.dizi=["dztv","sana bir dizi önerdi","Birlikte izleyelim mi?"];
 </script>
 <style>
 /* ===== v2.11 Dizi türleri + derli toplu Listem ===== */
+.dz-bc{margin:10px 0 16px}.dz-bc>span{display:block;font-size:12.5px;font-weight:800;color:#F3D27A;margin-bottom:8px}
+.dz-bc>div{display:flex;gap:10px}
+.dz-bc button{width:52px;height:40px;border-radius:12px;border:2px solid rgba(255,255,255,.18);background:var(--bg);color:var(--fg);font:900 12px "Oswald",var(--f-body);cursor:pointer;transform:rotate(-4deg)}
+.dz-bc button[aria-pressed="true"]{border-color:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.35);transform:rotate(-4deg) scale(1.08)}
+
 .fs-bar{position:sticky;top:calc(env(safe-area-inset-top,0px) + 8px);z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:2px 0 12px;padding:8px 10px;border-radius:18px;background:rgba(255,248,238,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 10px 24px -16px rgba(90,15,34,.7),0 0 0 1.5px rgba(142,30,54,.18)}
 html[data-mf="dusk"] .fs-bar{background:rgba(42,28,34,.94);box-shadow:0 0 0 1.5px rgba(255,255,255,.12)}
 .fs-n{font-size:13px;margin-right:2px;color:#6A1A2E}.fs-n b{font-family:"Oswald",var(--f-body);font-size:17px}
@@ -24072,7 +24077,7 @@ DZ.push(
 /* --- v2.11.3: dizi story'si de diğer köşelerdeki Story Stüdyosu'ndan (Polaroid · Bilet · Işıklı tabela) --- */
 function dzStudio(id){const d=dzGet(id);if(!d)return;const E=dzSt().l[id]||{},P=dzPol(E)||{};const fin=!!P.fin;const dd=new Date((P.d||dkey())+"T00:00");const ep=fin?"":`${P.se||E.se||1}. sezon ${P.ep||E.ep||0}. bölüm`;
  const o={kind:"dizi",id,title:d.n,sub:[ep,dzYears(d),dzPlName(d)].filter(Boolean).join("  ·  "),img:(P.ps&&P.ps!=="poster"?"":PH["dz:"+id])||dzImgOf(d)||"",c1:d.a,c2:d.b,cm:P.cm||"",rt:P.rt||0,
-  label:fin?"Dizi maratonum":"Şu an izliyorum",eyebrow:"Me First  ·  Dizi",kindS:"Dizi",stamp:fin?"DİZİ":`S${P.se||E.se||1} · B${P.ep||E.ep||0}`,dateS:dd.toLocaleDateString("tr-TR",{day:"2-digit",month:"2-digit",year:"numeric"}),city:""};
+  label:fin?"Dizi maratonum":"Şu an izliyorum",eyebrow:"Me First  ·  Dizi",kindS:"Dizi",stamp:"DİZİ",ep:fin?null:{se:P.se||E.se||1,ep:P.ep||E.ep||0},dateS:dd.toLocaleDateString("tr-TR",{day:"2-digit",month:"2-digit",year:"numeric"}),city:""};
  if(P.ps&&P.ps!=="poster"&&PH["dz:"+id])o.photo=PH["dz:"+id];o.set=SPS_T;o.brand="Sahne & Perde";o.rated=fin;o.cmPh=fin?"ör. Bitti ama aklımda kaldı":"ör. Bir bölüm daha, sonra uyuyacağım";o.pz={ink:"#8E1E36",grad:["#E9C46A","#C2304A","#5A0F22"],bg:"#FFF8EE"};o.theme="sp";o.file="dizi-";
  o.save=()=>{const S=dzSt(),e=S.l[id];if(e&&e.pol){e.pol.cm=o.cm;if(o.rt)e.pol.rt=o.rt;dzSave(S);}if(o.photo){PH["dz:"+id]=o.photo;try{phSave();}catch(_){}}};
  studioOpen(o);}
@@ -24101,6 +24106,22 @@ function spOrgOk(x,o){return !o||(o==="tr"?spIsTr(x)&&!spIsYc(x):o==="yc"?spIsYc
  const _r=spRender;spRender=function(){const r=_r.apply(this,arguments);try{if(SP.tab==="perde"){const P=document.getElementById("sppanel");if(!P)return r;
    P.querySelectorAll("[data-spo]").forEach(b=>b.onclick=()=>{SP.org=SP.org===b.dataset.spo?"":b.dataset.spo;spRender();});
    P.querySelectorAll("[data-spx]").forEach(b=>b.onclick=()=>{const k=b.dataset.spx;if(k==="all"||k==="org")SP.org="";if(k==="all"||k==="mood")SP.mood="";spRender();});}}catch(e){console.error(e);}return r;};})();
+
+/* --- v2.11.5: "Ben buradayım" bölüm rozeti — her şablonda net, rengi seçilebilir --- */
+const DZ_BC=[["altin","Altın","#FFD45A","#3A0A16"],["pembe","Neon pembe","#FF3D86","#FFFFFF"],["turkuaz","Turkuaz","#2ED3C0","#06322E"],["beyaz","Beyaz","#FFF8EE","#8E1E36"],["mor","Mor","#8B5CF6","#FFFFFF"]];
+function dzBadgeC(){let k="altin";try{k=localStorage.getItem("mf-dz-badge")||k;}catch(e){}return DZ_BC.find(x=>x[0]===k)||DZ_BC[0];}
+function dzBadge(g,x,y,rot,o){const C=dzBadgeC();const t2=`S${o.ep.se} · B${o.ep.ep}`;g.save();g.translate(x,y);g.rotate(rot);
+ g.font='900 24px "Nunito Sans",sans-serif';const w1=g.measureText("BEN BURADAYIM").width;g.font='800 78px "Oswald","Playfair Display",sans-serif';const w2=g.measureText(t2).width;const w=Math.max(w1,w2)+64,h=150;
+ g.shadowColor="rgba(0,0,0,.45)";g.shadowBlur=26;g.shadowOffsetY=12;spsRR(g,-w/2,-h/2,w,h,30);g.fillStyle=C[2];g.fill();g.shadowColor="transparent";
+ g.lineWidth=4;g.setLineDash([10,8]);g.strokeStyle=C[3]+"55";spsRR(g,-w/2+10,-h/2+10,w-20,h-20,22);g.stroke();g.setLineDash([]);
+ g.fillStyle=C[3];g.textAlign="center";g.textBaseline="alphabetic";g.font='900 24px "Nunito Sans",sans-serif';g.fillText("BEN BURADAYIM",0,-h/2+48);
+ g.font='800 78px "Oswald","Playfair Display",sans-serif';g.fillText(t2,0,h/2-24);
+ g.fillStyle="#C9A06A";g.fillRect(-16,-h/2-22,32,40);g.restore();}
+(function(){const _r=spsRender;spsRender=async function(o,tpl,scale){const cv=await _r.apply(this,arguments);try{if(o&&o.kind==="dizi"&&o.ep&&cv){const g=cv.getContext("2d");const k=scale||1;g.setTransform(k,0,0,k,0,0);
+   const t=SPS_REG[tpl]?tpl:((o.set||SPS_T)[0][0]);if(t==="bilet")dzBadge(g,330,430,-.07,o);else if(t==="tabela")dzBadge(g,300,790,-.1,o);else dzBadge(g,300,520,-.09,o);g.setTransform(1,0,0,1,0,0);}}catch(e){console.error(e);}return cv;};
+ const _s=studioOpen;studioOpen=function(o){const r=_s.apply(this,arguments);try{if(o&&o.kind==="dizi"&&o.ep){const O=document.getElementById("spstudio");const cm=O&&O.querySelector(".spst-cm");if(cm){const cur=dzBadgeC()[0];const d=document.createElement("div");d.className="dz-bc";
+   d.innerHTML=`<span>Bölüm rozetinin rengi</span><div>${DZ_BC.map(([k,l,bg,fg])=>`<button type="button" data-bc="${k}" aria-pressed="${k===cur}" aria-label="${l}" style="--bg:${bg};--fg:${fg}">S·B</button>`).join("")}</div>`;cm.before(d);
+   d.querySelectorAll("[data-bc]").forEach(b=>b.onclick=()=>{try{localStorage.setItem("mf-dz-badge",b.dataset.bc);}catch(e){}d.querySelectorAll("[data-bc]").forEach(x=>x.setAttribute("aria-pressed",x===b));const i=O.querySelector("#spst-cm");if(i)i.dispatchEvent(new Event("input"));});}}}catch(e){console.error(e);}return r;};})();
 const LSF={f:"",all:false};
 (function(){const _r=spRender;spRender=function(){const r=_r.apply(this,arguments);try{if(SP.tab==="liste"){const P=document.getElementById("sppanel");if(!P)return r;dzBind(P);
   P.querySelectorAll("[data-lsf]").forEach(b=>b.onclick=()=>{LSF.f=b.dataset.lsf;const w=P.querySelector(".ls-wl");if(w)w.dataset.f=LSF.f;P.querySelectorAll("[data-lsf]").forEach(x=>x.setAttribute("aria-pressed",x===b));});
