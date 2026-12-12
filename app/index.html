@@ -23872,9 +23872,9 @@ function dzOpen(id,meta){let d=dzGet(id);if(!d&&meta){dzSet(id,{st:"yok"},meta);
  const g=s=>O.querySelector(s);const bd=g(".dz-bd");
  try{bd.prepend(rsBtn({k:"dizi",id,t:d.n,s:[dzYears(d),dzPlName(d)].filter(Boolean).join(" · "),meta:S.l[id]&&S.l[id].meta||null}));}catch(e){}
  if(!u)dzTvQueue(id,1);
- const re=()=>{dzOpen(id);if(step===96)spRender();};
+ const re=()=>{const top=(g('.shs-c')||{}).scrollTop||0;dzOpen(id);const N=document.getElementById('ysheet');if(N){N.classList.add('on','dz-noanim');const c=N.querySelector('.shs-c');if(c)c.scrollTop=top;requestAnimationFrame(()=>requestAnimationFrame(()=>N.classList.remove('dz-noanim')));}if(step===96)spRender();};
  if(g("#dz-start"))g("#dz-start").onclick=()=>{dzSet(id,{st:"izliyor"});re();};
- if(g("#dz-want"))g("#dz-want").onclick=()=>{const c=dzSt().l[id];dzSet(id,{st:c&&c.st==="liste"?"yok":"liste"});re();};
+ if(g("#dz-want"))g("#dz-want").onclick=()=>{const c=dzSt().l[id];if(c&&c.st==="izliyor"){dzSet(id,{st:"liste"});re();return;}const on=!(c&&c.st==="liste");dzSet(id,{st:on?"liste":"yok"});const b=g("#dz-want");b.classList.toggle("on",on);b.innerHTML=`${ySvg("bookmark")}${on?"Listemde":"İzleyeceğim"}`;sfToast(on?`${d.n} listene eklendi`:"Listenden çıkarıldı");if(step===96)spRender();};
  if(g("#dz-pol"))g("#dz-pol").onclick=()=>dzDoneForm(id,false);
  if(g("#dz-fin"))g("#dz-fin").onclick=()=>dzDoneForm(id,true);if(g("#dz-edit"))g("#dz-edit").onclick=()=>dzDoneForm(id,!!(pol&&pol.fin));if(g("#dz-sh"))g("#dz-sh").onclick=()=>dzShare(id);
  if(g("#dz-ortak"))g("#dz-ortak").onclick=()=>{const c=dzSt().l[id];const on=!(c&&c.ortak);dzSet(id,{ortak:on,st:c&&c.st&&c.st!=="yok"?c.st:"izliyor"});if(on)sfToast(`${pn||"Ruh eşin"} artık bu dizide nerede olduğunu görecek`);re();};
@@ -23923,6 +23923,14 @@ RS_K.dizi=["dztv","sana bir dizi önerdi","Birlikte izleyelim mi?"];
 </script>
 <style>
 /* ===== v2.11 Dizi türleri + derli toplu Listem ===== */
+.dz-noanim,.dz-noanim *{transition:none!important;animation:none!important}
+.dz-acts .mcta,.dz-acts .mbtn{margin:0;display:flex;align-items:center;justify-content:center;gap:6px;height:50px;padding:0 12px;box-sizing:border-box}
+.dz-acts .mcta{background:linear-gradient(135deg,#B8304E,#5A0F22)!important;color:#fff}
+.dz-acts .mbtn{color:#8E1E36;border-color:rgba(142,30,54,.3)}
+.dz-acts .mbtn.on{background:#8E1E36!important;color:#fff;border-color:#8E1E36}
+.dz-acts svg{width:18px;height:18px}
+html[data-mf="dusk"] .dz-acts .mbtn{color:#FFC7D3;border-color:rgba(255,199,211,.3)}
+
 .dz-chips.gn button{padding:7px 12px}
 .dz-polb{justify-content:center;gap:6px}.dz-polb .bk-pzi{width:18px;height:20px}
 .dz-pause{display:block;margin:-2px auto 8px}
