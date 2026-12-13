@@ -24137,5 +24137,263 @@ const LSF={f:"",all:false};
  MBM.tl=MBM.lean=0;
 }catch(e){console.error(e);}})();
 </script>
+<style>
+/* ===== v2.12 Kitap köşem > Okuma odası ===== */
+.oo-hero{position:relative;overflow:hidden;border-radius:26px;padding:20px 18px 18px;margin:4px 0 14px;color:#FBEEDC;background:radial-gradient(70% 90% at 88% 10%,rgba(255,206,130,.55),transparent 60%),linear-gradient(150deg,#5A3424,#2A160E 70%)}
+.oo-hero h3{margin:0;font-family:"DM Serif Display",var(--f-display);font-weight:400;font-size:30px;line-height:1.05}
+.oo-hero p{margin:6px 0 0;font-size:13.5px;opacity:.9;max-width:62%}
+.oo-hero svg{position:absolute;right:-6px;bottom:-4px;width:150px;height:120px;pointer-events:none}
+.oo-hero .oo-lamp{transform-origin:118px 22px;animation:okLamp 5s ease-in-out infinite}
+@keyframes okLamp{50%{opacity:.75}}
+.oo-st{display:flex;gap:8px;margin-top:12px}
+.oo-st span{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:800;padding:5px 10px;border-radius:99px;background:rgba(255,255,255,.14)}
+.oo-st svg{width:14px;height:14px}
+.oo-cont{display:grid;grid-template-columns:86px 1fr;gap:14px;align-items:center;width:100%;text-align:left;border:0;font:inherit;color:inherit;cursor:pointer;padding:12px;border-radius:22px;background:#fff;box-shadow:0 12px 26px -20px rgba(70,30,10,.8),0 0 0 1px rgba(110,60,30,.08);margin:0 0 10px}
+html[data-mf="dusk"] .oo-cont{background:#2A2018}
+.oo-cont b{display:block;font-family:"DM Serif Display",var(--f-display);font-weight:400;font-size:20px;line-height:1.15}
+.oo-cont small{display:block;font-size:12.5px;opacity:.72;margin-top:2px}
+.oo-bar{height:7px;border-radius:9px;background:rgba(110,60,30,.12);margin:10px 0 8px;overflow:hidden}.oo-bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#E9C46A,#A8492A)}
+.oo-go{display:inline-flex;align-items:center;gap:6px;border-radius:99px;padding:7px 14px;font:800 13px var(--f-body);color:#fff;background:linear-gradient(135deg,#A8492A,#5A2A18)}
+.oo-go svg{width:15px;height:15px}
+.oo-pt{font-size:12px;font-weight:800;color:#B5486E;margin-top:6px}
+.oo-sec{display:flex;justify-content:space-between;align-items:baseline;margin:18px 2px 8px}
+.oo-sec b{font-family:"DM Serif Display",var(--f-display);font-weight:400;font-size:21px}
+.oo-sec small{font-size:12px;font-weight:700;opacity:.65}
+.oo-shelf{position:relative;display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;padding:8px 4px 22px}.oo-shelf::-webkit-scrollbar{display:none}
+.oo-shelf::after{content:"";position:sticky;right:0;flex:none;width:1px}
+.oo-wood{height:14px;margin:-22px 0 6px;border-radius:4px;background:linear-gradient(180deg,#A8743F,#6B4423);box-shadow:0 8px 14px -8px rgba(60,30,10,.7)}
+.oo-bk{flex:0 0 108px;border:0;padding:0;background:none;cursor:pointer;font:inherit;color:inherit;text-align:left;transition:transform .2s}
+.oo-bk:active{transform:translateY(-4px) rotate(-1deg)}
+.oocv{position:relative;display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:2/3;width:100%;border-radius:4px 10px 10px 4px;padding:12px 10px 10px 14px;box-sizing:border-box;overflow:hidden;color:var(--g);
+ background:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 5px),linear-gradient(160deg,var(--a),var(--b));box-shadow:inset 6px 0 8px -4px rgba(0,0,0,.45),inset -1px 0 0 rgba(255,255,255,.12),0 10px 18px -10px rgba(0,0,0,.7)}
+.oocv::before{content:"";position:absolute;left:6px;top:0;bottom:0;width:2px;background:rgba(0,0,0,.25)}
+.oocv::after{content:"";position:absolute;inset:8px 7px 8px 12px;border:1.5px solid color-mix(in srgb,var(--g) 55%,transparent);border-radius:3px 7px 7px 3px;pointer-events:none}
+.oocv b{position:relative;z-index:1;font-family:"DM Serif Display",var(--f-display);font-weight:400;font-size:15px;line-height:1.12;text-align:center;margin-top:10px;text-shadow:0 1px 0 rgba(0,0,0,.3)}
+.oocv svg{position:relative;z-index:1;width:26px;height:26px;margin:0 auto;opacity:.85}
+.oocv small{position:relative;z-index:1;font:800 9.5px/1.2 var(--f-body);letter-spacing:.08em;text-transform:uppercase;text-align:center;opacity:.9;margin-bottom:6px}
+.oocv.big{width:132px;flex:none}.oocv.big b{font-size:19px}.oocv.big small{font-size:11px}
+.oocv.xs{padding:8px 6px 6px 9px}.oocv.xs b{font-size:11.5px;margin-top:4px}.oocv.xs small{font-size:7.5px}.oocv.xs svg{width:18px;height:18px}
+.oo-bk .oo-cap{display:block;margin-top:7px;font-size:12px;font-weight:700;line-height:1.25}
+.oo-bk .oo-cap em{display:block;font-style:normal;font-weight:600;opacity:.65;font-size:11px}
+.oo-bk .oo-pr{position:relative;height:4px;border-radius:9px;background:rgba(110,60,30,.15);margin-top:6px;overflow:hidden}.oo-bk .oo-pr i{position:absolute;inset:0 auto 0 0;background:#A8492A;border-radius:9px}
+.oo-ai{display:inline-block;font:800 9px/1 var(--f-body);letter-spacing:.06em;padding:3px 6px;border-radius:99px;background:#FFF1D6;color:#7A4A12;margin-top:4px}
+.oo-hl{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:4px 2px 12px}.oo-hl::-webkit-scrollbar{display:none}
+.oo-q{flex:0 0 230px;border:0;text-align:left;cursor:pointer;font:inherit;padding:16px 16px 12px;border-radius:18px;color:#3A2418;background:linear-gradient(160deg,#FFF8EC,#F6E6CC);box-shadow:0 10px 22px -18px rgba(70,30,10,.9);display:flex;flex-direction:column;gap:8px}
+.oo-q p{margin:0;font-family:"Literata","Georgia",serif;font-size:14.5px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.oo-q p::before{content:"“";font-family:"DM Serif Display",serif;font-size:34px;line-height:0;vertical-align:-12px;margin-right:2px;color:#A8492A}
+.oo-q small{font-size:11.5px;font-weight:700;opacity:.65}
+.oo-note{font-size:11.5px;line-height:1.5;opacity:.65;text-align:center;margin:16px 8px 4px}
+/* kitap sayfası */
+.okd-hd{display:grid;grid-template-columns:132px 1fr;gap:16px;align-items:end;margin:-6px 0 12px}
+.okd-hd h3{margin:0;font-family:"DM Serif Display",var(--f-display);font-weight:400;font-size:27px;line-height:1.1}
+.okd-hd p{margin:6px 0 0;font-size:13px;opacity:.75}
+.okd-bl{font-family:"Literata","Georgia",serif;font-size:15px;line-height:1.6;margin:0 0 12px}
+.okd-warn{display:flex;gap:10px;padding:11px 13px;border-radius:14px;background:#FFF1D6;color:#6A3A0A;font-size:13px;line-height:1.45;margin:0 0 12px}
+html[data-mf="dusk"] .okd-warn{background:rgba(233,162,59,.16);color:#FFE1A8}
+.okd-warn svg{width:18px;height:18px;flex:none;margin-top:1px}
+.okd-go{display:flex;width:100%;justify-content:center;align-items:center;gap:8px;margin:4px 0 10px;background:linear-gradient(135deg,#A8492A,#5A2A18)!important;color:#fff}
+.okd-ch{list-style:none;margin:6px 0 10px;padding:0;border-radius:16px;overflow:hidden;box-shadow:0 0 0 1px rgba(110,60,30,.12)}
+.okd-ch li button{display:flex;width:100%;align-items:center;gap:10px;border:0;background:none;font:inherit;color:inherit;text-align:left;padding:11px 14px;cursor:pointer;border-top:1px solid rgba(110,60,30,.08)}
+.okd-ch li:first-child button{border-top:0}
+.okd-ch li button span{flex:1;font-size:14.5px}
+.okd-ch li button i{font-style:normal;font-size:11.5px;font-weight:800;opacity:.6}
+.okd-ch li button.on{background:rgba(168,73,42,.08)}.okd-ch li button.on i{color:#A8492A;opacity:1}
+.okd-src{font-size:11.5px;line-height:1.5;opacity:.65;margin:8px 2px 0}
+.okd-src a{color:inherit}
+/* okuyucu */
+#okr{position:fixed;inset:0;z-index:9400;display:flex;flex-direction:column;--pad:24px;background:var(--rb);color:var(--rt);transition:background .3s,color .3s;-webkit-user-select:text;user-select:text}
+#okr[data-th="gun"]{--rb:#FFFFFF;--rt:#222;--rm:#888;--rk:rgba(0,0,0,.08);--hl:rgba(255,214,90,.55)}
+#okr[data-th="sepya"]{--rb:#F6ECD9;--rt:#3B2C1E;--rm:#8C7558;--rk:rgba(90,60,30,.1);--hl:rgba(233,162,59,.45)}
+#okr[data-th="gece"]{--rb:#14110F;--rt:#D8CFC2;--rm:#7E746A;--rk:rgba(255,255,255,.08);--hl:rgba(233,162,59,.35)}
+.okr-top,.okr-bot{flex:none;display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top,0px) + 10px) 14px 8px;transition:opacity .25s,transform .25s}
+.okr-bot{padding:6px 18px calc(env(safe-area-inset-bottom,0px) + 12px);flex-direction:column;align-items:stretch;gap:6px}
+#okr.calm .okr-top{opacity:0;transform:translateY(-8px);pointer-events:none}#okr.calm .okr-bot .okr-tools{opacity:0;pointer-events:none}
+.okr-top button,.okr-tools button{width:40px;height:40px;border-radius:50%;border:0;background:var(--rk);color:var(--rt);display:grid;place-items:center;cursor:pointer;flex:none;font:800 15px var(--f-body)}
+.okr-top button svg,.okr-tools button svg{width:20px;height:20px}
+.okr-tt{flex:1;min-width:0;text-align:center}.okr-tt b{display:block;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.okr-tt small{display:block;font-size:11.5px;color:var(--rm);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.okr-view{position:relative;flex:1;min-height:0;overflow:hidden;touch-action:pan-y}
+.okr-in{height:100%;box-sizing:border-box;column-fill:auto;transition:transform .32s cubic-bezier(.2,.8,.2,1);will-change:transform;font-family:var(--rf);font-size:var(--fs);line-height:1.62;hyphens:auto;-webkit-hyphens:auto;text-align:justify}
+.okr-in p{margin:0 0 .85em;text-indent:1.4em}
+.okr-in p.dl{text-indent:0}
+.okr-in h2{font-family:"DM Serif Display",var(--f-display);font-weight:400;font-size:1.55em;line-height:1.2;text-align:center;margin:1.2em 0 1em;text-indent:0;break-after:avoid}
+.okr-in h2+p::first-letter{float:left;font-family:"DM Serif Display",serif;font-size:3.1em;line-height:.9;margin:.06em .1em 0 0;color:#A8492A}
+.okr-in mark{background:var(--hl);color:inherit;border-radius:3px;padding:0 1px}
+.okr-in .okr-end{text-align:center;text-indent:0;color:var(--rm);font-size:.85em;margin-top:2em}
+.okr-meta{display:flex;justify-content:space-between;font-size:11.5px;color:var(--rm);font-weight:700}
+.okr-pb{position:relative;height:4px;border-radius:9px;background:var(--rk);overflow:visible}
+.okr-pb i{position:absolute;left:0;top:0;bottom:0;border-radius:9px;background:#A8492A}
+.okr-pb em{position:absolute;top:-5px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#E0457F;border:2px solid var(--rb);font-style:normal}
+.okr-tools{display:flex;justify-content:center;gap:12px;transition:opacity .25s}
+.okr-set{position:absolute;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 110px);z-index:3;padding:14px;border-radius:20px;background:var(--rb);box-shadow:0 18px 40px -12px rgba(0,0,0,.45),0 0 0 1px var(--rk);display:flex;flex-direction:column;gap:12px}
+.okr-set[hidden]{display:none}
+.okr-set .row{display:flex;gap:8px;align-items:center}
+.okr-set .row>span{width:70px;font-size:12.5px;font-weight:800;color:var(--rm)}
+.okr-set .row button{flex:1;height:40px;border-radius:12px;border:1.5px solid var(--rk);background:transparent;color:var(--rt);font:700 14px var(--f-body);cursor:pointer}
+.okr-set .row button[aria-pressed="true"]{border-color:#A8492A;box-shadow:inset 0 0 0 1px #A8492A}
+.okr-set .th-gun{background:#fff!important;color:#222!important}.okr-set .th-sepya{background:#F6ECD9!important;color:#3B2C1E!important}.okr-set .th-gece{background:#14110F!important;color:#D8CFC2!important}
+.okr-sel{position:absolute;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 96px);transform:translateX(-50%);z-index:4;display:flex;gap:4px;padding:6px;border-radius:99px;background:#2A1A10;box-shadow:0 14px 30px -10px rgba(0,0,0,.6);animation:fsIn .2s ease both}
+.okr-sel[hidden]{display:none}
+.okr-sel button{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:99px;padding:9px 13px;font:800 13px var(--f-body);color:#FBEEDC;background:transparent;cursor:pointer;white-space:nowrap}
+.okr-sel button.pz{background:linear-gradient(135deg,#E9C46A,#C98A24);color:#2A160E}
+.okr-sel svg{width:16px;height:16px}
+.okr-load{position:absolute;inset:0;display:grid;place-items:center;color:var(--rm);font-size:14px}
+.okr-fin{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:30px;text-align:center;background:var(--rb)}
+.okr-fin h3{margin:0;font-family:"DM Serif Display",serif;font-weight:400;font-size:32px}
+.okr-fin p{margin:0;color:var(--rm);font-size:14.5px;line-height:1.5;max-width:300px}
+.okr-hint{position:absolute;inset:0;z-index:2;display:grid;grid-template-columns:1fr 1fr 1fr;pointer-events:none;animation:okHint 2.6s ease both}
+.okr-hint span{display:grid;place-items:center;font-size:12.5px;font-weight:800;color:var(--rm);background:var(--rk)}
+.okr-hint span:nth-child(2){background:transparent}
+@keyframes okHint{0%,70%{opacity:1}100%{opacity:0}}
+</style>
+<script>
+/* ===== v2.12: Kitap köşem > Okuma odası — telifi bitmiş klasikleri uygulamanın içinde oku ===== */
+const OK_B=[["omer-seyfettin-kasagi","Kaşağı ve Diğer Hikâyeler","Ömer Seyfettin",1884,1920,0,"Kaşağı, Forsa, Pembe İncili Kaftan ve Başını Vermeyen Şehit dahil, Ömer Seyfettin'in en çok okunan hikâyelerinden on dördü.","On dört kısa hikâye. Küçük bir çocuk, kendi yaptığı bir kabahati kardeşinin üstüne atar ve bunun yükünü ömrü boyunca vicdanında taşır. Yıllarca düşman gemisinde kürek çeken yaşlı bir esir, denizin ortasında kurtuluş anını kollar. Yabancı bir kralın sarayında kendisine gösterilmeyen saygıyı onurundan ödün vermeden geri alan bir elçi... Çocukluk anılarıyla tarihin kahramanlık hikâyelerini aynı sıcaklıkla, sade ve akıcı bir dille anlatan bir kitap.",23404,"#8E5A3A","#3A1E14","#E9C46A"],["omer-seyfettin-bomba","Bomba ve Diğer Hikâyeler","Ömer Seyfettin",1884,1920,0,"Bomba, Kütük, Zeytin Ekmek ve Fon Sadriştayn hikâyeleri dahil, Ömer Seyfettin'in daha uzun on beş hikâyesi.","On beş hikâye; çoğu bir imparatorluğun son, çalkantılı yıllarında geçiyor. Balkan dağlarında, bir kasabanın ortasında patlatılmak üzere hazırlanan bir suikastın gerginliği. Avrupalı görünmek için adını bile değiştiren, yabancı bir hayranlıkla kendi insanını küçümseyen bir adamın gülünç hâlleri. Hürriyetin ilan edildiği ilk günlerin heyecanı ve seçim sandığının çevresinde dönen hesaplar... Tarih, ironi ve keskin bir mizah bir arada.",38531,"#5A2A2A","#200A0A","#E9A23B"],["omer-seyfettin-yuzaki","Yüzakı ve Diğer Hikâyeler","Ömer Seyfettin",1884,1920,0,"Yüzakı, İlk Cinayet, Kurumuş Ağaçlar ve Çakmak dahil, Ömer Seyfettin'in on dört hikâyesi.","On dört hikâye; çoğu, insanın kendi kendine verdiği hesapla ilgili. Otuz yıl önce, daha küçük bir çocukken yaptığı bir kötülüğü her martı gördüğünde hâlâ hatırlayan bir adam. Ömrü boyunca yol kesip kan döken, yaşlanınca günahlarına kefaret arayan bir derebeyi. Altmış paralık bir çakmak yüzünden mahkemeye düşen iki eski dost. Dünyada tek bir dürüst insan kalmadığına inanan bir adamın karşısına çıkan saf bir çoban... Kısa, keskin ve çoğu zaman gülümseten hikâyeler.",13480,"#2F5A4A","#0E241C","#E9C46A"],["kurk-mantolu-madonna","Kürk Mantolu Madonna","Sabahattin Ali",1907,1948,0,"Sabahattin Ali'nin en çok okunan romanı (1943), Vikikaynak'taki ilk baskının taramasından.","Ankara'da işsiz kalmış genç bir adam bir şirkette iş bulur ve aynı odada çalışan, kimsenin fark etmediği sessiz bir çevirmenle tanışır. Herkesin silik ve sıkıcı bulduğu bu adam ağır hastalanınca ondan, masasının çekmecesindeki siyah kaplı bir defteri getirmesini ister. Defterde, gençliğinde 1920'lerin Berlin'inde bir resim sergisinde gördüğü bir kadın portresiyle başlayan ve bütün hayatını belirleyen bir aşkın hikâyesi vardır. İnsanların göründükleri gibi olmadığını anlatan, en sevilen Türk romanlarından biri.",40172,"#6A2A3A","#2A0A14","#F0D9A8"],["antigone","Antigone","Sophokles",0,0,0,"Sophokles'in tragedyası, Sabahattin Ali'nin çevirisi ve önsözüyle.","Bir taht kavgasında iki erkek kardeş birbirini öldürmüştür. Şehrin yeni kralı, birinin törenle gömülmesini, vatan haini saydığı ötekinin ise kuşlara ve köpeklere yem olsun diye ortada bırakılmasını emreder; emre karşı gelen ölümle cezalandırılacaktır. Ölülerin genç kız kardeşi, tanrıların yasasını kralın yasasından üstün tutar ve kardeşini gömmeye karar verir. Vicdan ile devlet arasındaki çatışmanın iki buçuk bin yıllık tragedyası.",9670,"#2A3A5A","#0E1424","#D9C08A"],["omer-seyfettin-teke-tek","Teke Tek ve Diğer Hikâyeler","Ömer Seyfettin",1884,1920,0,"Teke Tek, Nâdan, Aleko ve Rüşvet dahil, Ömer Seyfettin'in dokuz hikâyesi.","Dokuz hikâye; çoğu tarihten, savaştan ve kasaba insanından. Kuşatılmış bir kalenin önünde, yaşlı bir askerin genç komutanlara anlattığı bir teke tek dövüş. Ölümle tehdit edildiğinde bile devlet işine dönmeyi reddeden yaşlı bir vezire, padişahın bulduğu ölümden beter bir ceza. Savaş yıllarında ailesini arayan bir köy çocuğunun, adını değiştirerek düştüğü tehlikeli macera. Davasını kazanmak için hâkime bir koç gönderen, ama üstüne kendi adını yazmayan kurnaz bir köylü... Kısa, sürükleyici ve çoğu zaman gülümseten hikâyeler.",13720,"#7A4A1E","#2E1808","#F3D27A"],["omer-seyfettin-gizli-mabed","Gizli Mâbed ve Diğer Hikâyeler","Ömer Seyfettin",1884,1920,0,"Gizli Mâbed, Antiseptik, Tos ve Pireler dahil, Ömer Seyfettin'in sekiz hikâyesi.","Sekiz hikâye; çoğu İstanbul'un köşklerinde, konaklarında ve kahvehanelerinde geçiyor. Doğu'nun sırlarına hayran bir Fransız genç, misafir kaldığı eski bir Türk evinde gece gizlice girdiği odada büyük bir sır bulduğuna inanır. Kendinden yirmi yaş büyük bir büyükelçiyle nişanlanmak üzere olan genç bir kız, tıp öğrencisi kuzeninin verdiği küçük bir şişeyle nişanı bozar. Sofu bir hanımın kurbanlık koçu, kalabalık bir mevlit gününü altüst eder. İstanbul'un en güzel kızı, ona yakışan genç ve yakışıklı talibini neden istemez? Hafif, alaycı ve keskin hikâyeler.",12195,"#3A2A5A","#140E24","#E9C46A"],["poe-gammaz-yurek","Gammaz Yürek ve Diğer Öyküler","Edgar Allan Poe",1809,1849,1,"Gammaz Yürek, Kara Kedi, Amontillado Fıçısı ve Kızıl Ölümün Maskesi dahil, Poe'nun beş öyküsü; İngilizce aslından Sahaf çevirisi.","Beş karanlık öykü. Yaşlı bir adamın soluk mavi gözüne dayanamayan biri, deli olmadığını kanıtlamak için işlediği suçu bütün ayrıntılarıyla anlatır. Bir zamanlar hayvanlara düşkünlüğüyle tanınan bir adam, içkiye kapıldıkça en sevdiği hayvana korkunç bir şey yapar. Karnaval gecesi, kendisini aşağılayan bir tanıdığını ender bir şarabı tatmaya mahzenine çağıran bir soylu. Salgından kaçıp bin dostuyla bir manastıra kapanan bir prensin maskeli balosuna davetsiz bir konuk gelir. Ve ıssız bir şatoda, gece yarısı mum ışığında fark edilen genç bir kadın portresinin sırrı.",8441,"#2A2A2A","#0A0A0A","#C2304A"],["cehov-bukalemun","Bukalemun ve Diğer Öyküler","Anton Chekhov",1860,1904,1,"Bukalemun, Bir Memurun Ölümü, Vanka ve Bahis dahil, Çehov'un altı öyküsü; Rusça aslından Sahaf çevirisi.","Altı kısa öykü; kimi güldürür, kimi insanın içine dokunur. Sokakta bir köpeğin parmağını ısırdığı adamın şikâyetine bakan bir polis, köpeğin kimin olduğunu öğrendikçe fikrini durmadan değiştirir. Tiyatroda önündeki generalin üstüne hapşıran küçük bir memur, özür dilemekten bir türlü vazgeçemez. Noel gecesi, yanında çıraklık ettiği ustadan kurtulmak için köydeki dedesine mektup yazan dokuz yaşında bir çocuk. Oğlunun ölümünü anlatacak kimseyi bulamayan yaşlı bir arabacı. Ve bir bahis için on beş yıl tek başına bir odaya kapanan genç bir adam...",6449,"#4A6A3A","#18240E","#F3E2A8"],["tolstoy-insan-ne-ile-yasar","İnsan Ne ile Yaşar? ve Diğer Hikâyeler","Leo Tolstoy",1828,1910,1,"İnsan Ne ile Yaşar?, Bir İnsana Ne Kadar Toprak Gerek? ve Sevginin Olduğu Yerde Tanrı da Vardır: Tolstoy'un üç halk hikâyesi; Rusça aslından Sahaf çevirisi.","Üç hikâye; eski halk masalları gibi sade, ama hayatın özünü soran. Bir kış akşamı kürk almaya giden yoksul bir ayakkabıcı, yol kenarındaki bir şapelin dibinde çırılçıplak, donmak üzere olan genç bir yabancı bulur ve onu evine götürür; yabancı yıllarca yanında çalışır ve yalnızca üç kez gülümser. Bir gün içinde yürüyerek dolaşabildiği bütün toprağın kendisinin olacağı bir teklif alan açgözlü bir köylü. Oğlunu kaybedip umudunu yitiren yaşlı bir ayakkabıcı, bir gece kendisini ertesi gün görmeye geleceğini söyleyen bir ses duyar...",11758,"#6A5A3A","#241E10","#F3E2A8"],["ohenry-son-yaprak","Son Yaprak ve Diğer Öyküler","O. Henry",1862,1910,1,"Mecusilerin Armağanı, Son Yaprak, Yirmi Yıl Sonra ve Kızıl Reis'in Fidyesi dahil, O. Henry'nin beş öyküsü; İngilizce aslından Sahaf çevirisi.","Beş öykü; New York'un sıradan insanları ve son satırda her şeyi değiştiren sürprizler. Noel'den bir gün önce elinde yalnızca bir dolar seksen yedi sent kalmış genç bir kadın, kocasına hediye almak için en değerli şeyinden vazgeçer. Zatürreye yakalanan genç bir ressam kız, penceresinden gördüğü sarmaşık soyundukça kendisinin de öleceğine inanır. Yirmi yıl önce verilmiş bir sözü tutmak için bir kapı girişinde arkadaşını bekleyen bir adam. Zengin bir babanın oğlunu kaçıran iki dolandırıcı, çocuğun kendilerinden çok daha tehlikeli olduğunu anlar. Ve kışı hapiste geçirmek isteyip bir türlü tutuklanamayan bir serseri...",8896,"#3A5A6A","#0E1E24","#F2C27A"],["maupassant-gerdanlik","Gerdanlık ve Diğer Öyküler","Guy de Maupassant",1850,1893,1,"Gerdanlık, Sicim, İki Dost, Kırlarda ve Simon'un Babası: Maupassant'ın beş öyküsü; Fransızca aslından Sahaf çevirisi.","Beş öykü; Normandiya köyleri, Paris ve savaş. Bir bakanlık balosu için zengin bir arkadaşından ödünç aldığı bir mücevheri kaybeden genç bir kadın, onun yerine yenisini almak için on yıl yoksulluk içinde çalışır. Pazar yerinde yerden önemsiz bir şey alan yaşlı bir köylü, kayıp bir cüzdanı çalmakla suçlanır ve masumiyetini kimseye kanıtlayamaz. Kuşatılmış Paris'te balık tutmayı özleyen iki eski ahbap, cephe hattının yakınındaki nehre gitmeye karar verir. Biri çocuğunu zengin bir çifte satan, öteki satmayan iki yoksul komşu aile. Ve okulda alay edilen yalnız küçük bir oğlan...",8828,"#5A3A6A","#1E1024","#F2D27A"],["andersen-kibritci-kiz","Kibritçi Kız ve Diğer Masallar","Hans Christian Andersen",1805,1875,1,"Kibritçi Kız, İmparatorun Yeni Giysileri, Bezelye Prensesi, Kararlı Kalay Asker, Çirkin Ördek Yavrusu ve Bülbül: Andersen'in altı masalı; Danca aslından Sahaf çevirisi.","Altı masal; kimi hüzünlü, kimi alaycı. Yılbaşı gecesi karlı sokaklarda yalınayak dolaşan yoksul bir kız, ısınmak için elindekileri birer birer yakar ve her alevde başka bir hayal görür. Yalnızca akıllıların görebileceği bir kumaş vaat eden iki dolandırıcı ve kimsenin hiçbir şey görmediğini söylemeye cesaret edemediği bir saray. Gerçek bir soylu olup olmadığı anlaşılsın diye yirmi döşeğin altına konan küçük bir şey. Tek bacaklı bir oyuncak askerin kâğıttan bir dansçıya duyduğu sessiz sevgi. Kümeste herkesin hor gördüğü tuhaf bir yavrunun uzun kışı. Ve mücevherli bir oyuncağı gerçek bir şarkıya tercih eden bir imparator.",8228,"#2A4A7A","#0A162A","#FFD9A8"]];
+Object.assign(YI,{okbook:'<path d="M4 5.5c2.6-1 5.3-1 8 .8 2.7-1.8 5.4-1.8 8-.8v13c-2.6-1-5.3-1-8 .8-2.7-1.8-5.4-1.8-8-.8z"/><path d="M12 6.3v13"/>',okaa:'<path d="M3 18l4.5-12L12 18M4.6 14h5.8M14 18l3.2-8.5L20.5 18M15 15.5h4.4"/>',okx:'<path d="M6 6l12 12M18 6L6 18"/>',okhl:'<path d="M4 20h7M14.5 4.5l5 5L10 19H5v-5z"/>',okcopy:'<rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/>',okfire:'<path d="M12 21c-3.9 0-6.5-2.6-6.5-6.2 0-3.4 2.4-5.4 3.6-8.3.7 1.7 1.6 2.6 2.7 3.2.2-2.6 1.3-4.9 3.3-6.7.2 3.6 3.4 5.8 3.4 10.4 0 4.4-2.8 7.6-6.5 7.6z"/>',okclock:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',oklist:'<path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>'});
+const okB=id=>{const r=OK_B.find(x=>x[0]===id);return r&&{id:r[0],t:r[1],a:r[2],b:r[3],d:r[4],ai:!!r[5],about:r[6],blurb:r[7],w:r[8],c1:r[9],c2:r[10],c3:r[11]};};
+function okSt(){let S;try{S=JSON.parse(localStorage.getItem("mf-okuma")||"null");}catch(e){}S=S||{};S.b=S.b||{};S.min=S.min||{};S.fs=S.fs||19;S.th=S.th||"sepya";S.ff=S.ff||"serif";S.row=S.row||{};return S;}
+function okSave(S){try{localStorage.setItem("mf-okuma",JSON.stringify(S));}catch(e){}}
+function okE(id){return okSt().b[id]||null;}
+function okSet(id,patch){const S=okSt();S.b[id]=Object.assign(S.b[id]||{s:0,f:0,hl:[]},patch,{at:Date.now()});okSave(S);return S.b[id];}
+/* kitap metni: bellek → cihaz (IndexedDB) → mefirst.app */
+const OKM={};
+function okDB(){return new Promise((res,rej)=>{try{const r=indexedDB.open("mf-okuma",1);r.onupgradeneeded=()=>r.result.createObjectStore("b");r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);}catch(e){rej(e);}});}
+async function okIdb(mode,id,val){try{const db=await okDB();return await new Promise(res=>{const tx=db.transaction("b",mode),st=tx.objectStore("b");const q=mode==="readonly"?st.get(id):st.put(val,id);q.onsuccess=()=>res(q.result);q.onerror=()=>res(null);});}catch(e){return null;}}
+async function okLoad(id){if(OKM[id])return OKM[id];let d=await okIdb("readonly",id);if(!d){try{const r=await fetch("okuma/"+id+".json");if(r.ok){d=await r.json();okIdb("readwrite",id,d);}}catch(e){}}if(!d)return null;OKM[id]=okPrep(d);return OKM[id];}
+/* bölümleri okunabilir parçalara böl (uzun bölüm = birden çok parça) */
+function okPrep(d){const secs=[];d.ch.forEach((c,ci)=>{const P=c.p,N=P.length>80?Math.ceil(P.length/60):1,sz=Math.ceil(P.length/N);for(let k=0;k<N;k++){const ps=P.slice(k*sz,(k+1)*sz);secs.push({ci,k,n:N,t:c.t,p:ps,w:ps.reduce((a,x)=>a+x.split(/\s+/).length,0)});}});
+ const tot=secs.reduce((a,s)=>a+s.w,0)||1;let acc=0;secs.forEach(s=>{s.w0=acc/tot;s.wf=s.w/tot;acc+=s.w;});d.secs=secs;return d;}
+function okPct(id){const e=okE(id);if(!e)return 0;if(e.done)return 1;const d=OKM[id];if(d&&d.secs[e.s])return Math.min(1,d.secs[e.s].w0+d.secs[e.s].wf*(e.f||0));return e.pct||0;}
+const okPctT=p=>p>=1?"Bitti":`%${Math.max(1,Math.round(p*100))}`;
+function okCover(b,cls){return `<span class="oocv ${cls||""}" style="--a:${b.c1};--b:${b.c2};--g:${b.c3}"><b>${esc(b.t)}</b>${ySvg("okbook")}<small>${esc(b.a)}</small></span>`;}
+/* okuma süresi */
+function okMinToday(){const S=okSt();return Math.round((S.min[dkey()]||0)/60);}
+function okMinWeek(){const S=okSt();let t=0;const d=new Date();for(let i=0;i<7;i++){const k=new Date(d-i*864e5).toISOString().slice(0,10);t+=S.min[k]||0;}return Math.round(t/60);}
+/* ruh eşiyle aynı kitap */
+const OKP={pr:{},at:0};
+async function okPrPull(force){if(!CP.c||navigator.onLine===false)return;if(!force&&Date.now()-OKP.at<60000)return;OKP.at=Date.now();
+ const r=await sbReq("GET",`couple_items?select=id,author,data,updated_at&couple_id=eq.${CP.c.id}&kind=eq.oku&order=updated_at.desc&limit=100`);if(!Array.isArray(r))return;
+ const me=(sbSess()||{}).uid,S=okSt(),P={};r.forEach(x=>{const d=x.data||{};if(!d.id)return;if(x.author===me){if(!S.row[d.id])S.row[d.id]=x.id;}else if(!P[d.id])P[d.id]=d;});okSave(S);OKP.pr=P;}
+let okPushT=null;
+function okPrPush(id){if(!CP.c)return;clearTimeout(okPushT);okPushT=setTimeout(async()=>{const S=okSt(),e=S.b[id],b=okB(id);if(!e||!b)return;const data={id,t:b.t,pct:okPct(id),ortak:!!e.co,done:!!e.done};
+  const rid=S.row[id];if(rid){const r=await sbReq("PATCH",`couple_items?id=eq.${rid}`,{data,updated_at:new Date().toISOString()},"return=minimal");if(r!==null)return;}
+  const r=await sbReq("POST","couple_items",{couple_id:CP.c.id,kind:"oku",data},"return=representation");if(Array.isArray(r)&&r[0]){const S2=okSt();S2.row[id]=r[0].id;okSave(S2);}},1500);}
+const okPn=()=>((CP.c&&CP.c.partner_name)||"Ruh eşin").split(" ")[0];
+/* rafa bağla */
+function okShelf(b,s){try{const K=kt();let x=ktOnShelf(b.t);if(!x){x={t:b.t,a:b.a,s,d:dkey()};K.shelf.unshift(x);}else if(s==="okudu"||x.s==="istek"||x.s==="oku"){if(x.s!==s)x.d=dkey();x.s=s;}save();return x;}catch(e){return null;}}
+
+/* --- sekme --- */
+const OK_ART=`<svg viewBox="0 0 150 120" aria-hidden="true"><defs><radialGradient id="okl" cx=".5" cy=".2" r=".8"><stop offset="0" stop-color="#FFE3A8" stop-opacity=".9"/><stop offset="1" stop-color="#FFE3A8" stop-opacity="0"/></radialGradient></defs>
+ <path class="oo-lamp" d="M118 26L84 120h70z" fill="url(#okl)" opacity=".8"/><path d="M106 6h24l6 18h-36z" fill="#E9C46A"/><path d="M118 24v-2" stroke="#E9C46A" stroke-width="3"/><circle cx="118" cy="26" r="3.5" fill="#FFF3C8"/>
+ <path d="M10 120V78c0-12 8-20 20-20h34c12 0 20 8 20 20v42" fill="#8E3E2A"/><path d="M4 92c0-7 5-12 12-12s12 5 12 12v28H4zM66 92c0-7 5-12 12-12s12 5 12 12v28H66z" fill="#6B2A1C"/><path d="M24 96h46v24H24z" fill="#A8492A"/>
+ <rect x="34" y="84" width="24" height="5" rx="1.5" fill="#E9C46A"/><rect x="36" y="79" width="20" height="5" rx="1.5" fill="#6A8A6A"/></svg>`;
+function okHTML(){const S=okSt();const all=OK_B.map(r=>okB(r[0]));
+ const cont=all.filter(b=>S.b[b.id]&&!S.b[b.id].done&&S.b[b.id].started).sort((a,b)=>(S.b[b.id].at||0)-(S.b[a.id].at||0));
+ let H=`<div class="oo-hero">${OK_ART}<h3>Okuma odası</h3><p>Telifi bitmiş başyapıtlar; ücretsiz, reklamsız, senin.</p><div class="oo-st"><span>${ySvg("okfire")}${rdStreak()} gün seri</span><span>${ySvg("okclock")}Bu hafta ${okMinWeek()} dk</span></div></div>`;
+ cont.slice(0,2).forEach(b=>{const p=okPct(b.id),pr=OKP.pr[b.id];H+=`<button type="button" class="oo-cont" data-okr="${b.id}">${okCover(b)}<span><b>${esc(b.t)}</b><small>${esc(b.a)} · ${okPctT(p)}</small><span class="oo-bar" style="display:block"><i style="width:${Math.round(p*100)}%"></i></span><span class="oo-go">${ySvg("okbook")}Kaldığın yerden</span>${pr&&(pr.ortak||S.b[b.id].co)?`<span class="oo-pt" style="display:block">${esc(okPn())} ${okPctT(pr.pct||0)}'de</span>`:""}</span></button>`;});
+ const co=Object.values(OKP.pr).filter(p=>p.ortak&&!cont.find(b=>b.id===p.id)).map(p=>okB(p.id)).filter(Boolean);
+ if(co.length&&CP.c)H+=`<div class="oo-sec"><b>${esc(okPn())} bunları okuyor</b><small>birlikte okuyalım mı?</small></div><div class="oo-shelf">${co.map(b=>okBk(b)).join("")}</div><div class="oo-wood"></div>`;
+ const tr=all.filter(b=>!b.ai),ai=all.filter(b=>b.ai);
+ H+=`<div class="oo-sec"><b>Türk klasikleri</b><small>${tr.length} kitap</small></div><div class="oo-shelf">${tr.map(b=>okBk(b)).join("")}</div><div class="oo-wood"></div>`;
+ H+=`<div class="oo-sec"><b>Dünyadan öyküler</b><small>sahaf çevirisi</small></div><div class="oo-shelf">${ai.map(b=>okBk(b)).join("")}</div><div class="oo-wood"></div>`;
+ const hl=[];Object.entries(S.b).forEach(([id,e])=>(e.hl||[]).forEach(h=>hl.push([id,h])));hl.sort((a,b)=>(b[1].at||0)-(a[1].at||0));
+ if(hl.length)H+=`<div class="oo-sec"><b>Altını çizdiklerim</b><small>${hl.length}</small></div><div class="oo-hl">${hl.slice(0,20).map(([id,h])=>{const b=okB(id);return `<button type="button" class="oo-q" data-okq="${id}" data-okqt="${esc(h.t)}"><p>${esc(h.t)}</p><small>${esc(b.t)} · ${esc(b.a)}</small></button>`;}).join("")}</div>`;
+ H+=`<p class="oo-note">Türkçe metinler Vikikaynak'tan (CC BY-SA 4.0), yazarların ölümünün üzerinden 70 yıl geçtiği için kamu malıdır. "Sahaf çevirisi" kitaplar yapay zekâ yardımıyla çevrildi; yanlışlıklar olabilir.</p>`;return H;}
+function okBk(b){const S=okSt(),e=S.b[b.id],p=e&&(e.started||e.done)?okPct(b.id):0;return `<button type="button" class="oo-bk" data-okb="${b.id}">${okCover(b)}<span class="oo-cap">${esc(b.t)}<em>${esc(b.a)}</em>${b.ai?`<span class="oo-ai">SAHAF ÇEVİRİSİ</span>`:""}</span>${p?`<span class="oo-pr"><i style="width:${Math.round(p*100)}%"></i></span>`:""}</button>`;}
+function okBind(P){P.querySelectorAll("[data-okb]").forEach(b=>b.onclick=()=>okBook(b.dataset.okb));P.querySelectorAll("[data-okr]").forEach(b=>b.onclick=()=>okRead(b.dataset.okr));
+ P.querySelectorAll("[data-okq]").forEach(b=>b.onclick=()=>okQuote(b.dataset.okq,b.dataset.okqt));}
+
+/* --- kitap sayfası --- */
+async function okBook(id){const b=okB(id);if(!b)return;const e=okE(id)||{},p=okPct(id);const pr=OKP.pr[id];
+ const O=ySheet("ysheet",`<div class="shs-h"><div><small>Okuma odası</small><b>${esc(b.t)}</b></div><button type="button" class="shs-x" aria-label="Kapat">✕</button></div>
+  <div class="okd-hd">${okCover(b,"big")}<div><h3>${esc(b.t)}</h3><p>${esc(b.a)}${b.b?` (${b.b}–${b.d})`:""}</p><p>${Math.round(b.w/250)} dakikalık okuma · ${b.w.toLocaleString("tr-TR")} kelime</p></div></div>
+  ${b.ai?`<div class="okd-warn">${ySvg("flag")}<span><b>Sahaf çevirisi:</b> Bu kitap yapay zekâ yardımıyla özgün dilinden çevrildi; yanlışlıklar olabilir.</span></div>`:""}
+  <p class="okd-bl">${esc(b.blurb||b.about)}</p>
+  ${pr&&(pr.ortak||e.co)?`<div class="dz-spoil ahead">${ySvg("heart")}<span><b>${esc(okPn())} ${okPctT(pr.pct||0)}'de.</b> ${(pr.pct||0)>p?"Senden önde; yetiş bakalım!":(pr.pct||0)<p?"Sen öndesin, spoiler verme!":"Aynı yerdesiniz."}</span></div>`:""}
+  <button type="button" class="mcta okd-go" id="okd-go">${ySvg("okbook")}${e.done?"Yeniden oku":e.started?`Kaldığın yerden · ${okPctT(p)}`:"Okumaya başla"}</button>
+  ${CP.c?`<button type="button" class="dz-ortak" id="okd-co" aria-pressed="${!!e.co}">${ySvg("heart")}<span><b>Ruh eşimle birlikte okuyoruz</b><small>Kim nerede görünür; öndeysen spoiler uyarısı gelir</small></span><span class="dz-sw"></span></button>`:""}
+  <div id="okd-ch"><p class="dz-empty">Bölümler yükleniyor…</p></div>
+  <button type="button" class="mbtn" id="okd-com" style="width:100%;justify-content:center">${ySvg("chat")}Okurların sayfası</button>
+  <p class="okd-src">${b.ai?"Özgün metin kamu malıdır; çeviri serbestçe paylaşılabilir (CC0).":`${esc(b.a)} ${b.d||""}'de öldü; eserleri Türkiye'de kamu malıdır. Metin: Vikikaynak, CC BY-SA 4.0.`}</p>`,"okd");
+ const g=s=>O.querySelector(s);g("#okd-go").onclick=()=>{O._close();setTimeout(()=>okRead(id,e.done?{s:0,f:0}:null),200);};
+ g("#okd-com").onclick=()=>{try{bookOpen(null,null,{t:b.t,a:b.a});}catch(err){}};
+ if(g("#okd-co"))g("#okd-co").onclick=()=>{const on=!(okE(id)||{}).co;okSet(id,{co:on});g("#okd-co").setAttribute("aria-pressed",on);if(on)sfToast(`${okPn()} artık bu kitapta nerede olduğunu görecek`);okPrPush(id);};
+ const d=await okLoad(id);const W=g("#okd-ch");if(!W)return;if(!d){W.innerHTML=`<p class="dz-empty">Kitap şu an açılamadı; internetini kontrol eder misin?</p>`;return;}
+ const cur=okE(id)||{};const curCi=d.secs[cur.s||0]?d.secs[cur.s||0].ci:-1;const chs=d.ch.map((c,ci)=>({c,ci,si:d.secs.findIndex(s=>s.ci===ci)})).filter(x=>x.c.t!=="Kaynaklar");
+ W.innerHTML=`<div class="oo-sec" style="margin-top:6px"><b>İçindekiler</b><small>${chs.length} bölüm</small></div><ul class="okd-ch">${chs.map(x=>`<li><button type="button" data-oks="${x.si}" class="${cur.started&&x.ci===curCi?"on":""}"><span>${esc(x.c.t||"Bölüm "+(x.ci+1))}</span><i>${cur.started&&x.ci===curCi?"buradasın":Math.max(1,Math.round(d.secs.filter(s=>s.ci===x.ci).reduce((a,s)=>a+s.w,0)/250))+" dk"}</i></button></li>`).join("")}</ul>`;
+ W.querySelectorAll("[data-oks]").forEach(x=>x.onclick=()=>{O._close();setTimeout(()=>okRead(id,{s:+x.dataset.oks,f:0}),200);});}
+
+/* --- okuyucu --- */
+const OKR={};
+function okFont(){if(document.getElementById("ok-lit"))return;const l=document.createElement("link");l.id="ok-lit";l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap";document.head.appendChild(l);}
+async function okRead(id,at){const b=okB(id);if(!b)return;okFont();const S=okSt();document.getElementById("okr")?.remove();
+ const R=document.createElement("div");R.id="okr";R.dataset.th=S.th;R.setAttribute("role","dialog");R.setAttribute("aria-label",b.t);
+ R.innerHTML=`<div class="okr-top"><button type="button" id="okr-x" aria-label="Kapat">${ySvg("okx")}</button><div class="okr-tt"><b>${esc(b.t)}</b><small id="okr-ct">${esc(b.a)}</small></div><button type="button" id="okr-toc" aria-label="İçindekiler">${ySvg("oklist")}</button></div>
+  <div class="okr-view" id="okr-v"><div class="okr-in" id="okr-in"></div><div class="okr-load">Sayfalar diziliyor…</div></div>
+  <div class="okr-bot"><div class="okr-meta"><span id="okr-pg"></span><span id="okr-pc"></span></div><div class="okr-pb"><i id="okr-pbi"></i>${""}</div>
+   <div class="okr-tools"><button type="button" id="okr-aa" aria-label="Yazı ayarları">${ySvg("okaa")}</button></div></div>
+  <div class="okr-set" id="okr-set" hidden><div class="row"><span>Zemin</span>${[["gun","Gündüz"],["sepya","Sepya"],["gece","Gece"]].map(([k,l])=>`<button type="button" class="th-${k}" data-th="${k}" aria-pressed="${S.th===k}">${l}</button>`).join("")}</div>
+   <div class="row"><span>Yazı</span><button type="button" data-fs="-1" style="font-size:13px">A−</button><button type="button" data-fs="1" style="font-size:19px">A+</button></div>
+   <div class="row"><span>Yazı tipi</span><button type="button" data-ff="serif" aria-pressed="${S.ff==="serif"}" style="font-family:Literata,Georgia,serif">Kitap</button><button type="button" data-ff="sans" aria-pressed="${S.ff==="sans"}">Sade</button></div></div>
+  <div class="okr-sel" id="okr-sel" hidden><button type="button" data-sa="hl">${ySvg("okhl")}Altını çiz</button><button type="button" class="pz" data-sa="pz">${ySvg("camera")}Polaroidle</button><button type="button" data-sa="cp">${ySvg("okcopy")}</button></div>`;
+ document.body.appendChild(R);document.body.style.overflow="hidden";try{history.pushState({okr:1},"");}catch(e){}
+ const d=await okLoad(id);if(!d){R.querySelector(".okr-load").textContent="Kitap şu an açılamadı; internetini kontrol eder misin?";R.querySelector("#okr-x").onclick=okClose;return;}
+ const e=okE(id)||{};const pos=at||{s:e.s||0,f:e.f||0};if(!e.started){okSet(id,{started:1,s:pos.s,f:pos.f});okShelf(b,"okuyor");}
+ Object.assign(OKR,{id,b,d,R,s:Math.min(pos.s,d.secs.length-1),f:pos.f,p:0,n:1,t0:Date.now(),sel:null});okApply();okSec(OKR.s,"f");okWire();
+ if(!localStorage.getItem("mf-okr-hint")){try{localStorage.setItem("mf-okr-hint","1");}catch(_){}const h=document.createElement("div");h.className="okr-hint";h.innerHTML="<span>‹ önceki</span><span></span><span>sonraki ›</span>";R.querySelector("#okr-v").appendChild(h);setTimeout(()=>h.remove(),2700);}
+ if(CP.c)okPrPull().then(okMeta);}
+function okApply(){const S=okSt(),R=OKR.R;R.dataset.th=S.th;R.style.setProperty("--fs",S.fs+"px");R.style.setProperty("--rf",S.ff==="sans"?'"Nunito Sans",system-ui,sans-serif':'"Literata","Georgia",serif');}
+function okParaHTML(t,si,pi){const hl=((okE(OKR.id)||{}).hl||[]).filter(h=>h.s===si&&h.pi===pi);let x=esc(t);hl.forEach(h=>{const q=esc(h.t);const k=x.indexOf(q);if(k>=0)x=x.slice(0,k)+`<mark>${q}</mark>`+x.slice(k+q.length);});return x.replace(/\n/g,"<br>");}
+function okSec(si,where){const {d,R}=OKR;const sec=d.secs[si];if(!sec)return;OKR.s=si;const I=R.querySelector("#okr-in");const V=R.querySelector("#okr-v");
+ const head=sec.k===0&&sec.t?`<h2>${esc(sec.t)}</h2>`:"";const last=si===d.secs.length-1;
+ I.innerHTML=head+sec.p.map((t,pi)=>`<p data-pi="${pi}" class="${/^[—–-]/.test(t)?"dl":""}">${okParaHTML(t,si,pi)}</p>`).join("")+(last?`<p class="okr-end">— Son —</p>`:"");
+ const lay=()=>{const W=V.clientWidth,pad=Math.round(Math.min(28,W*.065));I.style.width=W+"px";I.style.padding=`0 ${pad}px`;I.style.columnWidth=(W-2*pad)+"px";I.style.columnGap=2*pad+"px";I.style.transition="none";I.style.transform="translateX(0)";
+  OKR.W=W;OKR.n=Math.max(1,Math.round(I.scrollWidth/W));const p=where==="end"?OKR.n-1:where==="f"?Math.round((OKR.f||0)*(OKR.n-1)):0;okGo(p,true);requestAnimationFrame(()=>{I.style.transition="";});const L=R.querySelector(".okr-load");if(L)L.remove();};
+ lay();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if(OKR.R===R&&OKR.s===si){const f=OKR.n>1?OKR.p/(OKR.n-1):0;OKR.f=f;where="f";lay();}});
+ const ct=R.querySelector("#okr-ct");if(ct)ct.textContent=(sec.t||OKR.b.a)+(sec.n>1?` · ${sec.k+1}/${sec.n}`:"");}
+function okGo(p,quiet){const {R,d}=OKR;const I=R.querySelector("#okr-in");p=Math.max(0,Math.min(OKR.n-1,p));OKR.p=p;I.style.transform=`translateX(${-p*OKR.W}px)`;OKR.f=OKR.n>1?p/(OKR.n-1):0;
+ okSet(OKR.id,{s:OKR.s,f:OKR.f,pct:okPct(OKR.id)});okMeta();if(!quiet)okPrPush(OKR.id);
+ if(OKR.s===d.secs.length-1&&p===OKR.n-1&&!(okE(OKR.id)||{}).done)setTimeout(()=>{if(OKR.R&&OKR.p===OKR.n-1&&OKR.s===d.secs.length-1)okFinish();},900);}
+function okMeta(){if(!OKR.R)return;const R=OKR.R,pct=okPct(OKR.id);const pg=R.querySelector("#okr-pg"),pc=R.querySelector("#okr-pc"),pb=R.querySelector("#okr-pbi");
+ if(pg)pg.textContent=`Sayfa ${OKR.p+1} / ${OKR.n}`;if(pc)pc.textContent=okPctT(pct);if(pb)pb.style.width=Math.round(pct*100)+"%";
+ const pr=OKP.pr[OKR.id],e=okE(OKR.id)||{};let m=R.querySelector(".okr-pb em");if(pr&&(pr.ortak||e.co)){if(!m){m=document.createElement("em");m.title=okPn();R.querySelector(".okr-pb").appendChild(m);}m.style.left=Math.round((pr.pct||0)*100)+"%";}else if(m)m.remove();}
+function okNext(){if(OKR.p<OKR.n-1)okGo(OKR.p+1);else if(OKR.s<OKR.d.secs.length-1){okSec(OKR.s+1,"start");okPrPush(OKR.id);}}
+function okPrev(){if(OKR.p>0)okGo(OKR.p-1);else if(OKR.s>0){okSec(OKR.s-1,"end");}}
+function okWire(){const R=OKR.R,V=R.querySelector("#okr-v");R.querySelector("#okr-x").onclick=okClose;
+ R.querySelector("#okr-toc").onclick=()=>{const id=OKR.id;okClose();setTimeout(()=>okBook(id),250);};
+ const set=R.querySelector("#okr-set");R.querySelector("#okr-aa").onclick=()=>{set.hidden=!set.hidden;};
+ set.querySelectorAll("[data-th]").forEach(b=>b.onclick=()=>{const S=okSt();S.th=b.dataset.th;okSave(S);okApply();set.querySelectorAll("[data-th]").forEach(x=>x.setAttribute("aria-pressed",x===b));});
+ set.querySelectorAll("[data-fs]").forEach(b=>b.onclick=()=>{const S=okSt();S.fs=Math.max(15,Math.min(28,S.fs+ +b.dataset.fs));okSave(S);okApply();okSec(OKR.s,"f");});
+ set.querySelectorAll("[data-ff]").forEach(b=>b.onclick=()=>{const S=okSt();S.ff=b.dataset.ff;okSave(S);okApply();set.querySelectorAll("[data-ff]").forEach(x=>x.setAttribute("aria-pressed",x===b));okSec(OKR.s,"f");});
+ let x0=null,y0=0,t0=0;V.addEventListener("touchstart",e=>{const t=e.touches[0];x0=t.clientX;y0=t.clientY;t0=Date.now();},{passive:true});
+ V.addEventListener("touchend",e=>{if(x0===null)return;const t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;x0=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.3&&Date.now()-t0<700&&!okHasSel()){dx<0?okNext():okPrev();V.dataset.sw="1";setTimeout(()=>delete V.dataset.sw,350);}},{passive:true});
+ V.addEventListener("click",e=>{if(V.dataset.sw||okHasSel())return;if(!set.hidden){set.hidden=true;return;}const r=V.getBoundingClientRect(),x=(e.clientX-r.left)/r.width;if(x<.3)okPrev();else if(x>.7)okNext();else R.classList.toggle("calm");});
+ R.addEventListener("keydown",e=>{if(e.key==="ArrowRight")okNext();if(e.key==="ArrowLeft")okPrev();if(e.key==="Escape")okClose();});R.tabIndex=-1;R.focus();
+ document.addEventListener("selectionchange",okSelChange);
+ R.querySelectorAll("[data-sa]").forEach(b=>b.onmousedown=b.ontouchstart=ev=>ev.preventDefault());
+ R.querySelectorAll("[data-sa]").forEach(b=>b.onclick=()=>okSelAct(b.dataset.sa));
+ let rt;addEventListener("resize",OKR.onR=()=>{clearTimeout(rt);rt=setTimeout(()=>{if(OKR.R)okSec(OKR.s,"f");},200);});
+ OKR.tick=setInterval(()=>{if(document.hidden||!OKR.R)return;const S=okSt();S.min[dkey()]=(S.min[dkey()]||0)+15;okSave(S);if((S.min[dkey()]||0)>=60){try{const K=kt();K.rlog=K.rlog||{};if(!K.rlog[dkey()]){K.rlog[dkey()]=1;save();}}catch(e){}}},15000);}
+function okHasSel(){const s=getSelection();return s&&!s.isCollapsed&&String(s).trim().length>1;}
+function okSelChange(){if(!OKR.R)return;const bar=OKR.R.querySelector("#okr-sel");const s=getSelection();if(!s||s.isCollapsed){bar.hidden=true;OKR.sel=null;return;}
+ const a=s.anchorNode&&(s.anchorNode.nodeType===1?s.anchorNode:s.anchorNode.parentElement),f=s.focusNode&&(s.focusNode.nodeType===1?s.focusNode:s.focusNode.parentElement);const pa=a&&a.closest("#okr-in p[data-pi]"),pf=f&&f.closest("#okr-in p[data-pi]");
+ const t=String(s).replace(/\s+/g," ").trim();if(!pa||pa!==pf||t.length<3||t.length>400){bar.hidden=true;OKR.sel=null;return;}OKR.sel={s:OKR.s,pi:+pa.dataset.pi,t};bar.hidden=false;}
+function okSelAct(a){const S=OKR.sel;if(!S)return;getSelection().removeAllRanges();OKR.R.querySelector("#okr-sel").hidden=true;
+ if(a==="cp"){try{navigator.clipboard.writeText(`“${S.t}” — ${OKR.b.a}, ${OKR.b.t}`);sfToast("Kopyalandı");}catch(e){}return;}
+ const e=okE(OKR.id)||{};const hl=(e.hl||[]).filter(h=>!(h.s===S.s&&h.pi===S.pi&&h.t===S.t));hl.push({s:S.s,pi:S.pi,t:S.t,at:Date.now()});okSet(OKR.id,{hl});
+ const p=OKR.R.querySelector(`#okr-in p[data-pi="${S.pi}"]`);if(p)p.innerHTML=okParaHTML(OKR.d.secs[OKR.s].p[S.pi],OKR.s,S.pi);
+ if(a==="hl"){sfToast("Altı çizildi");try{navigator.vibrate&&navigator.vibrate(10);}catch(_){}}else okQuote(OKR.id,S.t);}
+/* altı çizili cümleyi Polaroidle: kitap köşesinin Story Stüdyosu (Polaroid · Ayraç · Alıntı) */
+function okQuote(id,t){const b=okB(id);if(!b)return;const x=okShelf(b,(okE(id)||{}).done?"okudu":"okuyor")||{t:b.t,a:b.a,s:"okuyor"};let q=String(t||"").trim();if(q.length>136)q=q.slice(0,133).replace(/\s+\S*$/,"")+"…";x.cm=q;
+ try{bkShare(x,[b.c1,b.c2]);setTimeout(()=>{const t=document.querySelector('#spstudio [data-tp="alinti"]');if(t)t.click();},350);}catch(e){console.error(e);}}
+function okFinish(){const {R,b,id}=OKR;if(!R||R.querySelector(".okr-fin"))return;okSet(id,{done:1,dd:dkey()});okShelf(b,"okudu");okPrPush(id);try{ktConfetti();}catch(e){}
+ const F=document.createElement("div");F.className="okr-fin";F.innerHTML=`${okCover(b,"big")}<h3>Bitirdin!</h3><p>${esc(b.t)} artık raflarında "okudum" olarak duruyor. Aklında kalan bir cümleyi Polaroidle.</p><button type="button" class="mcta bk-hang" id="okf-pz" style="width:auto;padding:0 26px"><span class="bk-pzi" aria-hidden="true"></span><b class="bk-pzw">Polaroidle</b></button><button type="button" class="sf-lnk" id="okf-x">Okuma odasına dön</button>`;
+ R.appendChild(F);F.querySelector("#okf-x").onclick=okClose;F.querySelector("#okf-pz").onclick=()=>{const hl=((okE(id)||{}).hl||[]).slice(-1)[0];okClose();setTimeout(()=>okQuote(id,hl?hl.t:""),250);};}
+function okClose(){if(!OKR.R)return;clearInterval(OKR.tick);removeEventListener("resize",OKR.onR);document.removeEventListener("selectionchange",okSelChange);okPrPush(OKR.id);OKR.R.remove();OKR.R=null;document.body.style.overflow="";
+ try{if(history.state&&history.state.okr)history.back();}catch(e){}if(step===90&&kttab==="oku")kitapRender();}
+addEventListener("popstate",()=>{if(OKR.R){clearInterval(OKR.tick);removeEventListener("resize",OKR.onR);document.removeEventListener("selectionchange",okSelChange);OKR.R.remove();OKR.R=null;document.body.style.overflow="";if(step===90&&kttab==="oku")kitapRender();}});
+/* Kitap köşem'e "Okuma odası" sekmesi */
+(function(){const seg=document.querySelector(".ktseg");if(seg&&!seg.querySelector('[data-kt="oku"]')){const r=seg.querySelector('[data-kt="raf"]');(r||seg).insertAdjacentHTML(r?"afterend":"beforeend",'<button type="button" role="tab" data-kt="oku">Okuma odası</button>');}
+ const _k=kitapRender;kitapRender=function(){const r=_k.apply(this,arguments);try{if(kttab==="oku"){const P=document.getElementById("ktpanel");if(P){P.innerHTML=okHTML();okBind(P);if(CP.c&&Date.now()-OKP.at>60000)okPrPull().then(()=>{if(step===90&&kttab==="oku"&&!OKR.R){P.innerHTML=okHTML();okBind(P);}});}}}catch(e){console.error(e);}return r;};})();
+</script>
 </body>
 </html>
