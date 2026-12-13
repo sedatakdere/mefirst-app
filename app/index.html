@@ -24613,11 +24613,11 @@ function fvSheet(kind){const O=ySheet("ysheet",`<div class="fvx-hd"><button type
  const paint=k=>{const B=O.querySelector("#fvx-bd");if(!B)return;O.querySelectorAll("[data-fk]").forEach(x=>x.setAttribute("aria-pressed",x.dataset.fk===k));const D=fvData(k);const unit=k==="dizi"?"dizi":"film";
   if(!D.hot.length&&!D.loved.length){B.innerHTML=`<p class="fvx-e">Vitrin henüz boş.<br>İzlediğin bir ${unit}a puan verip yorum yaz; kırmızı halıya ilk sen çık.</p>`;return;}
   let H="";const pod=(D.hot.length?D.hot:D.loved).slice(0,3);
-  H+=`<div class="fvx-h"><b>Bu hafta en çok konuşulanlar</b><small>podyum</small></div><div class="fvx-pod">${[pod[1],pod[0],pod[2]].map((x,i)=>{if(!x)return "<span></span>";const r=[2,1,3][i];return `<button type="button" class="fvx-p r${r}" data-fvo="${esc(x.id)}">${x.poster}${fvStat(D.S,x.id)}<span class="fvx-ped">${r}</span></button>`;}).join("")}</div>`;
+  H+=`<div class="fvx-h"><b>Bu hafta en çok konuşulanlar</b><small>podyum</small></div><div class="fvx-pod">${[pod[1],pod[0],pod[2]].map((x,i)=>{if(!x)return "<span></span>";const r=[2,1,3][i];return `<button type="button" class="fvx-p r${r}" data-fvp="${esc(x.id)}" data-rk="${r}">${x.poster}${fvStat(D.S,x.id)}<span class="fvx-ped">${r}</span></button>`;}).join("")}</div><div class="fvx-spot" id="fvx-spot"></div>`;
   if(D.q){const x=fvItem(k,D.q.film_id),nm=D.q.name||"Me First üyesi";H+=`<button type="button" class="fvx-q" data-fvo="${esc(D.q.film_id)}"><span class="fv-qt">Haftanın yorumu</span>${D.q.like_count?`<span class="fv-lk">♥ ${D.q.like_count}</span>`:""}<p>${esc(D.q.body)}</p><span class="fv-by"><span class="spc-av">${D.q.avatar?`<img src="${esc(D.q.avatar)}" alt="">`:esc(nm.charAt(0).toLocaleUpperCase("tr-TR"))}</span><b>${esc(nm.split(" ")[0])}</b>${D.q.rating?spcH(D.q.rating,"sm"):""}<em>${esc(x.n)}</em></span></button>`;}
   if(D.loved.length)H+=`<div class="fvx-h"><b>Me First'ün en sevdikleri</b><small>puana göre</small></div><div class="fvx-l">${D.loved.slice(0,8).map((x,i)=>{const s=D.S[x.id]||{};return `<button type="button" class="fvx-r" data-fvo="${esc(x.id)}"><i>${i+1}</i>${x.poster}<span><b>${esc(x.n)}</b><small>${s.n_rating||0} puan · ${s.n||0} yorum</small></span>${fvStat(D.S,x.id).replace(/<em>.*?<\/em>/,"")}</button>`;}).join("")}</div>`;
   const R=fvRecent(k).slice(0,8);if(R.length)H+=`<div class="fvx-h"><b>Son yorumlar</b><small>canlı</small></div><div class="fvx-l">${R.map(r=>{const x=fvItem(k,r.film_id);return `<button type="button" class="fvx-c" data-fvo="${esc(r.film_id)}">${x.poster}<span><b>${esc((r.name||"Me First üyesi").split(" ")[0])} <em>· ${esc(x.n)} · ${sbAgo(r.created_at)}</em></b>${r.body?`<p class="${r.spoiler?"sp":""}">${esc(r.body)}</p>`:r.rating?`<p>${spcH(r.rating,"sm")}</p>`:""}</span></button>`;}).join("")}</div>`;
-  B.innerHTML=H;B.querySelectorAll("[data-fvo]").forEach(b=>b.onclick=()=>{const x=fvItem(k,b.dataset.fvo);if(x){O._close();setTimeout(x.open,260);}});try{dzObserve(B);}catch(e){}};
+  B.innerHTML=H;fvPod(B,k,D,O);B.querySelectorAll("[data-fvo]").forEach(b=>b.onclick=()=>{const x=fvItem(k,b.dataset.fvo);if(x){O._close();setTimeout(x.open,260);}});try{dzObserve(B);}catch(e){}};
  paint(kind);O.querySelectorAll("[data-fk]").forEach(b=>b.onclick=()=>paint(b.dataset.fk));fvLoad().then(()=>{if(document.getElementById("fvx-bd"))paint(O.querySelector('[data-fk][aria-pressed="true"]').dataset.fk);});}
 </script>
 <style>
@@ -24671,6 +24671,53 @@ html[data-mf="dusk"] .spc-rate button svg{stroke:rgba(255,199,211,.5)}
 (function(){const _m=spMarqTitle;spMarqTitle=function(){try{if(SP.tab==="dizi"){const S=dzSt();const cur=Object.keys(S.l).filter(id=>S.l[id].st==="izliyor").map(id=>[dzGet(id),S.l[id]]).filter(x=>x[0]).sort((a,b)=>(b[1].at||0)-(a[1].at||0))[0];
   if(cur){const e=cur[1];return {k:"KALDIĞIN YERDEN",t:cur[0].n,s:`${e.se||1}. SEZON · ${(e.ep||0)+1}. BÖLÜM SIRADA`};}
   const f=dzWeekPick();return {k:"BU HAFTANIN DİZİSİ",t:f.n,s:[dzYears(f),dzPlName(f)].filter(Boolean).join(" · ").toLocaleUpperCase("tr-TR")};}}catch(e){console.error(e);}return _m.apply(this,arguments);};})();
+</script>
+<style>
+/* v2.13.6 podyum: dokun → spot ışığı o yapımın yorumlarına; ikinci dokunuş içeri */
+.fvx-pod{position:relative}
+.fvx-p{transition:transform .35s cubic-bezier(.2,1.4,.4,1),opacity .3s,filter .3s}
+.fvx-pod.has .fvx-p:not(.sel){opacity:.55;filter:saturate(.6)}
+.fvx-p.sel{transform:translateY(-10px)}
+.fvx-p.sel .spp{box-shadow:0 0 0 3px #FFE08A,0 0 34px rgba(255,214,120,.75)!important}
+.fvx-p.sel::before{content:"";position:absolute;left:50%;top:-140px;width:150%;height:calc(100% + 140px);transform:translateX(-50%);background:linear-gradient(180deg,rgba(255,232,170,.42),rgba(255,232,170,0) 85%);clip-path:polygon(42% 0,58% 0,100% 100%,0 100%);pointer-events:none;z-index:-1;animation:fvBeam .5s ease both}
+.fvx-p{position:relative}
+@keyframes fvBeam{from{opacity:0}}
+.fvx-tap{position:absolute;left:0;right:0;bottom:-26px;text-align:center;font-size:11.5px;font-weight:800;color:#E9C46A;opacity:.85;animation:fvTap 1.6s ease-in-out infinite}
+@keyframes fvTap{50%{opacity:.35}}
+.fvx-spot{margin-top:34px;border-radius:22px;overflow:hidden;background:linear-gradient(180deg,#2A0E14,#1A080C);box-shadow:inset 0 0 0 1.5px rgba(233,196,106,.35);animation:fvSpot .4s ease both}
+@keyframes fvSpot{from{opacity:0;transform:translateY(10px)}}
+.fvx-sh{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:14px 14px 12px;background:radial-gradient(80% 140% at 0 0,rgba(233,196,106,.25),transparent 60%)}
+.fvx-md{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:"Playfair Display",serif;font-weight:900;font-size:22px;color:#2A0A10;box-shadow:inset 0 -3px 0 rgba(0,0,0,.2),0 4px 12px rgba(0,0,0,.4)}
+.fvx-md.r1{background:radial-gradient(circle at 35% 30%,#FFF1B8,#E0A82E)}.fvx-md.r2{background:radial-gradient(circle at 35% 30%,#FFFFFF,#A8A8A8)}.fvx-md.r3{background:radial-gradient(circle at 35% 30%,#FFD2AE,#A8622E)}
+.fvx-sh b{display:block;font-family:"Playfair Display",serif;font-size:19px;color:#FFF3DA;line-height:1.15}
+.fvx-sh small{display:block;font-size:12px;color:#E9C46A;font-weight:800;margin-top:2px}
+.fvx-in{border:0;border-radius:99px;padding:9px 14px;font:800 13px var(--f-body);color:#2A0A10;background:linear-gradient(135deg,#FFE08A,#C98A24);cursor:pointer;white-space:nowrap}
+.fvx-cm{display:flex;flex-direction:column;gap:1px;background:rgba(233,196,106,.12)}
+.fvx-cm>div{display:grid;grid-template-columns:32px 1fr;gap:10px;padding:12px 14px;background:#1E0A0F}
+.fvx-cm .spc-av{width:32px;height:32px;font-size:13px}
+.fvx-cm b{font-size:13px;color:#FFE9C8}.fvx-cm b em{font-style:normal;font-weight:600;opacity:.6;margin-left:4px}
+.fvx-cm .spc-h{font-size:12px;margin-left:6px;color:#E0315A}
+.fvx-cm p{margin:4px 0 0;font-size:14px;line-height:1.45;color:#F5E6D8}
+.fvx-cm p.sp{filter:blur(6px);cursor:pointer}
+.fvx-cm .lk{display:inline-flex;align-items:center;gap:4px;margin-top:6px;font-size:12px;font-weight:800;color:#E0315A}
+.fvx-cm .lk svg{width:14px;height:14px;fill:#E0315A}
+.fvx-cnone{padding:14px;font-size:13.5px;color:#F3D9B8;opacity:.85;text-align:center}
+</style>
+<script>
+/* v2.13.6: podyumda seçilen yapıma spot ışığı; altta onun yorumları, ikinci dokunuşta içeri */
+function fvPod(B,k,D,O){const pod=B.querySelector(".fvx-pod");if(!pod)return;const ids=[...pod.querySelectorAll("[data-fvp]")].map(x=>x.dataset.fvp);if(!ids.length)return;
+ const HT='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.7 7.8 3.9 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.8 1.1-1.7 2.7-2.8 4.7-2.8 3.4 0 5.6 3.3 4.5 6.6-1.7 4.8-9.2 9.4-9.2 9.4z"/></svg>';
+ const show=id=>{pod.classList.add("has");pod.querySelectorAll("[data-fvp]").forEach(x=>{const on=x.dataset.fvp===id;x.classList.toggle("sel",on);let t=x.querySelector(".fvx-tap");if(on&&!t){t=document.createElement("span");t.className="fvx-tap";t.textContent="tekrar dokun, gir";x.appendChild(t);}else if(!on&&t)t.remove();});
+  const el=pod.querySelector(`[data-fvp="${CSS.escape(id)}"]`);const r=el?+el.dataset.rk:1;const x=fvItem(k,id);const st=D.S[id]||{};
+  const R=(FV.feed||[]).filter(c=>c.film_id===id&&(c.body||c.rating)).sort((a,b)=>(b.like_count||0)-(a.like_count||0)||new Date(b.created_at)-new Date(a.created_at)).slice(0,3);
+  const W=B.querySelector("#fvx-spot");if(!W||!x)return;
+  W.innerHTML=`<div class="fvx-sh"><span class="fvx-md r${r}">${r}</span><span><b>${esc(x.n)}</b><small>♥ ${st.avg_rating?String(st.avg_rating).replace(".",","):"—"} · ${st.n||R.length} yorum${st.n_rating?` · ${st.n_rating} puan`:""}</small></span><button type="button" class="fvx-in" data-in="1">İçine gir →</button></div>
+   ${R.length?`<div class="fvx-cm">${R.map(c=>{const nm=c.name||"Me First üyesi";return `<div><span class="spc-av">${c.avatar?`<img src="${esc(c.avatar)}" alt="">`:esc(nm.charAt(0).toLocaleUpperCase("tr-TR"))}</span><span><b>${esc(nm.split(" ")[0])}${c.rating?spcH(c.rating):""}<em>· ${sbAgo(c.created_at)}</em></b>${c.body?`<p class="${c.spoiler?"sp":""}" title="${c.spoiler?"Sürprizi bozuyor; görmek için dokun":""}">${esc(c.body)}</p>`:""}${c.like_count?`<span class="lk">${HT}${c.like_count}</span>`:""}</span></div>`;}).join("")}</div>`:`<p class="fvx-cnone">Henüz yazılı yorum yok; ilk sözü sen söyle.</p>`}`;
+  W.style.animation="none";void W.offsetWidth;W.style.animation="";
+  W.querySelectorAll("p.sp").forEach(p=>p.onclick=()=>p.classList.remove("sp"));
+  W.querySelector("[data-in]").onclick=()=>{O._close();setTimeout(x.open,260);};};
+ pod.querySelectorAll("[data-fvp]").forEach(b=>b.onclick=()=>{const id=b.dataset.fvp;if(b.classList.contains("sel")){const x=fvItem(k,id);if(x){O._close();setTimeout(x.open,260);}return;}show(id);try{navigator.vibrate&&navigator.vibrate(8);}catch(e){}});
+ const first=pod.querySelector('[data-rk="1"]');show(first?first.dataset.fvp:ids[0]);}
 </script>
 </body>
 </html>
