@@ -24620,5 +24620,40 @@ function fvSheet(kind){const O=ySheet("ysheet",`<div class="fvx-hd"><button type
   B.innerHTML=H;B.querySelectorAll("[data-fvo]").forEach(b=>b.onclick=()=>{const x=fvItem(k,b.dataset.fvo);if(x){O._close();setTimeout(x.open,260);}});try{dzObserve(B);}catch(e){}};
  paint(kind);O.querySelectorAll("[data-fk]").forEach(b=>b.onclick=()=>paint(b.dataset.fk));fvLoad().then(()=>{if(document.getElementById("fvx-bd"))paint(O.querySelector('[data-fk][aria-pressed="true"]').dataset.fk);});}
 </script>
+<style>
+/* v2.13.3: Film sekmesi Dizi ile aynı düzende */
+#sppanel .sp-moods.dz-chips{display:flex!important;flex-wrap:nowrap!important;gap:6px!important;overflow-x:auto;scrollbar-width:none;padding:2px 2px 8px!important;margin:0!important;grid-template-columns:none!important}
+#sppanel .sp-moods.dz-chips::-webkit-scrollbar{display:none}
+#sppanel .sp-moods.dz-chips button{flex:0 0 auto!important;width:auto!important;display:inline-flex!important;align-items:center;gap:6px;border:1.5px solid rgba(142,30,54,.2)!important;background:rgba(255,255,255,.7)!important;color:#6A1A2E!important;border-radius:99px!important;padding:8px 13px!important;font:700 13px var(--f-body)!important;box-shadow:none;min-height:0!important;height:auto!important}
+#sppanel .sp-moods.dz-chips button svg{width:16px;height:16px}
+#sppanel .sp-moods.dz-chips button[aria-pressed="true"]{background:linear-gradient(135deg,#B8304E,#5A0F22)!important;border-color:transparent!important;color:#fff!important}
+html[data-mf="dusk"] #sppanel .sp-moods.dz-chips button{background:rgba(255,255,255,.06)!important;border-color:rgba(255,255,255,.14)!important;color:#F2D9DF!important}
+.ff-res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 12px}
+.ff-res .spcard{width:auto}
+.ff-li{border:0;padding:0;background:none;font:inherit;color:inherit;cursor:pointer;text-align:left}
+.ff-li .ff-im{display:block;aspect-ratio:2/3;border-radius:12px;overflow:hidden;background:linear-gradient(160deg,#B8475F,#3A0F1E)}
+.ff-li .ff-im img{width:100%;height:100%;object-fit:cover}
+.ff-li b{display:block;font-size:12px;margin-top:5px;line-height:1.2}.ff-li small{font-size:11px;opacity:.65}
+.dz-mf,.dz-mf small,.dz-mf b{color:#8E1E36!important}
+html[data-mf="dusk"] .dz-mf,html[data-mf="dusk"] .dz-mf small,html[data-mf="dusk"] .dz-mf b{color:#FFC7D3!important}
+</style>
+<script>
+/* v2.13.3: Film sekmesi — Dizi'deki düzen: öne çıkan → vitrin → film araması → süzgeçler */
+const FFQ={q:"",live:[],t:null,busy:false};
+function ffResPaint(){const R=document.getElementById("ff-res");if(!R)return;const q=FFQ.q.trim();if(q.length<2){R.innerHTML="";return;}
+ const L=spLocal(q).f.slice(0,12);const have=new Set(L.map(f=>f[0]));const live=FFQ.live.filter(o=>!have.has(o.id));
+ R.innerHTML=(L.length||live.length)?`<div class="ff-res">${L.map(f=>`<button type="button" class="spcard" data-spf="${f[0]}">${spPoster(f)}</button>`).join("")}${live.map((o,i)=>`<button type="button" class="ff-li" data-ffl="${i}"><span class="ff-im">${o.img?`<img src="${esc(o.img)}" alt="" loading="lazy">`:""}</span><b>${esc(o.t)}</b><small>${esc(o.y||"")}</small></button>`).join("")}</div>`:`<p class="dz-empty">${FFQ.busy?"Arıyorum…":"Bulamadım; başka türlü yazmayı dene."}</p>`;
+ R.querySelectorAll("[data-spf]").forEach(b=>b.onclick=()=>spFilmOpen(b.dataset.spf));R.querySelectorAll("[data-ffl]").forEach(b=>b.onclick=()=>{const o=live[+b.dataset.ffl];if(o)spOpenLive(o);});}
+(function(){const _r=spRender;spRender=function(){try{if(SP.tab!=="sahne"&&SPQ.q)SPQ.q="";}catch(e){}const r=_r.apply(this,arguments);try{
+  const sps=document.getElementById("sps");if(sps){sps.classList.toggle("dz-hidden",SP.tab!=="sahne");const i=sps.querySelector("#sps-q");if(i)i.placeholder="Oyun, konser, stand-up, sanatçı, şehir ara";}
+  if(SP.tab!=="perde")return r;const P=document.getElementById("sppanel");if(!P)return r;
+  P.querySelectorAll(".sp-moods").forEach(x=>x.classList.add("dz-chips"));
+  if(!P.querySelector("#ff-q")){const box=document.createElement("div");box.innerHTML=`<label class="dz-search">${ySvg("dzsrch")}<input type="search" id="ff-q" placeholder="Bir film ara: adını yaz" value="${esc(FFQ.q)}" enterkeyhint="search" autocomplete="off"></label><div id="ff-res"></div>`;
+   const fv=P.querySelector(".fv");const kt=[...P.querySelectorAll(".kthead")].find(k=>/ne izlesem/i.test(k.textContent));const anchor=fv||kt;if(anchor)anchor.after(...box.childNodes);}
+  /* sırayı Dizi gibi yap: öne çıkan film → vitrin → arama → süzgeçler */
+  const feat=P.querySelector(".sp-feat");if(feat){const kt=[...P.querySelectorAll(".kthead")].find(k=>/ne izlesem/i.test(k.textContent));const move=[P.querySelector(".fv"),P.querySelector(".dz-search"),P.querySelector("#ff-res"),kt,...P.querySelectorAll(".sp-moods"),P.querySelector(".fs-wrap")].filter(Boolean);let at=feat;move.forEach(n=>{at.after(n);at=n;});}
+  const q=P.querySelector("#ff-q");if(q){q.oninput=()=>{FFQ.q=q.value;clearTimeout(FFQ.t);ffResPaint();if(FFQ.q.trim().length>=2){FFQ.busy=true;FFQ.t=setTimeout(async()=>{const k=FFQ.q.trim();const L=await spLive(k).catch(()=>[]);if(FFQ.q.trim()!==k)return;FFQ.live=L;FFQ.busy=false;ffResPaint();},500);}else{FFQ.live=[];}};if(FFQ.q)ffResPaint();}
+ }catch(e){console.error(e);}return r;};})();
+</script>
 </body>
 </html>
