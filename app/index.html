@@ -24719,5 +24719,17 @@ function fvPod(B,k,D,O){const pod=B.querySelector(".fvx-pod");if(!pod)return;con
  pod.querySelectorAll("[data-fvp]").forEach(b=>b.onclick=()=>{const id=b.dataset.fvp;if(b.classList.contains("sel")){const x=fvItem(k,id);if(x){O._close();setTimeout(x.open,260);}return;}show(id);try{navigator.vibrate&&navigator.vibrate(8);}catch(e){}});
  const first=pod.querySelector('[data-rk="1"]');show(first?first.dataset.fvp:ids[0]);}
 </script>
+<style>
+/* v2.13.7: haftanın yorumu vitrinin kadife zeminine uysun; profil fotoğrafları yuvarlağı tam doldursun */
+.fvx-q{background:radial-gradient(90% 120% at 100% 0,rgba(233,196,106,.22),transparent 60%),linear-gradient(160deg,#3A1018,#1E080D)!important;color:#FBEEDC!important;box-shadow:inset 0 0 0 1.5px rgba(233,196,106,.45),0 18px 30px -20px #000!important}
+.fvx-q::before{color:rgba(233,196,106,.55)!important}
+.fvx-q .fv-qt{color:#E9C46A!important}
+.fvx-q p{color:#FFF3DA!important}
+.fvx-q .fv-by b{color:#FFE9C8}.fvx-q .fv-by em{color:#E9C46A;opacity:.85!important}
+.fvx-q .spc-h,.fvx-q .spc-h i.on svg{color:#E0315A}
+.fvx-q .fv-lk{color:#FF8FB0!important}
+.spc-av{overflow:hidden;flex:none}
+.fv-q .spc-av img,.fvx-q .spc-av img,.fvx-cm .spc-av img,.spc-av img{width:100%!important;height:100%!important;object-fit:cover;border-radius:50%;display:block}
+</style>
 </body>
 </html>
