@@ -19869,7 +19869,7 @@ let SP_EMBN=0;function spEmb(){const k="e"+(++SP_EMBN);return SP_EMBLEM.replace(
 
 /* v0.50: puanlar ve konu uygulama içinde; Me First film yorumları (Supabase: film_reviews) */
 const SPC={};
-function spcH(n,cls){n=Math.round(+n||0);return `<span class="spc-h ${cls||""}">${[1,2,3,4,5].map(i=>`<i class="${i<=n?"on":""}">♥</i>`).join("")}</span>`;}
+function spcH(n,cls){n=Math.round(+n||0);return `<span class="spc-h ${cls||""}">${[1,2,3,4,5].map(i=>`<i class="${i<=n?"on":""}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.7 7.8 3.9 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.8 1.1-1.7 2.7-2.8 4.7-2.8 3.4 0 5.6 3.3 4.5 6.6-1.7 4.8-9.2 9.4-9.2 9.4z"/></svg></i>`).join("")}</span>`;}
 async function spcLoad(id){const r=await sbGet(`film_review_feed?film_id=eq.${encodeURIComponent(id)}&order=like_count.desc,created_at.desc&limit=60`);
  if(!Array.isArray(r)){SPC[id]={off:true,list:[],liked:new Set()};return SPC[id];}
  const me=(sbSess()||{}).uid;let liked=new Set();
@@ -19881,7 +19881,7 @@ function spcRender(id){const O=document.getElementById("ysheet");const W=O&&O.qu
  const sc=O.querySelector(".spf-mf");if(sc)sc.innerHTML=st?`<b>${String(st.avg).replace(".",",")}</b>${spcH(st.avg,"sm")}<small>${st.n} Me First puanı</small>`:`<b>—</b><small>İlk puanı sen ver</small>`;
  const edit=W._edit||!mine;const rt=W._rt!=null?W._rt:(mine&&mine.rating)||seen.rt||0;
  const form=edit?`<div class="spc-form">${P.ok?"":`<input type="text" id="spc-n" maxlength="20" placeholder="Yorumlarda görünecek takma adın">`}
-   <div class="spc-rate" role="radiogroup" aria-label="Puanın">${[1,2,3,4,5].map(i=>`<button type="button" data-r="${i}" class="${i<=rt?"on":""}" aria-label="${i} kalp">♥</button>`).join("")}<small>${["Puanını seç","Hiç sevmedim","Eh işte","Fena değil","Çok sevdim","Bayıldım"][rt]}</small></div>
+   <div class="spc-rate" role="radiogroup" aria-label="Puanın">${[1,2,3,4,5].map(i=>`<button type="button" data-r="${i}" class="${i<=rt?"on":""}" aria-label="${i} kalp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.7 7.8 3.9 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.8 1.1-1.7 2.7-2.8 4.7-2.8 3.4 0 5.6 3.3 4.5 6.6-1.7 4.8-9.2 9.4-9.2 9.4z"/></svg></button>`).join("")}<small>${["Puanını seç","Hiç sevmedim","Eh işte","Fena değil","Çok sevdim","Bayıldım"][rt]}</small></div>
    <textarea id="spc-t" maxlength="600" rows="3" placeholder="${esc(f?f[1]:"Bu film")} hakkında ne düşünüyorsun?">${esc((mine&&mine.body)||(!mine&&seen.cm)||"")}</textarea>
    <div class="spc-row"><label><input type="checkbox" id="spc-sp" ${mine&&mine.spoiler?"checked":""}> Sürprizi bozuyor</label><button type="button" class="mcta" id="spc-go">${mine?"Güncelle":"Paylaş"}</button></div><p class="spc-msg" id="spc-msg"></p></div>`
   :`<div class="spc-mine">${spcItem(mine,true,D)}<div class="spc-ma"><button type="button" class="sf-lnk" id="spc-ed">Düzenle</button><button type="button" class="sf-lnk" id="spc-del">Sil</button></div></div>`;
@@ -19892,7 +19892,7 @@ function spcItem(x,own,D){const nm=x.name||"Me First üyesi";const liked=D&&D.li
  return `<div class="spc-it${x.spoiler?" sp":""}" data-id="${x.id}"><span class="spc-av">${x.avatar?`<img src="${esc(x.avatar)}" alt="">`:esc(nm.charAt(0).toLocaleUpperCase("tr-TR"))}</span>
   <div class="spc-bd"><div class="spc-tp"><b>${esc(nm)}</b>${x.rating?spcH(x.rating,"sm"):""}<small>${sbAgo(x.created_at)}</small></div>
   ${x.body?`<p class="spc-tx">${esc(x.body)}</p>`:""}${x.spoiler&&x.body?`<button type="button" class="spc-reveal">Sürprizi bozuyor · görmek için dokun</button>`:""}
-  <div class="spc-ac">${own?`<span class="spc-lk on" aria-label="beğeni">♥ ${x.like_count||0}</span>`:`<button type="button" class="spc-lk${liked?" on":""}" data-lk="${x.id}">♥ ${x.like_count||""}</button><button type="button" class="spc-rp" data-rp="${x.id}">Şikâyet</button>`}</div></div></div>`;}
+  <div class="spc-ac">${own?`<span class="spc-lk on" aria-label="beğeni"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.7 7.8 3.9 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.8 1.1-1.7 2.7-2.8 4.7-2.8 3.4 0 5.6 3.3 4.5 6.6-1.7 4.8-9.2 9.4-9.2 9.4z"/></svg> ${x.like_count||0}</span>`:`<button type="button" class="spc-lk${liked?" on":""}" data-lk="${x.id}" aria-label="Beğen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.7 7.8 3.9 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.8 1.1-1.7 2.7-2.8 4.7-2.8 3.4 0 5.6 3.3 4.5 6.6-1.7 4.8-9.2 9.4-9.2 9.4z"/></svg> ${x.like_count||""}</button><button type="button" class="spc-rp" data-rp="${x.id}">Şikâyet</button>`}</div></div></div>`;}
 function spcBind(id,W){const D=SPC[id]||{list:[],liked:new Set()};const q=s=>W.querySelector(s);
  W.querySelectorAll(".spc-reveal").forEach(b=>b.onclick=()=>{b.closest(".spc-it").classList.remove("sp");b.remove();});
  W.querySelectorAll(".spc-rate [data-r]").forEach(b=>b.onclick=()=>{W._rt=+b.dataset.r;W._edit=true;const t=q("#spc-t");W._tx=t?t.value:"";spcRender(id);const t2=q("#spc-t");if(t2&&W._tx!=null)t2.value=W._tx;try{navigator.vibrate&&navigator.vibrate(10);}catch(e){}});
@@ -24655,5 +24655,16 @@ function ffResPaint(){const R=document.getElementById("ff-res");if(!R)return;con
   const q=P.querySelector("#ff-q");if(q){q.oninput=()=>{FFQ.q=q.value;clearTimeout(FFQ.t);ffResPaint();if(FFQ.q.trim().length>=2){FFQ.busy=true;FFQ.t=setTimeout(async()=>{const k=FFQ.q.trim();const L=await spLive(k).catch(()=>[]);if(FFQ.q.trim()!==k)return;FFQ.live=L;FFQ.busy=false;ffResPaint();},500);}else{FFQ.live=[];}};if(FFQ.q)ffResPaint();}
  }catch(e){console.error(e);}return r;};})();
 </script>
+<style>
+/* v2.13.4: puan kalpleri emoji değil çizim — seçili olanlar dolu kırmızı, seçilmeyenler boş */
+.spc-rate button svg{width:30px;height:30px;fill:transparent;stroke:rgba(142,30,54,.45);stroke-width:1.8;transition:fill .15s,stroke .15s,transform .15s;display:block}
+.spc-rate button.on svg{fill:#E0315A;stroke:#B81E44;transform:scale(1.06)}
+.spc-rate button:active svg{transform:scale(.85)}
+html[data-mf="dusk"] .spc-rate button svg{stroke:rgba(255,199,211,.5)}
+.spc-h i{display:inline-flex}.spc-h i svg{width:1em;height:1em;fill:transparent;stroke:currentColor;stroke-width:2;opacity:.45}
+.spc-h i.on svg{fill:#E0315A;stroke:#E0315A;opacity:1}
+.spc-rate small{font-weight:800;opacity:.85!important}
+</style>
+<style>.spc-lk{display:inline-flex!important;align-items:center;gap:5px}.spc-lk svg{width:20px;height:20px;fill:transparent;stroke:currentColor;stroke-width:1.9;opacity:.7;transition:fill .15s,transform .15s}.spc-lk.on svg{fill:#E0315A;stroke:#E0315A;opacity:1;transform:scale(1.1)}</style>
 </body>
 </html>
