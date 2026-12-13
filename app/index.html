@@ -24545,5 +24545,80 @@ function fvMount(P,kind,before){if(!P)return;let W=P.querySelector(`.fv[data-fv=
 .hk-pre p.hk-soon,html[data-mf="dusk"] .hk-pre p.hk-soon,.hk-soon{color:#7A4A12!important;background:#FFF1D9}
 html[data-mf="dusk"] .hk-soon{background:#FFE9C2}
 </style>
+<style>
+/* ===== v2.13.2 Vitrin: sekmede tek kompakt bilet, sürpriz içeride ===== */
+.fvs{position:relative;display:grid;grid-template-columns:86px 1fr 26px;gap:12px;align-items:center;width:100%;margin:2px 0 12px;padding:16px 12px 12px 12px;border:0;border-radius:20px;text-align:left;font:inherit;cursor:pointer;color:#FFE9C8;overflow:hidden;
+ background:radial-gradient(70% 120% at 0% 0%,rgba(255,200,120,.35),transparent 60%),repeating-linear-gradient(90deg,rgba(0,0,0,.12) 0 3px,transparent 3px 14px),linear-gradient(160deg,#7A1426,#3A0610);box-shadow:inset 0 0 0 1.5px rgba(233,196,106,.55),0 14px 26px -18px #3A0610}
+.fvs::before{content:"";position:absolute;left:10px;right:10px;top:5px;height:6px;background:radial-gradient(circle,#FFE7A0 0 2.2px,transparent 2.6px) 0 0/14px 6px repeat-x;filter:drop-shadow(0 0 3px rgba(255,220,140,.9));animation:fvBulb 1.6s steps(2) infinite}
+@keyframes fvBulb{50%{background-position:7px 0}}
+.fvs-fan{position:relative;height:70px}
+.fvs-fan .spp{position:absolute;top:0;width:46px;height:68px;border-radius:7px;padding:3px;box-shadow:0 6px 12px -4px rgba(0,0,0,.6)}
+.fvs-fan .spp b,.fvs-fan .spp small{display:none}.fvs-fan .spp .spp-m svg{width:18px;height:18px}
+.fvs-fan .spp:nth-child(1){left:0;transform:rotate(-12deg)}.fvs-fan .spp:nth-child(2){left:20px;z-index:2;transform:translateY(-3px)}.fvs-fan .spp:nth-child(3){left:40px;transform:rotate(12deg)}
+.fvs-fan .fvs-ph{position:absolute;inset:0;display:grid;place-items:center;border-radius:12px;border:1.5px dashed rgba(233,196,106,.5)}.fvs-fan .fvs-ph svg{width:28px;height:28px;color:#E9C46A}
+.fvs-t{min-width:0}
+.fvs-t small{display:block;font:900 10.5px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:#E9C46A}
+.fvs-t b{display:block;margin:4px 0 3px;font-family:"Playfair Display",serif;font-size:18px;line-height:1.15;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fvs-t em{display:block;font-style:italic;font-size:12.5px;line-height:1.35;opacity:.88;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fvs-go{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:rgba(233,196,106,.2);color:#E9C46A;font-weight:900}
+/* vitrin perdesi */
+.fvx .shs-c{padding:0!important;background:#14060A!important;color:#FBEEDC;max-height:94dvh}
+.fvx-hd{position:relative;padding:26px 18px 10px;text-align:center;overflow:hidden;background:radial-gradient(60% 90% at 50% -10%,rgba(255,220,150,.55),transparent 70%),linear-gradient(180deg,#5A0F1E,#14060A)}
+.fvx-hd::before,.fvx-hd::after{content:"";position:absolute;top:0;bottom:0;width:46px;background:repeating-linear-gradient(90deg,#8E1534 0 9px,#5A0B1E 9px 18px);opacity:.9}
+.fvx-hd::before{left:0;border-radius:0 0 40px 0}.fvx-hd::after{right:0;border-radius:0 0 0 40px}
+.fvx-hd small{position:relative;z-index:1;font:900 11px var(--f-body);letter-spacing:.18em;color:#E9C46A}
+.fvx-hd h3{position:relative;z-index:1;margin:4px 0 12px;font-family:"Playfair Display",serif;font-weight:900;font-size:32px;color:#FFF3DA;text-shadow:0 0 22px rgba(255,190,90,.55)}
+.fvx-hd .shs-x{position:absolute;right:12px;top:12px;z-index:2}
+.fvx-tab{position:relative;z-index:1;display:inline-flex;gap:4px;padding:4px;border-radius:99px;background:rgba(0,0,0,.35);box-shadow:inset 0 0 0 1px rgba(233,196,106,.35)}
+.fvx-tab button{border:0;border-radius:99px;padding:8px 20px;font:800 13.5px var(--f-body);color:#F3D9B8;background:none;cursor:pointer}
+.fvx-tab button[aria-pressed="true"]{background:linear-gradient(135deg,#E9C46A,#C98A24);color:#2A0A10}
+.fvx-bd{padding:6px 16px calc(env(safe-area-inset-bottom,0px) + 26px)}
+.fvx-h{display:flex;justify-content:space-between;align-items:baseline;margin:18px 2px 10px}
+.fvx-h b{font-family:"Playfair Display",serif;font-size:19px;color:#FFE9C8}.fvx-h small{font:800 10.5px var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:#E9C46A}
+.fvx-pod{display:grid;grid-template-columns:1fr 1.18fr 1fr;align-items:end;gap:10px;margin-top:6px}
+.fvx-p{border:0;background:none;padding:0;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}
+.fvx-p .spp{width:100%;border-radius:10px;box-shadow:0 10px 20px -10px rgba(0,0,0,.8)}
+.fvx-p .spp b{font-size:13px}.fvx-p .spp small{font-size:9.5px}
+.fvx-p.r1 .spp{box-shadow:0 0 0 3px #E9C46A,0 0 26px rgba(233,196,106,.55)}
+.fvx-ped{width:100%;display:grid;place-items:center;border-radius:10px 10px 4px 4px;font-family:"Playfair Display",serif;font-weight:900;font-size:26px;color:#2A0A10;box-shadow:inset 0 2px 0 rgba(255,255,255,.4)}
+.r1 .fvx-ped{height:66px;background:linear-gradient(180deg,#FFE08A,#C98A24)}.r2 .fvx-ped{height:46px;background:linear-gradient(180deg,#EDEDED,#9A9A9A)}.r3 .fvx-ped{height:34px;background:linear-gradient(180deg,#E8A877,#9A5A2A)}
+.fvx-p .fv-st{color:#FFD9A8;font-size:11.5px;margin:0}
+.fvx-q{position:relative;padding:18px 16px 14px;border-radius:20px;margin-top:16px;background:linear-gradient(160deg,#FFF6E6,#F6DDC8);color:#3A1A22;cursor:pointer;border:0;width:100%;text-align:left;font:inherit}
+.fvx-q::before{content:"“";position:absolute;left:10px;top:-18px;font-family:"Playfair Display",serif;font-size:90px;line-height:1;color:#E9C46A}
+.fvx-q .fv-qt{font:900 10.5px var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:#B8304E;display:block;margin:0 0 6px 34px}
+.fvx-q p{margin:0 0 10px;font-family:"Playfair Display",serif;font-style:italic;font-size:18px;line-height:1.4}
+.fvx-q .fv-by{display:flex;align-items:center;gap:8px;font-size:12.5px}.fvx-q .fv-by .spc-av{width:28px;height:28px;font-size:12px}.fvx-q .fv-by em{margin-left:auto;font-style:normal;font-weight:800;opacity:.7}
+.fvx-q .fv-lk{position:absolute;right:14px;top:14px;font-size:12px;font-weight:900;color:#E0457F}
+.fvx-l{display:flex;flex-direction:column;gap:8px}
+.fvx-r{display:grid;grid-template-columns:26px 44px 1fr auto;gap:10px;align-items:center;padding:8px 10px;border-radius:14px;background:rgba(255,255,255,.05);border:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.fvx-r>i{font-style:normal;font-family:"Playfair Display",serif;font-weight:900;font-size:20px;color:#E9C46A;text-align:center}
+.fvx-r .spp{width:44px;height:64px;border-radius:6px;padding:3px}.fvx-r .spp b,.fvx-r .spp small{display:none}.fvx-r .spp .spp-m svg{width:16px;height:16px}
+.fvx-r b{display:block;font-size:14.5px;line-height:1.2}.fvx-r small{display:block;font-size:12px;opacity:.7;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fvx-r .fv-st{color:#FFD9A8;margin:0}
+.fvx-c{display:grid;grid-template-columns:44px 1fr;gap:10px;align-items:start;padding:10px;border-radius:14px;background:rgba(255,255,255,.05);border:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.fvx-c .spp{width:44px;height:64px;border-radius:6px;padding:3px}.fvx-c .spp b,.fvx-c .spp small{display:none}
+.fvx-c b{font-size:13px}.fvx-c b em{font-style:normal;font-weight:600;opacity:.65}.fvx-c p{margin:3px 0 0;font-size:13.5px;line-height:1.4;opacity:.92;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fvx-c p.sp{filter:blur(5px)}
+.fvx-e{text-align:center;padding:26px 10px;font-size:14px;opacity:.85;line-height:1.5}
+</style>
+<script>
+/* ===== v2.13.2: vitrin sekmede küçük bir bilet; açınca kırmızı halılı "Me First Vitrini" ===== */
+function fvRecent(kind){const ok=x=>kind==="dizi"?x.film_id.startsWith("dz:"):!x.film_id.startsWith("dz:");return (FV.feed||[]).filter(ok).filter(x=>fvItem(kind,x.film_id));}
+fvHTML=function(kind){const D=(FV.st||FV.feed)?fvData(kind):{hot:[],loved:[],q:null,S:{}};const unit=kind==="dizi"?"dizi":"film";const top=D.hot.length?D.hot:D.loved;
+ const fan=top.slice(0,3);const q=D.q;const lead=top[0];const st=lead&&D.S[lead.id];
+ return `<button type="button" class="fv fvs" data-fv="${kind}" data-fvx="${kind}"><span class="fvs-fan">${fan.length?fan.map(x=>x.poster).join(""):`<span class="fvs-ph">${ySvg("ticket")}</span>`}</span>
+  <span class="fvs-t"><small>Me First vitrini</small><b>${lead?`Bu hafta: ${esc(lead.n)}`:`İlk ${unit} sohbetini sen başlat`}</b><em>${q?`“${esc(q.body)}” — ${esc((q.name||"").split(" ")[0])}`:lead&&st?`♥ ${String(st.avg_rating||"—").replace(".",",")} · ${st.n} yorum`:`Puan ver, yorum yaz; vitrine sen çık`}</em></span><span class="fvs-go">›</span></button>`;};
+fvBind=function(root,kind){const b=root.matches&&root.matches("[data-fvx]")?root:root.querySelector("[data-fvx]");if(b)b.onclick=()=>fvSheet(kind);};
+function fvSheet(kind){const O=ySheet("ysheet",`<div class="fvx-hd"><button type="button" class="shs-x" aria-label="Kapat">✕</button><small>ME FIRST</small><h3>Vitrin</h3><div class="fvx-tab"><button type="button" data-fk="film" aria-pressed="${kind!=="dizi"}">Film</button><button type="button" data-fk="dizi" aria-pressed="${kind==="dizi"}">Dizi</button></div></div><div class="fvx-bd" id="fvx-bd"></div>`,"fvx");
+ const paint=k=>{const B=O.querySelector("#fvx-bd");if(!B)return;O.querySelectorAll("[data-fk]").forEach(x=>x.setAttribute("aria-pressed",x.dataset.fk===k));const D=fvData(k);const unit=k==="dizi"?"dizi":"film";
+  if(!D.hot.length&&!D.loved.length){B.innerHTML=`<p class="fvx-e">Vitrin henüz boş.<br>İzlediğin bir ${unit}a puan verip yorum yaz; kırmızı halıya ilk sen çık.</p>`;return;}
+  let H="";const pod=(D.hot.length?D.hot:D.loved).slice(0,3);
+  H+=`<div class="fvx-h"><b>Bu hafta en çok konuşulanlar</b><small>podyum</small></div><div class="fvx-pod">${[pod[1],pod[0],pod[2]].map((x,i)=>{if(!x)return "<span></span>";const r=[2,1,3][i];return `<button type="button" class="fvx-p r${r}" data-fvo="${esc(x.id)}">${x.poster}${fvStat(D.S,x.id)}<span class="fvx-ped">${r}</span></button>`;}).join("")}</div>`;
+  if(D.q){const x=fvItem(k,D.q.film_id),nm=D.q.name||"Me First üyesi";H+=`<button type="button" class="fvx-q" data-fvo="${esc(D.q.film_id)}"><span class="fv-qt">Haftanın yorumu</span>${D.q.like_count?`<span class="fv-lk">♥ ${D.q.like_count}</span>`:""}<p>${esc(D.q.body)}</p><span class="fv-by"><span class="spc-av">${D.q.avatar?`<img src="${esc(D.q.avatar)}" alt="">`:esc(nm.charAt(0).toLocaleUpperCase("tr-TR"))}</span><b>${esc(nm.split(" ")[0])}</b>${D.q.rating?spcH(D.q.rating,"sm"):""}<em>${esc(x.n)}</em></span></button>`;}
+  if(D.loved.length)H+=`<div class="fvx-h"><b>Me First'ün en sevdikleri</b><small>puana göre</small></div><div class="fvx-l">${D.loved.slice(0,8).map((x,i)=>{const s=D.S[x.id]||{};return `<button type="button" class="fvx-r" data-fvo="${esc(x.id)}"><i>${i+1}</i>${x.poster}<span><b>${esc(x.n)}</b><small>${s.n_rating||0} puan · ${s.n||0} yorum</small></span>${fvStat(D.S,x.id).replace(/<em>.*?<\/em>/,"")}</button>`;}).join("")}</div>`;
+  const R=fvRecent(k).slice(0,8);if(R.length)H+=`<div class="fvx-h"><b>Son yorumlar</b><small>canlı</small></div><div class="fvx-l">${R.map(r=>{const x=fvItem(k,r.film_id);return `<button type="button" class="fvx-c" data-fvo="${esc(r.film_id)}">${x.poster}<span><b>${esc((r.name||"Me First üyesi").split(" ")[0])} <em>· ${esc(x.n)} · ${sbAgo(r.created_at)}</em></b>${r.body?`<p class="${r.spoiler?"sp":""}">${esc(r.body)}</p>`:r.rating?`<p>${spcH(r.rating,"sm")}</p>`:""}</span></button>`;}).join("")}</div>`;
+  B.innerHTML=H;B.querySelectorAll("[data-fvo]").forEach(b=>b.onclick=()=>{const x=fvItem(k,b.dataset.fvo);if(x){O._close();setTimeout(x.open,260);}});try{dzObserve(B);}catch(e){}};
+ paint(kind);O.querySelectorAll("[data-fk]").forEach(b=>b.onclick=()=>paint(b.dataset.fk));fvLoad().then(()=>{if(document.getElementById("fvx-bd"))paint(O.querySelector('[data-fk][aria-pressed="true"]').dataset.fk);});}
+</script>
 </body>
 </html>
