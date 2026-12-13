@@ -24537,5 +24537,13 @@ function fvMount(P,kind,before){if(!P)return;let W=P.querySelector(`.fv[data-fv=
   bd.insertAdjacentHTML("beforeend",`<section class="spc" id="spc"><div class="kthead"><span>Me First yorumları</span></div><p class="spc-empty">Yorumlar yükleniyor…</p></section>`);
   O._spid=fid;(SPC[fid]&&Date.now()-SPC[fid].at<30000?Promise.resolve(SPC[fid]):spcLoad(fid)).then(()=>{spcRender(fid);FV.at=0;});}catch(e){console.error(e);}return r;};})();
 </script>
+<style>
+/* v2.13.1 Halkalar: açık zeminli kartlarda yazılar her modda okunsun */
+.ygate .hk-rules,html[data-mf="dusk"] .ygate .hk-rules{color:#4A3E5E}
+.ygate .hk-rules b{color:#2E2442}
+.ygate .hk-rules svg{color:#8E5BE8}
+.hk-pre p.hk-soon,html[data-mf="dusk"] .hk-pre p.hk-soon,.hk-soon{color:#7A4A12!important;background:#FFF1D9}
+html[data-mf="dusk"] .hk-soon{background:#FFE9C2}
+</style>
 </body>
 </html>
