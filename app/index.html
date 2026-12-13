@@ -24467,5 +24467,75 @@ async function okImport(file){const big=file.size>40*1024*1024;if(big){sfToast("
  await okIdb("readwrite",id,{id,title:d.title,ch:d.ch});delete OKM[id];const S=okSt();S.u=(S.u||[]).filter(u=>u.id!==id);S.u.unshift({id,t:d.title||"Kitabım",a:d.author,w,c1:pal[0],c2:pal[1],c3:pal[2],fmt:isE?"EPUB":"TXT",at:Date.now()});okSave(S);
  try{mfConfetti("Rafına eklendi",["#E9C46A","#A8492A","#fff"],"linear-gradient(135deg,#6B3E2A,#2E1A0E)");}catch(e){}if(step===90)kitapRender();setTimeout(()=>okBook(id),400);}
 </script>
+<style>
+/* ===== v2.13 Film & Dizi vitrini + dizi yorumları ===== */
+.fv{margin:6px 0 10px}
+.fv-h{display:flex;align-items:baseline;justify-content:space-between;margin:14px 2px 8px}
+.fv-h b{font-family:"Playfair Display",var(--f-display);font-weight:700;font-size:20px;color:#5A0F22}
+html[data-mf="dusk"] .fv-h b{color:#FFD9E0}
+.fv-h small{font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#B8304E}
+.fv-row{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;padding:4px 2px 10px}.fv-row::-webkit-scrollbar{display:none}
+.fv-it{position:relative;flex:0 0 124px;border:0;padding:0;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer;transition:transform .15s}
+.fv-it:active{transform:scale(.96)}
+.fv-row .fv-it:has(.fv-rk){flex-basis:146px;padding-left:26px}.fv-row .fv-it:has(.fv-rk) .fv-st{margin-left:-4px}
+.fv-rk{position:absolute;left:-2px;bottom:30px;z-index:3;font-family:"Playfair Display",serif;font-weight:900;font-size:64px;line-height:.8;color:#fff;-webkit-text-stroke:2px #5A0F22;text-shadow:3px 3px 0 #E9C46A;pointer-events:none}
+.fv-it .spp{border-radius:14px}
+.fv-st{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:12px;font-weight:800;color:#8E1E36}
+html[data-mf="dusk"] .fv-st{color:#FFB3C4}
+.fv-st i{font-style:normal;color:#E0457F}
+.fv-st em{font-style:normal;font-weight:700;opacity:.7}
+.fv-q{display:block;width:100%;text-align:left;border:0;cursor:pointer;font:inherit;color:#3A1A22;padding:16px 16px 14px;border-radius:22px;margin:4px 0 8px;position:relative;overflow:hidden;
+ background:radial-gradient(90% 120% at 100% 0,rgba(233,196,106,.35),transparent 60%),linear-gradient(160deg,#FFF6E8,#FCE4E8);box-shadow:0 14px 28px -20px rgba(90,15,34,.8),0 0 0 1.5px rgba(184,48,78,.15)}
+html[data-mf="dusk"] .fv-q{color:#F7EAEA;background:radial-gradient(90% 120% at 100% 0,rgba(233,196,106,.18),transparent 60%),linear-gradient(160deg,#3A1E26,#24141A)}
+.fv-q .fv-qt{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:#B8304E;margin-bottom:8px}
+.fv-q .fv-qt svg{width:16px;height:16px}
+.fv-q p{margin:0 0 10px;font-family:"Playfair Display",serif;font-size:17px;line-height:1.45;font-style:italic;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.fv-q .fv-by{display:flex;align-items:center;gap:8px;font-size:12.5px}
+.fv-q .fv-by .spc-av{width:28px;height:28px;font-size:12px}
+.fv-q .fv-by b{font-weight:800}.fv-q .fv-by em{font-style:normal;opacity:.7;margin-left:auto;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:48%}
+.fv-q .fv-lk{position:absolute;right:14px;top:14px;font-size:12px;font-weight:900;color:#E0457F}
+.fv-empty{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:20px;margin:6px 0 10px;background:rgba(184,48,78,.07);font-size:13.5px;line-height:1.45}
+.fv-empty svg{width:28px;height:28px;flex:none;color:#B8304E}
+.dz-mf{display:inline-flex;align-items:center;gap:6px;margin:0 0 10px;padding:6px 12px;border-radius:99px;background:rgba(184,48,78,.08);font-size:12.5px}
+.dz-mf b{font-size:15px}
+</style>
+<script>
+/* ===== v2.13: "Perde" artık "Film"; Film ve Dizi'de topluluk vitrini; dizilere Me First yorumları ===== */
+(function(){const b=document.querySelector('.spseg [data-spt="perde"]');if(b)b.textContent="Film";})();
+(function(){const _r=spRender;spRender=function(){spEnsure();const b=document.querySelector('.spseg [data-spt="perde"]');if(b&&b.textContent!=="Film")b.textContent="Film";return _r.apply(this,arguments);};})();
+/* dizi kimlikleri yorum sisteminde "dz:<id>" */
+(function(){const _f=spFilm;spFilm=function(id){if(typeof id==="string"&&id.startsWith("dz:")){const d=dzGet(id.slice(3));return d?[id,d.n,d.q||"",d.y0||"","",d.m||[],"",d.line||"",d.a,d.b,d.ic]:null;}return _f.apply(this,arguments);};})();
+/* --- vitrin verisi (5 dk önbellek) --- */
+const FV={at:0,st:null,feed:null,busy:null};
+async function fvLoad(force){if(!force&&FV.st&&Date.now()-FV.at<300000)return FV;if(FV.busy)return FV.busy;
+ FV.busy=(async()=>{const since=new Date(Date.now()-30*864e5).toISOString();const [st,feed]=await Promise.all([sbGet("film_review_stats?select=film_id,avg_rating,n_rating,n&limit=1000"),sbGet(`film_review_feed?select=id,film_id,rating,body,spoiler,like_count,name,avatar,created_at&created_at=gte.${since}&order=created_at.desc&limit=300`)]);
+  if(Array.isArray(st))FV.st=st;if(Array.isArray(feed))FV.feed=feed;FV.at=Date.now();FV.busy=null;return FV;})();return FV.busy;}
+function fvItem(kind,id){if(kind==="dizi"){const d=dzGet(id.slice(3));return d?{id,kind,n:d.n,poster:dzPoster(d),open:()=>dzOpen(d.id)}:null;}if(id.startsWith("dz:"))return null;const f=spFilm(id);return f?{id,kind,n:f[1],poster:spPoster(f),open:()=>spFilmOpen(id)}:null;}
+function fvData(kind){const isD=kind==="dizi";const ok=x=>isD?x.film_id.startsWith("dz:"):!x.film_id.startsWith("dz:");const S={};(FV.st||[]).filter(ok).forEach(x=>S[x.film_id]=x);
+ const wk=Date.now()-7*864e5;const C={};(FV.feed||[]).filter(ok).forEach(x=>{const w=new Date(x.created_at)>=wk?3:1;C[x.film_id]=(C[x.film_id]||0)+w+(x.like_count||0)*.5;});
+ const hot=Object.entries(C).sort((a,b)=>b[1]-a[1]).map(([id])=>fvItem(kind,id)).filter(Boolean).slice(0,10);
+ const loved=Object.values(S).filter(x=>x.n_rating>=1&&x.avg_rating).sort((a,b)=>(b.avg_rating-a.avg_rating)||(b.n_rating-a.n_rating)).map(x=>fvItem(kind,x.film_id)).filter(Boolean).slice(0,10);
+ const q=(FV.feed||[]).filter(ok).filter(x=>x.body&&x.body.length>=20&&!x.spoiler).sort((a,b)=>(b.like_count||0)-(a.like_count||0)||new Date(b.created_at)-new Date(a.created_at)).find(x=>fvItem(kind,x.film_id));
+ return {S,hot,loved,q};}
+function fvStat(S,id){const s=S[id];return s?`<span class="fv-st"><i>♥</i>${s.avg_rating?String(s.avg_rating).replace(".",","):"—"}<em>· ${s.n} yorum</em></span>`:`<span class="fv-st"><em>İlk yorumu sen yaz</em></span>`;}
+function fvHTML(kind){if(!FV.st&&!FV.feed)return `<div class="fv" data-fv="${kind}"></div>`;const {S,hot,loved,q}=fvData(kind);const unit=kind==="dizi"?"dizi":"film";
+ if(!hot.length&&!loved.length)return `<div class="fv" data-fv="${kind}"><div class="fv-empty">${ySvg("chat")}<span>Me First'te ${unit} sohbeti yeni başlıyor. İzlediğin bir ${unit}a puan ver, yorumunu yaz; vitrine ilk sen çık.</span></div></div>`;
+ let H=`<div class="fv" data-fv="${kind}">`;
+ if(hot.length)H+=`<div class="fv-h"><b>Bu hafta en çok konuşulanlar</b><small>Me First</small></div><div class="fv-row">${hot.map((x,i)=>`<button type="button" class="fv-it" data-fvo="${esc(x.id)}"><span class="fv-rk">${i+1}</span>${x.poster}${fvStat(S,x.id)}</button>`).join("")}</div>`;
+ if(q){const x=fvItem(kind,q.film_id);const nm=q.name||"Me First üyesi";H+=`<button type="button" class="fv-q" data-fvo="${esc(q.film_id)}"><span class="fv-qt">${ySvg("chat")}Haftanın yorumu</span>${q.like_count?`<span class="fv-lk">♥ ${q.like_count}</span>`:""}<p>“${esc(q.body)}”</p><span class="fv-by"><span class="spc-av">${q.avatar?`<img src="${esc(q.avatar)}" alt="">`:esc(nm.charAt(0).toLocaleUpperCase("tr-TR"))}</span><b>${esc(nm.split(" ")[0])}</b>${q.rating?spcH(q.rating,"sm"):""}<em>${esc(x.n)}</em></span></button>`;}
+ if(loved.length)H+=`<div class="fv-h"><b>Me First'ün en sevdikleri</b><small>puana göre</small></div><div class="fv-row">${loved.map(x=>`<button type="button" class="fv-it" data-fvo="${esc(x.id)}">${x.poster}${fvStat(S,x.id)}</button>`).join("")}</div>`;
+ return H+`</div>`;}
+function fvBind(root,kind){root.querySelectorAll("[data-fvo]").forEach(b=>b.onclick=()=>{const x=fvItem(kind,b.dataset.fvo);if(x)x.open();});try{dzObserve(root);}catch(e){}}
+function fvMount(P,kind,before){if(!P)return;let W=P.querySelector(`.fv[data-fv="${kind}"]`);if(!W){const t=document.createElement("div");t.innerHTML=fvHTML(kind);W=t.firstElementChild;if(before&&before.parentNode)before.parentNode.insertBefore(W,before);else P.prepend(W);}fvBind(W,kind);
+ if(!FV.st||Date.now()-FV.at>300000)fvLoad().then(()=>{const cur=P.querySelector(`.fv[data-fv="${kind}"]`);if(!cur)return;const t=document.createElement("div");t.innerHTML=fvHTML(kind);const N=t.firstElementChild;cur.replaceWith(N);fvBind(N,kind);});}
+(function(){const _r=spRender;spRender=function(){const r=_r.apply(this,arguments);try{const P=document.getElementById("sppanel");if(!P)return r;
+  if(SP.tab==="perde"&&!SP.mood&&!SP.org){const anchor=P.querySelector(".sp-org")||P.querySelector(".sp-moods");const kt=anchor&&anchor.previousElementSibling&&anchor.previousElementSibling.classList.contains("kthead")?anchor.previousElementSibling:anchor;fvMount(P,"film",kt);}
+  if(SP.tab==="dizi"&&!DZS.mood&&!DZS.pl&&!DZS.gen&&!DZS.cty){fvMount(P,"dizi",P.querySelector(".dz-search"));}}catch(e){console.error(e);}return r;};})();
+/* --- dizi sayfasına Me First yorumları --- */
+(function(){const _o=dzOpen;dzOpen=function(id){const r=_o.apply(this,arguments);try{const O=document.getElementById("ysheet");const bd=O&&O.querySelector(".dz-bd");if(!bd||bd.querySelector("#spc"))return r;const fid="dz:"+id;
+  const tg=bd.querySelector(".dz-tags")||bd.querySelector(".dz-line");const mf=document.createElement("div");mf.className="dz-mf spf-mf";mf.innerHTML="<small>Me First puanı yükleniyor…</small>";if(tg)tg.after(mf);else bd.prepend(mf);
+  bd.insertAdjacentHTML("beforeend",`<section class="spc" id="spc"><div class="kthead"><span>Me First yorumları</span></div><p class="spc-empty">Yorumlar yükleniyor…</p></section>`);
+  O._spid=fid;(SPC[fid]&&Date.now()-SPC[fid].at<30000?Promise.resolve(SPC[fid]):spcLoad(fid)).then(()=>{spcRender(fid);FV.at=0;});}catch(e){console.error(e);}return r;};})();
+</script>
 </body>
 </html>
