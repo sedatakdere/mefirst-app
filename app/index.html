@@ -24666,5 +24666,11 @@ html[data-mf="dusk"] .spc-rate button svg{stroke:rgba(255,199,211,.5)}
 .spc-rate small{font-weight:800;opacity:.85!important}
 </style>
 <style>.spc-lk{display:inline-flex!important;align-items:center;gap:5px}.spc-lk svg{width:20px;height:20px;fill:transparent;stroke:currentColor;stroke-width:1.9;opacity:.7;transition:fill .15s,transform .15s}.spc-lk.on svg{fill:#E0315A;stroke:#E0315A;opacity:1;transform:scale(1.1)}</style>
+<script>
+/* v2.13.5: Dizi sekmesinde üstteki ışıklı tabela da dizi göstersin */
+(function(){const _m=spMarqTitle;spMarqTitle=function(){try{if(SP.tab==="dizi"){const S=dzSt();const cur=Object.keys(S.l).filter(id=>S.l[id].st==="izliyor").map(id=>[dzGet(id),S.l[id]]).filter(x=>x[0]).sort((a,b)=>(b[1].at||0)-(a[1].at||0))[0];
+  if(cur){const e=cur[1];return {k:"KALDIĞIN YERDEN",t:cur[0].n,s:`${e.se||1}. SEZON · ${(e.ep||0)+1}. BÖLÜM SIRADA`};}
+  const f=dzWeekPick();return {k:"BU HAFTANIN DİZİSİ",t:f.n,s:[dzYears(f),dzPlName(f)].filter(Boolean).join(" · ").toLocaleUpperCase("tr-TR")};}}catch(e){console.error(e);}return _m.apply(this,arguments);};})();
+</script>
 </body>
 </html>
