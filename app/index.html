@@ -23287,6 +23287,8 @@ html[data-mf="dusk"] #zsh .kf-fal2 .m-act .pill{color:#F7EEF6;background:rgba(25
 html[data-mf="dusk"] .kf-tale .kf-open,html[data-mf="dusk"] .kf-tale .kf-close{color:#FFD1E3}
 html[data-mf="dusk"] .kf-tale .kf-sy{color:#FFB3CF;background:linear-gradient(transparent 62%,rgba(244,154,184,.22) 0)}
 html[data-mf="dusk"] .kf-tale .kf-cw{color:#F5C77E}
+.kf-tale .kf-sum{font-style:italic;color:#8A3B66}
+html[data-mf="dusk"] .kf-tale .kf-sum{color:#FFD1E3}
 </style>
 <script>
 /* v2.8.2: fal sonucu falcı ağzından, akan bir anlatım */
@@ -23323,11 +23325,12 @@ const _h=falHTML;falHTML=function(){const out=_h.apply(this,arguments);try{if(KF
 }catch(e){console.error(e);}})();
 </script>
 <script>
-/* v2.13.8 fal: kalıp cümleler tekrar etmesin; art arda bakılan fallar birbirinden uzak olsun */
+/* v2.14.0 falcı: gerçek bir falcı gibi — niyete cevap, şekilleri birbirine bağlama, harf/rakam/vakit, fincan özeti; art arda fallar birbirinden uzak */
 (function(){try{
-const lc=t=>t?t.charAt(0).toLocaleLowerCase("tr-TR")+t.slice(1):t;
+const TR="tr-TR",lc=t=>t?t.charAt(0).toLocaleLowerCase(TR)+t.slice(1):t,cap=t=>t?t.charAt(0).toLocaleUpperCase(TR)+t.slice(1):t;
 const noEmo=t=>String(t||"").replace(/[\s‍️]*(?:\p{Extended_Pictographic}[‍️]*)+\s*$/u,"").trim();
-/* her fincana kendi tuzu: aynı şekilleri seçen iki kişi aynı yorumu almasın */
+const dot=t=>{t=noEmo(t);return /[.!?…]$/.test(t)?t:t+".";},undot=t=>noEmo(t).replace(/[.!?…]+$/,"");
+/* her fincana kendi tuzu */
 const HK="mefirst-kfh";
 const hLoad=()=>{try{const a=JSON.parse(localStorage.getItem(HK)||"[]");return Array.isArray(a)?a:[];}catch(e){return [];}};
 const hSave=a=>{try{localStorage.setItem(HK,JSON.stringify(a.slice(-6)));}catch(e){}};
@@ -23337,42 +23340,83 @@ function ensureSalt(){if(KF.st!=="res"||!(KF.rounds&&KF.rounds.length))return;
   if(st.kf&&st.kf.salt!==KF.salt){st.kf.salt=KF.salt;try{save();}catch(e){}}}
 document.addEventListener("click",e=>{const id=e.target&&e.target.closest&&e.target.closest("#kf-close,#kf-new");if(id)KF.salt=0;},true);
 const _seed=ksSeed;ksSeed=function(){const h=_seed();return KF.salt?((h^Math.imul(KF.salt,2246822519))>>>0):h;};
-/* son fallarda kullanılanlar: yeni falda bunlardan kaçın */
 const recent=salt=>{const a=hLoad().filter(x=>x&&x.s!==salt).slice(-4);const k=new Set(),y=new Set();a.forEach(x=>{(x.k||[]).forEach(v=>k.add(v));(x.y||[]).forEach(v=>y.add(v));});return {k,y};};
 const rng=s=>()=>{s=(s+0x6D2B79F5)>>>0;let t=s;t=Math.imul(t^(t>>>15),t|1);t^=t+Math.imul(t^(t>>>7),t|61);return ((t^(t>>>14))>>>0)/4294967296;};
 function picker(seed,avoid){const R=rng(seed),used=new Set(),keys=[];
-  const pick=(tag,n)=>{const o=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(R()*(i+1));[o[i],o[j]]=[o[j],o[i]];}
-    const k=i=>tag+":"+i;let c=o.find(i=>!used.has(k(i))&&!avoid.has(k(i)));if(c==null)c=o.find(i=>!used.has(k(i)));if(c==null)c=o[0];used.add(k(c));keys.push(k(c));return c;};
-  return {pick,keys};}
-const RI=[["Önce fincanının dibine baktım, en derinden başlayayım…","Fincanının dibinde telve koyulaşmış…","Dipten başlıyorum; orası içinde taşıdıkların…","Fincanın en derinine indim, oradan başlayalım…"],
- ["Biraz yukarı çıktım, fincanın ortasına…","Ortaya geldim; burası senin şu anki hâlin.","Şimdi gözümü fincanın ortasına çeviriyorum…","Fincanın göbeğinde telve dağılmış, orası bugünün…"],
- ["Kenara doğru telve incelmiş; orası yakın günlerin…","Fincanın ağzına yakın, kenarda bir hareket var…","Kenara geldiğimde gözüm hemen takıldı…","Kenarlar yakın geleceği anlatır; oraya geçtim…"],
- ["Kulp tarafına döndüm; orası evin, sevdiklerin…","Kulbun hemen yanından ev görünür…","Şimdi kulp tarafı… orası senin yuvan.","Fincanı kulbundan çevirdim; evin, sevdiklerin orada…"],
- ["Gelelim tabağa… tabak niyetinin cevabıdır.","Tabağı kaldırdım, neler bırakmış görelim…","En son tabağa geçtim; dileğin orada saklı.","Tabağa akan telve niyetini anlatır…"]];
+  const pick=(tag,n,keep)=>{const o=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(R()*(i+1));[o[i],o[j]]=[o[j],o[i]];}
+    const k=i=>tag+":"+i;let c=o.find(i=>!used.has(k(i))&&!avoid.has(k(i)));if(c==null)c=o.find(i=>!used.has(k(i)));if(c==null)c=o[0];used.add(k(c));if(!keep)keys.push(k(c));return c;};
+  return {pick,keys,R,from:(tag,A)=>A[pick(tag,A.length)]};}
+
+/* ---- falcının dili ---- */
+const OPEN=["Ver bakayım şu fincanı… Ooo, telvesi kalın; sözü çok bu fincanın.","Fincanı ışığa tuttum… Kapatırken ellerin sıcakmış, belli; fincan da sıcak.","Kahveni içmiş, fincanı kalbinin üstünde kapatmışsın… Hadi bakalım, neler anlatacak.","Hmm… bu fincan sessiz değil, kıpır kıpır. Otur şöyle, anlatayım.","Telve yerine oturmuş, fincan tam bakılacak kıvamda. Yavaş yavaş gideceğim, acele yok.","Fincanı çevirdim, tabağa küçük bir göl akmış; iyiye işarettir, dökülen kahve dert götürür.","Ellerine sağlık, kahveni güzel içmişsin; fincan da güzel konuşuyor.","Fincanın dibi koyu ama kenarları açık; karanlık geride, aydınlık önde demektir.","Bu fincanı açınca içimden 'maşallah' dedim, öyle söyleyeyim.","Fincanı kulbundan tuttum, kendime çevirdim… Hadi bakalım.","Telve bugün resim yapmış resmen; bu fincana gönül verilmiş.","Fincanın ağırlığı başka… Dolu bir fincan bu, çok şey biriktirmişsin."];
+const RI=[["Önce fincanın dibine indim; orası içinde taşıdıkların, geride bıraktıkların…","Dipten başlıyorum, en derinden… Telve orada koyulaşmış.","Fincanın dibi kalbin gibidir; ne biriktirdiysen orada… Bakalım.","En derine baktım önce; orada eski bir yorgunluk ama bir de güzel bir şey var…","Dibe baktım; telve orada sessiz ama söyleyeceği var…"],
+ ["Biraz yukarı çıktım, fincanın ortasına; orası senin bugünün…","Ortaya geldim; şu sıralar ne yaşıyorsan burada yazılı.","Fincanın göbeğinde telve dağılmış; bugünlerin biraz hareketli…","Şimdi ortaya bakıyorum, şu anki hâline…","Ortası açık bir fincan bu; bugünün aydınlık, bak neler var…"],
+ ["Kenara doğru telve incelmiş; orası yakın günlerin…","Fincanın ağzına yakın bir hareket var; önümüzdeki günler bunlar.","Kenarlar yakın geleceği anlatır; oraya geçtim…","Kenara geldim; çok uzak değil, kapının önündeki günler bunlar…","Fincanın kenarına geldim; telve orada ince ince dağılmış…"],
+ ["Kulp tarafına döndüm; orası evin, sevdiklerin…","Fincanı kulbundan çevirdim; yuvan orada görünür.","Şimdi kulbun yanına… Ev, aile, sofra; hepsi orada.","Kulp tarafı senin kalen; evine bakıyorum şimdi…","Kulbun dibine baktım; sevdiklerin orada toplanmış…"]];
+const TAB_N={is:["Gelelim tabağa… İş dedin ya; tabak tam da onu konuşuyor.","Tabağı kaldırdım; işle ilgili niyetin buraya akmış, bakalım…"],ask:["Gelelim tabağa… Gönlünden geçen kişi burada, tabak saklamıyor.","Tabağı kaldırdım; kalbinle ilgili niyetin buraya akmış…"],ev:["Gelelim tabağa… Ev dedin; tabakta bir kapı, bir eşik var.","Tabağı kaldırdım; evle ilgili niyetin buraya akmış…"],para:["Gelelim tabağa… Kısmet sordun; tabağın kenarı kabarık, iyiye işaret.","Tabağı kaldırdım; parayla ilgili niyetin buraya akmış…"],sinav:["Gelelim tabağa… Sınav dedin; tabakta bir sayfa açılıyor.","Tabağı kaldırdım; emeğinin karşılığını sormuşsun, tabak cevaplıyor…"],yol:["Gelelim tabağa… Yol sordun; tabakta uzanan bir çizgi var.","Tabağı kaldırdım; yolculuk niyetin buraya akmış…"],aile:["Gelelim tabağa… Sevdiklerini sordun; tabak sıcak.","Tabağı kaldırdım; ailenle ilgili niyetin buraya akmış…"],saglik:["Gelelim tabağa… Sağlığı sordun; tabak sana sabır ve şefkat diyor.","Tabağı kaldırdım; sağlık için tuttuğun niyet buraya akmış…"],gen:["Gelelim tabağa; tabak niyetin cevabıdır… Tuttuğun niyet burada yazılı.","Tabağı kaldırdım; niyetin buraya akmış, saklanamamış…"],yok:["Gelelim tabağa… Niyetini içinden tuttun, söylemedin; ama tabak duydu.","Tabağı kaldırdım; niyetini bana söylemedin ama telve biliyor…"]};
 const S1=[n=>`Bir ${n} gördüm, net mi net.`,n=>`Telvenin içinden bir ${n} çıktı karşıma.`,n=>`Şurada bir ${n} var.`,n=>`İlk gözüme çarpan bir ${n} oldu.`,n=>`Orada bir ${n} şekli duruyor.`,n=>`Telve burada bir ${n} çizmiş.`,n=>`Bir ${n} beliriyor, ince ama belirgin.`,n=>`Koyu telvenin arasında bir ${n} saklanmış.`,n=>`Burada bir ${n} oturmuş, kıpırdamıyor.`,n=>`Hemen bir ${n} seçtim.`];
-const S2=[n=>`Hemen yanında bir ${n} beliriyor.`,n=>`Biraz ötesinde de bir ${n} var.`,n=>`Sonra bir ${n} gördüm, ufak ama belirgin.`,n=>`Onun yanı başında bir ${n} seçiliyor.`,n=>`Az ileride bir ${n} çizilmiş.`,n=>`Bir de ${n} var, onu atlamayayım.`,n=>`Yanına sokulmuş küçük bir ${n} duruyor.`,n=>`Biraz daha dikkatli bakınca bir ${n} çıktı.`,n=>`Hemen dibinde bir ${n} kıvrılmış.`,n=>`Şu köşede de bir ${n} var.`];
-const MM=[m=>`Bu bana şunu söylüyor: ${lc(m)}`,m=>`Bunun anlamı belli canım; ${lc(m)}`,m=>`Yani… ${lc(m)}`,m=>`Ben bunu şöyle okurum: ${lc(m)}`,m=>m,m=>`İşaret açık: ${lc(m)}`,m=>`Kulağına fısıldayayım: ${lc(m)}`,m=>`Eskiler buna şöyle derdi: ${lc(m)}`,m=>`Benim gördüğüm şu: ${lc(m)}`,m=>`Telve burada net konuşuyor; ${lc(m)}`,m=>`Bundan çıkan mana şu: ${lc(m)}`,m=>`Şöyle anlatayım; ${lc(m)}`,m=>`İçim ısındı bunu görünce; ${lc(m)}`,m=>`Hiç dolandırmadan söyleyeyim: ${lc(m)}`];
-const SC=[n=>`Ama bir şey daha var, gözümden kaçmadı: bir ${n}.`,n=>`Şurada küçük bir ${n} gözüme takıldı, onu da söyleyeyim.`,n=>`Bir ${n} gördüm, hafif gölgeli.`,n=>`Telvenin koyulaştığı yerde bir ${n} var.`,n=>`Kenarda silik bir ${n} duruyor.`,n=>`Saklamayayım, bir de ${n} var.`];
-const MC=[c=>`Korkma, kötü bir şey değil; sadece şunu bil: ${lc(c)}`,c=>`Üzme kendini, biraz dikkatli ol yeter; ${lc(c)}`,c=>`Bunu kulağına küpe et: ${lc(c)}`,c=>`Ufak bir uyarı bu: ${lc(c)}`,c=>`Telaş yok ama aklında olsun; ${lc(c)}`,c=>`Gülümseyip geç ama unutma: ${lc(c)}`];
-const EN_N=["Niyetine gelince…","Tuttuğun niyete dönersek…","Niyetin için son sözüm:"],EN_E=["Son sözüm şu:","Fincanı kapatırken şunu diyeyim:","Ve en sonunda…"];
-function compose(){const salt=KF.salt||0,seed=ksSeed(),av=recent(salt),P=picker(seed,av.k),cau=ksCaut();const paras=[],plain=[];
-  const op=noEmo(KOPEN2[P.pick("OP",KOPEN2.length)]);
-  KF.rounds.forEach((rd,k)=>{const r=Math.min(k,RI.length-1);const intro=RI[r][P.pick("RI"+r,RI[r].length)];const h=[intro],t=[intro];
-    rd.forEach((i,j)=>{const nm=KSYM[i][1].toLocaleLowerCase("tr-TR"),c=cau.has(i)&&KCAU[KSYM[i][1]];
-      if(c){const cw=c[P.pick("c"+i,c.length)],a=SC[P.pick("SC",SC.length)],b=MC[P.pick("MC",MC.length)];
-        h.push(a(`<em class="kf-sy">${nm}</em>`)+` <span class="kf-cw">${b(cw)}</span>`);t.push(a(nm)+" "+b(cw));}
-      else{const v=KSYM[i].v||[KSYM[i][2]],m=v[P.pick("m"+i,v.length)],A=j?S2:S1,a=A[P.pick(j?"S2":"S1",A.length)],b=MM[P.pick("MM",MM.length)];
-        h.push(a(`<em class="kf-sy">${nm}</em>`)+" "+b(m));t.push(a(nm)+" "+b(m));}});
-    paras.push(`<p class="kf-tell">${h.join(" ")}</p>`);plain.push(t.join(" "));});
-  const cl=noEmo(KCLOSE2[P.pick("CL",KCLOSE2.length)]),E=KF.n?EN_N:EN_E,end=E[P.pick(KF.n?"EN":"EE",E.length)]+" "+cl;
-  /* bu falı geçmişe yaz (aynı fal yeniden çizilirse üstüne yazar) */
-  if(salt){const H=hLoad(),rec={s:salt,k:P.keys,y:KF.rounds.flat()},ix=H.findIndex(x=>x&&x.s===salt);
-    if(ix<0||JSON.stringify(H[ix])!==JSON.stringify(rec)){if(ix<0)H.push(rec);else H[ix]=rec;hSave(H);}}
-  return {op,paras,plain,end};}
+const S2=[n=>`Hemen yanında bir ${n} beliriyor.`,n=>`Biraz ötesinde de bir ${n} var.`,n=>`Sonra bir ${n} gördüm, ufak ama belirgin.`,n=>`Onun yanı başında bir ${n} seçiliyor.`,n=>`Az ileride bir ${n} çizilmiş.`,n=>`Bir de ${n} var, onu atlamayayım.`,n=>`Yanına sokulmuş küçük bir ${n} duruyor.`,n=>`Dur, bir dakika… bir ${n} daha var.`,n=>`Hemen dibinde bir ${n} kıvrılmış.`,n=>`Şu köşede de bir ${n} var.`];
+const MM=[m=>`Bu bana şunu söylüyor: ${lc(m)}`,m=>`Bunun anlamı belli; ${lc(m)}`,m=>`Yani… ${lc(m)}`,m=>`Ben bunu şöyle okurum: ${lc(m)}`,m=>m,m=>`İşaret açık: ${lc(m)}`,m=>`Kulağına fısıldayayım: ${lc(m)}`,m=>`Eskiler buna şöyle derdi: ${lc(m)}`,m=>`Benim gördüğüm şu: ${lc(m)}`,m=>`Telve burada net konuşuyor; ${lc(m)}`,m=>`Bundan çıkan mana şu: ${lc(m)}`,(m,v)=>`Dinle ${v}: ${lc(m)}`,(m,v)=>`İçim ısındı bunu görünce ${v}; ${lc(m)}`,m=>`Hiç dolandırmadan söyleyeyim: ${lc(m)}`];
+const MF=[(m,n)=>`${dot(m)} Neden mi? Çünkü şurada bir ${n} var.`,(m,n)=>`${dot(m)} Bunu bana söyleyen, telvedeki ${n}.`,(m,n)=>`${cap(undot(m))}… Nereden mi biliyorum? Buraya bir ${n} çizilmiş.`,(m,n,v)=>`${dot(m)} Evet ${v}, bunu ${n} söylüyor.`];
+const SC=[n=>`Ama bir şey daha var, gözümden kaçmadı: bir ${n}.`,n=>`Şurada küçük bir ${n} gözüme takıldı, onu da söyleyeyim.`,n=>`Bir ${n} gördüm, hafif gölgeli.`,n=>`Telvenin koyulaştığı yerde bir ${n} var.`,n=>`Şurada silik bir ${n} duruyor.`,n=>`Saklamayayım, bir de ${n} var.`];
+const MC=[c=>`Korkma, kötü bir şey değil; sadece şunu bil: ${lc(c)}`,c=>`Üzme kendini, biraz dikkatli ol yeter; ${lc(c)}`,c=>`Bunu kulağına küpe et: ${lc(c)}`,c=>`Ufak bir uyarı bu: ${lc(c)} Ama hemen yanındaki açıklık bunu siliyor.`,c=>`Telaş yok ama aklında olsun; ${lc(c)}`,(c,v)=>`Gülümseyip geç ${v}, ama unutma: ${lc(c)}`];
+/* şekil aileleri: aynı fincanda yan yana düşünce birlikte okunur */
+const TH={haber:["Kuş","Zarf","Mektup","Güvercin","Çan","Gece kuşu"],yol:["Yol","Gemi","Uçak","At","Ayakkabı","Pusula","Uçurtma","Çanta","Deniz"],ask:["Kalp","Yüzük","Kuğu","Çifte mum","Fiyonk","Kurdele","Çiçek","Bahar dalı"],kismet:["Balık","Para","Başak","Arı","Bal","Süs balığı","Pırlanta","Fil"],ev:["Ev","Bahçeli ev","Bebek","Ağaç","Köpek","Kedi","Pasta","Saksı çiçeği","Tavşan","Beyaz tavşan"],dilek:["Yıldız","Kayan yıldız","Hilal","Ay ışığı","Mum","Yonca","Uğur böceği","Uğurlu böcek","Gökkuşağı","Nazar boncuğu","Hediye","Balon"],yuksel:["Merdiven","Dağ","Zirve","Taç","Anahtar","Kapı","Açık kapı","Eski anahtar","Saat","Baykuş","Tavus kuşu"],donus:["Kelebek","Dalga","Bulut","Güneş","Dönme dolap","Ayna","Tüy","Kaplumbağa","Çapa","Nota"]};
+const THOF={};Object.entries(TH).forEach(([t,a])=>a.forEach(n=>THOF[n]=t));
+const PAIR=[(a,b)=>`Bir ${a}, hemen yanında da bir ${b}… İkisi aynı dili konuşuyor:`,(a,b,A)=>`${A} ile ${b} yan yana düşmüş; bu tesadüf değil:`,(a,b)=>`Buraya ${a} ile ${b} birlikte çizilmiş, ikisini ayrı okuyamam:`];
+const THL={haber:["bir haber yolda, hem de tez zamanda; telefonunu sessize alma.","uzaktan bir ses geliyor; beklediğin o cevap kapında."],yol:["bir yolculuk var, yakın; bavulun tozunu al.","ayağına bir yol çıkıyor; gittiğin yerde içini açan biriyle karşılaşacaksın."],ask:["kalbinin üstünde bir aydınlık var; sevgi tarafında güzel bir kıpırtı başlıyor.","bir gönül sana doğru dönmüş; sözü yakında geliyor."],kismet:["kısmetin açık; beklemediğin bir yerden bereket akıyor.","eline para geçecek; küçük ama gönlünü ferahlatacak kadar."],ev:["evinin içi şenleniyor; sofranda neşe, kapında bir misafir var.","yuvanda huzur var; sevdiklerinle aranda ılık bir bağ kuruluyor."],dilek:["tuttuğun bir dilek göğe ulaşmış; gerçekleşmesine az kaldı.","şans bu dönem senin cebinde; küçük bir mucize bekle."],yuksel:["adım adım yükseliyorsun; emeğin görülüyor, adın iyi anılıyor.","bir kapı aralanıyor; içeri girmek için cesaretin yeter."],donus:["bir dönemi kapatıp yenisini açıyorsun; değişim korkutmasın, sana yakışıyor.","duyguların dalgalanıyor ama durulacak; durulduğunda çok daha hafif olacaksın."]};
+const SUM={haber:["Fincanın tamamını bir arada okuyunca geriye tek kelime kalıyor: haber. Her köşeden bir ses geliyor; bu günlerde telefonun çok çalacak.","Bu fincan baştan sona haber taşıyor; biri sana bir şey söylemek için doğru anı kolluyor."],yol:["Bütün fincana birden bakınca yollar görüyorum; olduğun yerde durmayacaksın, bir yere gidiyorsun.","Fincanın her yanında bir yol izi var; ayakların seni yeni bir yere götürüyor."],ask:["Fincanın tamamı kalpten konuşuyor; sevgi bu dönem senin en güçlü yanın.","Bütün telveyi bir arada okuyunca bir gönül görüyorum; sevmek de sevilmek de sana yakın."],kismet:["Bütün fincana bakınca bereket görüyorum; kısmetin her köşeden akıyor.","Bu fincan bolluk fincanı; elin genişliyor, yüzün gülüyor."],ev:["Fincanın tamamı yuvayı anlatıyor; evin bu dönem senin en sıcak limanın.","Bütün telve sofrayı, sevdiklerini gösteriyor; kalabalık ve neşeli günler."],dilek:["Fincanın baştan sona dileklerle dolu; içinden geçenler gerçeğe çok yakın.","Bütün fincana bakınca şans görüyorum; bu dönem cesur ol, şans senden yana."],yuksel:["Fincanın tamamı yükselişi anlatıyor; emeğin karşılığını alma vaktin geldi.","Bütün telveyi okuyunca bir merdiven görüyorum; basamaklar seni yukarı çağırıyor."],donus:["Fincanın tamamı değişimi anlatıyor; eski bir kabuktan çıkıyorsun, yenisi çok yakışacak.","Bütün fincan bir dönüşüm hikâyesi; biraz dalgalı ama sonu ferah."]};
+/* klasik falcı dokunuşları */
+const HARF="ABCDEFGHİKLMNOSŞTYZ";const RENK=["mavi","yeşil","bordo","beyaz","sarı","pembe","lacivert","turuncu"];const GUN=["Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi","Pazar"];
+const FL=[(R)=>{const L=HARF[Math.floor(R()*HARF.length)];return `Dur dur… şurada bir harf seçiliyor. ${L} mi? Evet, ${L}. Çevrende adı ${L} ile başlayan biri var mı? Ondan güzel bir söz duyacaksın.`;},
+ ()=>"Bunun vakti de yakın; üç vakte kadar derler ya… üç gün, üç hafta ya da üç ay. O kadar.",
+ (R)=>{const n=[2,3,5,7,9][Math.floor(R()*5)];return `Telvede bir ${n} rakamı var gibi; ${n} gün mü, ${n} hafta mı… Aklında tut, o vakit bir şey netleşiyor.`;},
+ ()=>"Kenarda biri duruyor, yüzü sana dönük. Uzun mu kısa mı seçemedim ama niyeti iyi; seni kolluyor.",
+ ()=>"Bir kadın figürü var, elini sana uzatmış; büyüğün ya da bir dostun, sana el verecek.",
+ ()=>"Fincanın kenarı kabarmış; buna kısmet kabarması derler. Bolluk görünüyor.",
+ ()=>"Şu kalın, koyu çizgi nazar. Ama hemen yanı ferah; boncuğun sağlam, sana dokunmuyor.",
+ (R)=>`Bu hafta ${RENK[Math.floor(R()*RENK.length)]} sana yakışır; giy, uğur getirecek.`,
+ (R)=>`${GUN[Math.floor(R()*7)]} gününe dikkat et; o gün bir şey kıpırdıyor.`,
+ ()=>"Fincanda bembeyaz, temiz bir boşluk var; bu ferahlık demek, sıkıntın açılıyor."];
+const NIY=[["is",/(^|\s)(iş|işe|işim|işimi|işte|işten|kariyer|terfi|mülakat|görüşme|maaş|patron|şirket|ofis|proje|başvuru|zam|çalış)/],["ask",/(aşk|sevgil|evlen|evlilik|nişan|kalbim|beni sev|barış|ayrıl|flört|hoşlan|sevdiğim|o kişi)/],["ev",/(^|\s)(ev|evim|evimiz|ev al|taşın|kira|tapu|daire|yuva)/],["para",/(para|borç|kredi|kazan|zengin|piyango|miras|satış|bütçe)/],["sinav",/(sınav|okul|üniversite|ders|tez|yks|kpss|ales|lgs|diploma|mezun|burs)/],["yol",/(yolculuk|tatil|seyahat|vize|yurt ?dışı|gezi|taşınma)/],["aile",/(çocu|bebek|anne|baba|kardeş|aile|hamile|torun)/],["saglik",/(sağlık|hastal|ameliyat|iyileş|tedavi)/]];
+const nTopic=n=>{if(!n||!n.trim())return "yok";const s=" "+n.toLocaleLowerCase(TR);for(const [t,r] of NIY)if(r.test(s))return t;return "gen";};
+const CLN={is:["İş niyetine gelince: kapı aralanmış. Üç vakte kadar bir haber var; o haber geldiğinde ilk adımı sen at.","İşinle ilgili içini kemiren o soru… cevabı evete yakın. Yalnız acele etme, imzadan önce bir kez daha oku.","İş tarafında yolun açık; biri seni önerecek, adın iyi bir masada anılacak."],ask:["Kalbine gelince: tabak gülüyor. O kişi seni sandığından fazla düşünüyor; ilk mesajı beklemekle geçirme.","Gönlünden geçene gelince: iki çizgi birbirine yaklaşıyor; zorlamadan, kendiliğinden.","Aşk niyetin için gördüğüm şu: bir söz, bir buluşma… Üç vakte kadar yüzün kızaracak."],ev:["Ev niyetine gelince: bir anahtar el değiştiriyor; kısa sürede bir kapı açılıyor.","Yuva niyetin için tabak ferah; aradığın yer seni de arıyor, birbirinizi bulacaksınız.","Ev tarafında hayırlı bir hareket var; taşınsan da kalsan da içine sinecek."],para:["Para niyetine gelince: tabağın kenarı kabarık, kısmet var. Beklemediğin bir yerden bir ödeme geliyor.","Kısmetine gelince: önce bir çıkış, hemen ardından daha büyük bir giriş görüyorum; hesabın toparlanıyor.","Maddi tarafta nefes aldıran bir haber var; sıkışıklık geçici, ferahlık kalıcı."],sinav:["Sınav niyetine gelince: emeğin boşa gitmiyor. Son günlere dikkat; sonuç yüzünü güldürecek.","Emeğine gelince: tabakta bir sayfa açılıyor, üstünde adın yazıyor gibi. Kendine güven.","Okul, sınav niyetin için gördüğüm şu: kapı açık; yeter ki son düzlükte gevşeme."],yol:["Yol niyetine gelince: tabakta bavul gibi bir şekil var; gidiyorsun, belki sandığından da erken.","Yolculuğuna gelince: yol açık, yoldaşın iyi. Dönüşte içinde yeni bir şey taşıyacaksın.","Gitmek istediğin yer seni çağırıyor; evraklarını, biletlerini şimdiden hazırla."],aile:["Sevdiklerine gelince: tabak sıcak. Sofrada bir kişi daha fazla gülüyor; huzurlu bir haber yolda.","Ailene gelince: aranızdaki bağ güçleniyor; küçük bir kırgınlık varsa kendiliğinden eriyor.","Sevdiklerin için gördüğüm şu: ev kalabalık, kalpler yakın; bereketli günler."],saglik:["Sağlık niyetine gelince: bu konuda fincandan önce doktorunu dinle. Ama telve sana moral veriyor; sabırla, şefkatle iyi günler geliyor.","Sağlık için tabak yumuşak bir ışık gösteriyor; kendine iyi bak, dinlen, sevdiklerine yaslan."],gen:["Niyetine gelince: tabak aydınlık, yolu açık. Üç vakte kadar ne demek istediğimi anlayacaksın.","Tuttuğun niyet için tabakta bir kapı aralanıyor; içeri girmek senin elinde.","Niyetin hayırlısıyla yolda; tabak 'evet' diyor ama 'biraz sabır' da diyor."],yok:["Niyetini söylemedin ama tabak biliyor; içinden ne geçtiyse, hayırlısıyla yolda.","İçinden tuttuğun niyete gelince: tabak gülümsüyor. Gerisini sen bilirsin, ben söylemeyeyim.","Söylemediğin niyet için tabak açık bir 'evet' veriyor; yalnız biraz sabır istiyor."]};
+const BYE=["Fala inanma, falsız kalma. ☕","Kahvenin kırk yıl hatırı var; bu falın hatırı da üç vakit. ☕","Fincanın ağzı açık, kısmetin açık olsun. 🧿","Hadi kalk bir su iç; gerisini zaman gösterir. 💫","Bir dahaki fincanda müjdeyi konuşuruz. 💌","Gönlün ferah, yolun açık olsun. 🌙"];
+function compose(){const salt=KF.salt||0,seed=ksSeed(),av=recent(salt),P=picker(seed,av.k),R=P.R,cau=ksCaut();
+  const nm0=((st.name||"").trim().split(/\s+/)[0]||"");const VOC=["canım","kuzum","güzelim","bir tanem","gülüm"];const vo=[...VOC].sort(()=>R()-.5);if(nm0)vo.splice(1,0,nm0);let vi=0;const V=()=>vo[vi++%vo.length];
+  const topic=nTopic(KF.n);const op=P.from("OP",OPEN);const paras=[],plain=[];
+  /* dokunuşlar hangi bölgelere düşsün */
+  const nR=KF.rounds.length,nF=Math.min(nR,nR>=4?3:2),fr=[...Array(nR).keys()].sort(()=>R()-.5).slice(0,nF);
+  let prevMF=true;
+  KF.rounds.forEach((rd,k)=>{const r=Math.min(k,4);let intro;
+    if(r===4)intro=P.from("TB"+topic,TAB_N[topic]);else intro=P.from("RI"+r,RI[r]);
+    const H=[intro],T=[intro];const add=(h,t)=>{H.push(h);T.push(t==null?h.replace(/<[^>]+>/g,""):t);};
+    const em=n=>`<em class="kf-sy">${n}</em>`;const name=i=>KSYM[i][1].toLocaleLowerCase(TR);
+    /* aynı aileden iki şekil yan yanaysa birlikte oku */
+    const rest=[...rd];let pairDone=false;
+    for(let a=0;a<rest.length&&!pairDone;a++)for(let b=a+1;b<rest.length&&!pairDone;b++){const A=rest[a],B=rest[b],t=THOF[KSYM[A][1]];
+      if(t&&t===THOF[KSYM[B][1]]&&!cau.has(A)&&!cau.has(B)&&R()<.75){const pi=P.pick("PA",PAIR.length),line=P.from("TL"+t,THL[t]);
+        add(PAIR[pi](em(name(A)),em(name(B)),em(cap(name(A))))+" "+line,PAIR[pi](name(A),name(B),cap(name(A)))+" "+line);rest.splice(b,1);rest.splice(a,1);pairDone=true;}}
+    rest.forEach((i,j)=>{const n=name(i),c=cau.has(i)&&KCAU[KSYM[i][1]],first=H.length===1;
+      if(c){const cw=c[P.pick("c"+i,c.length)],a=SC[P.pick("SC",SC.length)],b=MC[P.pick("MC",MC.length)],v=V();
+        add(a(em(n))+` <span class="kf-cw">${b(cw,v)}</span>`,a(n)+" "+b(cw,v));return;}
+      const vv=KSYM[i].v||[KSYM[i][2]],m=noEmo(vv[P.pick("m"+i,vv.length)]);
+      if(!prevMF&&R()<.3){const f=MF[P.pick("MF",MF.length)],v=V();add(f(m,em(n),v),f(m,n,v));prevMF=true;return;}
+      prevMF=false;const A=first?S1:S2,a=A[P.pick(first?"S1":"S2",A.length)],b=MM[P.pick("MM",MM.length)],v=V();add(a(em(n))+" "+b(m,v),a(n)+" "+b(m,v));});
+    if(fr.includes(k)){const f=FL[P.pick("FL",FL.length)](R);H.push(f);T.push(f);}
+    paras.push(`<p class="kf-tell">${H.join(" ")}</p>`);plain.push(T.join(" "));});
+  /* fincanın özeti: en çok tekrar eden aile */
+  const cnt={};KF.rounds.flat().forEach(i=>{const t=THOF[KSYM[i][1]];if(t)cnt[t]=(cnt[t]||0)+1;});const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1])[0];
+  let sum="";if(top&&top[1]>=2&&KF.rounds.flat().length>=4)sum=P.from("SU"+top[0],SUM[top[0]]);
+  const noTab=KF.rounds.length<5,tb=t=>noTab?t.replace(/tabağın/g,"fincanın").replace(/Tabağın/g,"Fincanın").replace(/tabakta/g,"fincanda").replace(/Tabakta/g,"Fincanda").replace(/tabak/g,"fincan").replace(/Tabak/g,"Fincan"):t;
+  const ans=tb(P.from("CN"+topic,CLN[topic])),ansPlain=topic==="yok"?ans:tb(P.from("CNyok",CLN.yok)),bye=P.from("BY",BYE);
+  if(salt){const Hh=hLoad(),rec={s:salt,k:P.keys,y:KF.rounds.flat()},ix=Hh.findIndex(x=>x&&x.s===salt);
+    if(ix<0||JSON.stringify(Hh[ix])!==JSON.stringify(rec)){if(ix<0)Hh.push(rec);else Hh[ix]=rec;hSave(Hh);}}
+  return {op,paras,plain,sum,end:ans+" "+bye,endPlain:ansPlain+" "+bye};}
 const _h=falHTML;falHTML=function(){try{ensureSalt();}catch(e){}const out=_h.apply(this,arguments);try{if(KF.st!=="res"||!(KF.rounds&&KF.rounds.length))return out;
   const a=out.indexOf('<div class="g-box kf-res kf-tale">');const ci=out.indexOf('<p class="kf-close">',a);const b=ci<0?-1:out.indexOf('</div>',out.indexOf('</p>',ci));if(a<0||b<0)return out;
-  const T=compose();const box=`<div class="g-box kf-res kf-tale"><p class="kf-open">${T.op}</p>${T.paras.join("")}<p class="kf-close">${T.end}</p></div>`;
-  let res=out.slice(0,a)+box+out.slice(b+6);const txt=["☕ Fincanıma baktılar:",T.op,...T.plain,T.end,"— Me First"].join("\n\n");
+  const T=compose();const box=`<div class="g-box kf-res kf-tale"><p class="kf-open">${T.op}</p>${T.paras.join("")}${T.sum?`<p class="kf-tell kf-sum">${T.sum}</p>`:""}<p class="kf-close">${T.end}</p></div>`;
+  let res=out.slice(0,a)+box+out.slice(b+6);const txt=["☕ Fincanıma baktılar:",T.op,...T.plain,T.sum,T.endPlain,"— Me First"].filter(Boolean).join("\n\n");
   return res.replace(/href="https:\/\/wa\.me\/\?text=[^"]*"/,`href="https://wa.me/?text=${encodeURIComponent(txt)}"`);}catch(e){console.error(e);return out;}};
 /* "Göremedim" seçiminde son fallarda çıkan şekiller tekrar gelmesin */
 const _b=falBind;falBind=function(){_b.apply(this,arguments);try{const rn=document.getElementById("kf-rand");if(!rn)return;rn.onclick=()=>{const y=recent(-1).y;let pool=[...KSYM.keys()].filter(i=>!y.has(i));if(pool.length<6)pool=[...KSYM.keys()];
