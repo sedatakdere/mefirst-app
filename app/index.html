@@ -20772,13 +20772,14 @@ function bkPlace(ti,r0,c0){const p=BK.tray[ti];if(!p||!bkFits(BK.g,p.s,r0,c0))re
  const {rows,cols}=bkFull(BK.g),L=rows.length+cols.length;const B=document.getElementById("bk2-b");bkPaint();
  S.forEach(([r,c])=>{const e=B.children[(r0+r)*BK_N+c0+c];e.classList.add("land");setTimeout(()=>e.classList.remove("land"),260);});
  if(L){BK.combo++;BK.miss=0;const clr=new Set();rows.forEach(r=>{for(let c=0;c<BK_N;c++)clr.add(r*BK_N+c);});cols.forEach(c=>{for(let r=0;r<BK_N;r++)clr.add(r*BK_N+c);});
-  const gain=L*10*L+(BK.combo>1?(BK.combo-1)*10*L:0);BK.sc+=gain;let j=0;clr.forEach(i=>{const e=B.children[i],ci=BK.g[i];setTimeout(()=>{e.classList.add("pop");bkShards(i,ci);},j*14);j++;});
-  setTimeout(()=>{clr.forEach(i=>BK.g[i]=-1);bkPaint();},300+j*14);bkSnd(BK.combo>1?"combo":"clear",L);try{navigator.vibrate&&navigator.vibrate(L>1?[18,30,18]:20);}catch(e){}
+  const gain=L*10*L+(BK.combo>1?(BK.combo-1)*10*L:0);BK.sc+=gain;let j=0;const cis={};clr.forEach(i=>{cis[i]=BK.g[i];});clr.forEach(i=>BK.g[i]=-1);clr.forEach(i=>{const e=B.children[i],ci=cis[i];setTimeout(()=>{e.classList.add("pop");bkShards(i,ci);},j*14);j++;});
+  /* v2.15.8: satırlar tahtadan hemen silinir (animasyon sadece görsel); hızlı oynayınca yanlış "Yer kalmadı" çıkmaz */
+  setTimeout(()=>{bkPaint();},300+j*14);bkSnd(BK.combo>1?"combo":"clear",L);try{navigator.vibrate&&navigator.vibrate(L>1?[18,30,18]:20);}catch(e){}
   const W=["","Güzel!","Harika!","Muhteşem!","Efsane!","İnanılmaz!"];bkFloat(BK.combo>1?`Kombo ×${BK.combo}`:W[Math.min(L,5)]||"Süper!",BK.combo>1?"cb":"");bkFloat("+"+gain,"pt");
-  if(BK.g.every((v,i)=>v<0||clr.has(i))){BK.sc+=300;setTimeout(()=>bkFloat("Tertemiz! +300","cb"),350);}}
+  if(BK.g.every(v=>v<0)){BK.sc+=300;setTimeout(()=>bkFloat("Tertemiz! +300","cb"),350);}}
  else{BK.miss++;if(BK.miss>=3)BK.combo=0;}
  if(BK.tray.every(x=>!x))BK.tray=bkTray();
- const _clrN=L?(rows.length+cols.length)*BK_N:0;setTimeout(()=>{bkPaint();if(!BK.tray.some(x=>x&&bkAny(BK.g,x.s)))bkOver();},L?380+_clrN*14+120:60);bkSave();return true;}
+ const _clrN=L?(rows.length+cols.length)*BK_N:0;setTimeout(()=>{bkPaint();if(!BK.over&&!BK.tray.some(x=>x&&bkAny(BK.g,x.s)))bkOver();},L?380+_clrN*14+120:60);bkSave();return true;}
 function bkOver(){BK.over=1;const best=bkBest(),nb=BK.sc>best;if(nb){bkG2().blkBest=BK.sc;}bkSave();bkSnd(nb?"best":"over");
  try{if(nb&&CP.c){const x=rsFind({k:"oyun",v:"blk"});if(x)rsPatch(x,z=>{z.lv=Object.assign({},z.lv||{},{[rsMe()]:BK.sc});return z;});}}catch(e){}
  const O=document.getElementById("bk2-ov");if(!O)return;O.hidden=false;O.innerHTML=`<div class="bk2-card">${nb?`<div class="bk2-crown">👑</div><small>Yeni rekor!</small>`:`<small>Yer kalmadı</small>`}<b>${BK.sc}</b><span>En iyi: ${Math.max(best,BK.sc)}</span>
@@ -22309,14 +22310,14 @@ const GFX_BG={blk:"neon",ws:"aqua",mv:"sun",tm:"leaf",wow:"dusk",mem:"rose",jig:
  }catch(e){console.warn(e);}return r;};})();
 
 /* --- Blok Keyfi: ışık hüzmesi, şok dalgası, sarsıntı, neon kombo --- */
-(function(){const _p=bkPlace;bkPlace=function(ti,r0,c0){const p=BK.tray[ti];const col=p?BK_COL[p.c]:null;const ok=_p.apply(this,arguments);if(!ok)return ok;try{
-  const B=document.getElementById("bk2-b");const {rows,cols}=bkFull(BK.g);const L=rows.length+cols.length;const on=bkSndOn();
+(function(){const _p=bkPlace;bkPlace=function(ti,r0,c0){const p=BK.tray[ti];const col=p?BK_COL[p.c]:null;let g1=null;if(p&&bkFits(BK.g,p.s,r0,c0)){g1=BK.g.slice();BK_SH[p.s].forEach(([r,c])=>g1[(r0+r)*BK_N+c0+c]=p.c);}const ok=_p.apply(this,arguments);if(!ok)return ok;try{
+  const B=document.getElementById("bk2-b");const {rows,cols}=bkFull(g1||BK.g);const G0=g1||BK.g;const L=rows.length+cols.length;const on=bkSndOn();
   if(col&&p){const S=BK_SH[p.s];const mid=S[Math.floor(S.length/2)];const e=B.children[(r0+mid[0])*BK_N+c0+mid[1]];if(e){const [x,y]=GFX.at(e);GFX.burst(x,y,[col[0],col[1]],8,{sp:3,sz:5,gr:.1,up:1});}}
   if(L){const br=B.getBoundingClientRect(),cw=br.width/BK_N,ch=br.height/BK_N;
    rows.forEach((r,k)=>setTimeout(()=>{const el=B.children[r*BK_N];const rr=el.getBoundingClientRect();GFX.beam({left:br.left,top:rr.top-4,width:br.width,height:rr.height+8},1,"#fff");
-     for(let c=0;c<BK_N;c++){const ci=BK.g[r*BK_N+c];const kc=ci>=0?BK_COL[ci]:["#fff","#fff"];GFX.burst(br.left+cw*(c+.5),rr.top+rr.height/2,[kc[0],kc[1],"#fff"],5,{sp:7,sz:7,up:3});}},k*70));
+     for(let c=0;c<BK_N;c++){const ci=G0[r*BK_N+c];const kc=ci>=0?BK_COL[ci]:["#fff","#fff"];GFX.burst(br.left+cw*(c+.5),rr.top+rr.height/2,[kc[0],kc[1],"#fff"],5,{sp:7,sz:7,up:3});}},k*70));
    cols.forEach((c,k)=>setTimeout(()=>{const el=B.children[c];const rr=el.getBoundingClientRect();GFX.beam({left:rr.left-4,top:br.top,width:rr.width+8,height:br.height},0,"#fff");
-     for(let r=0;r<BK_N;r++){const ci=BK.g[r*BK_N+c];const kc=ci>=0?BK_COL[ci]:["#fff","#fff"];GFX.burst(rr.left+rr.width/2,br.top+ch*(r+.5),[kc[0],kc[1],"#fff"],5,{sp:7,sz:7,up:3});}},(rows.length+k)*70));
+     for(let r=0;r<BK_N;r++){const ci=G0[r*BK_N+c];const kc=ci>=0?BK_COL[ci]:["#fff","#fff"];GFX.burst(rr.left+rr.width/2,br.top+ch*(r+.5),[kc[0],kc[1],"#fff"],5,{sp:7,sz:7,up:3});}},(rows.length+k)*70));
    const cx=br.left+br.width/2,cy=br.top+br.height/2;setTimeout(()=>{GFX.ring(cx,cy,col?col[0]:"#fff",br.width*.75,8);if(L+BK.combo>2)GFX.ring(cx,cy,"#fff",br.width*.95,4);},60);
    GFX.shake("#bk2-b",Math.min(4+L*3+BK.combo*1.5,16),260+L*60);if(L>=2||BK.combo>=3)GFX.flash(col?col[0]:"#fff",.18+Math.min(L,4)*.05);
    const W=document.getElementById("bk2");if(W){W.classList.remove("gfx-pulse");void W.offsetWidth;W.classList.add("gfx-pulse");W.style.setProperty("--pc",col?col[0]:"#fff");}
