@@ -24846,5 +24846,141 @@ function fvPod(B,k,D,O){const pod=B.querySelector(".fvx-pod");if(!pod)return;con
 .spc-av{overflow:hidden;flex:none}
 .fv-q .spc-av img,.fvx-q .spc-av img,.fvx-cm .spc-av img,.spc-av img{width:100%!important;height:100%!important;object-fit:cover;border-radius:50%;display:block}
 </style>
+<style>
+/* ===== v2.15.0 Pazar Film Gecesi + halka kuruluyor ===== */
+.fgs{position:relative;display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;width:100%;margin:2px 0 12px;padding:14px 14px 13px 16px;border:0;border-radius:20px;text-align:left;font:inherit;cursor:pointer;color:#E9E6FF;overflow:hidden;
+ background:radial-gradient(40% 80% at 92% 10%,rgba(255,233,170,.32),transparent 70%),radial-gradient(1.2px 1.2px at 18% 30%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 42% 70%,#fff 50%,transparent 51%),radial-gradient(1.4px 1.4px at 64% 22%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 30% 85%,#fff 50%,transparent 51%),linear-gradient(150deg,#28205E,#120E2E 70%);box-shadow:inset 0 0 0 1.5px rgba(196,182,255,.35),0 14px 26px -18px #120E2E}
+.fgs-t{min-width:0}
+.fgs-t small{display:inline-flex;align-items:center;gap:6px;font:900 10.5px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:#FFD98A}
+.fgs-t small i{width:7px;height:7px;border-radius:50%;background:#FF6B8A;box-shadow:0 0 0 0 rgba(255,107,138,.7);animation:fgPulse 1.6s infinite}
+@keyframes fgPulse{70%{box-shadow:0 0 0 7px rgba(255,107,138,0)}100%{box-shadow:0 0 0 0 rgba(255,107,138,0)}}
+.fgs-t b{display:block;margin:5px 0 3px;font-family:"Playfair Display",serif;font-size:18px;line-height:1.15;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fgs-t em{display:block;font-style:normal;font-size:12.5px;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fgs-p{position:relative;width:78px;height:64px}
+.fgs-p .spp{position:absolute;top:2px;width:42px;height:60px;border-radius:7px;padding:3px;box-shadow:0 6px 12px -4px rgba(0,0,0,.7)}
+.fgs-p .spp b,.fgs-p .spp small{display:none}.fgs-p .spp .spp-m svg{width:16px;height:16px}
+.fgs-p .spp:nth-child(1){left:0;transform:rotate(-10deg)}.fgs-p .spp:nth-child(2){left:18px;z-index:2}.fgs-p .spp:nth-child(3){left:36px;transform:rotate(10deg)}
+.fgs-p.one .spp{left:18px;width:48px;height:66px;top:-1px;transform:none;box-shadow:0 0 0 2px #FFD98A,0 0 18px rgba(255,217,138,.55)}
+.fgs-moon{position:absolute;right:98px;top:-14px;width:34px;height:34px;border-radius:50%;box-shadow:inset -8px -3px 0 0 #FFE9AE;opacity:.85;pointer-events:none}
+.fgx .shs-c{padding:0!important;background:#0E0B24!important;color:#ECE8FF;max-height:94dvh}
+.fgx-hd{position:relative;padding:26px 18px 16px;text-align:center;overflow:hidden;background:radial-gradient(1.3px 1.3px at 12% 30%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 30% 60%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 76% 24%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 88% 66%,#fff 50%,transparent 51%),radial-gradient(60% 100% at 50% 0%,rgba(150,120,255,.45),transparent 70%),linear-gradient(180deg,#2E2470,#0E0B24)}
+.fgx-hd .shs-x{position:absolute;right:12px;top:12px;z-index:2}
+.fgx-moon{display:block;margin:0 auto 6px;width:44px;height:44px;border-radius:50%;box-shadow:inset -11px -4px 0 0 #FFE9AE;filter:drop-shadow(0 0 12px rgba(255,233,174,.5))}
+.fgx-hd small{font:900 11px var(--f-body);letter-spacing:.18em;color:#FFD98A}
+.fgx-hd h3{margin:4px 0 6px;font-family:"Playfair Display",serif;font-weight:900;font-size:30px;color:#fff}
+.fgx-hd p{margin:0;font-size:13.5px;opacity:.85}
+.fgx-clock{display:inline-flex;margin-top:12px;gap:6px;align-items:center;padding:7px 14px;border-radius:99px;background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1px rgba(255,217,138,.4);font:800 13px var(--f-body);color:#FFE6B0}
+.fgx-bd{padding:8px 16px calc(env(safe-area-inset-bottom,0px) + 26px)}
+.fgx-c{display:grid;grid-template-columns:74px 1fr;gap:12px;align-items:center;margin:10px 0;padding:10px;border-radius:16px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);position:relative;overflow:hidden}
+.fgx-c.on{background:rgba(255,217,138,.12);box-shadow:inset 0 0 0 1.5px #FFD98A}
+.fgx-c .spp{width:74px;height:106px;border-radius:9px;padding:4px}.fgx-c .spp b{font-size:11px}.fgx-c .spp small{display:none}
+.fgx-ci{min-width:0}.fgx-ci b{display:block;font-family:"Playfair Display",serif;font-size:17px;color:#fff;line-height:1.2}
+.fgx-ci small{display:block;font-size:11.5px;opacity:.7;margin:2px 0 4px}
+.fgx-ci p{margin:0 0 8px;font-size:12.5px;line-height:1.35;opacity:.88;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fgx-bar{height:6px;border-radius:9px;background:rgba(255,255,255,.1);overflow:hidden;margin-bottom:8px}.fgx-bar i{display:block;height:100%;width:0;border-radius:9px;background:linear-gradient(90deg,#9D8BFF,#FFD98A);transition:width .5s}
+.fgx-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.fgx-row span{font:800 12px var(--f-body);color:#D8D0FF}
+.fgx-v{border:0;border-radius:99px;padding:8px 14px;font:800 13px var(--f-body);cursor:pointer;background:linear-gradient(135deg,#9D8BFF,#6A55E0);color:#fff;display:inline-flex;align-items:center;gap:6px}
+.fgx-v svg{width:15px;height:15px}
+.fgx-c.on .fgx-v{background:linear-gradient(135deg,#FFE3A0,#E9A83A);color:#2A1A00}
+.fgx-win{text-align:center;margin:6px 0 4px}
+.fgx-win .spp{width:150px;height:214px;margin:6px auto 12px;border-radius:12px;padding:6px;box-shadow:0 0 0 3px #FFD98A,0 0 40px rgba(255,217,138,.45)}
+.fgx-win .spp small{display:none}
+.fgx-win h4{margin:0;font-family:"Playfair Display",serif;font-size:24px;color:#fff}
+.fgx-win p{margin:4px 0 0;font-size:13px;opacity:.8}
+.fgx-act{display:grid;gap:9px;margin:16px 0 4px}
+.fgx-go{border:0;border-radius:16px;padding:14px;font:900 15px var(--f-body);cursor:pointer;background:linear-gradient(135deg,#FFE3A0,#E9A83A);color:#2A1A00;display:flex;align-items:center;justify-content:center;gap:8px}
+.fgx-go.done{background:rgba(255,217,138,.16);color:#FFE3A0;box-shadow:inset 0 0 0 1.5px #FFD98A}
+.fgx-go svg{width:18px;height:18px}
+.fgx-gh{border:0;border-radius:16px;padding:12px;font:800 14px var(--f-body);cursor:pointer;background:rgba(255,255,255,.08);color:#ECE8FF;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;gap:8px}
+.fgx-gh svg{width:17px;height:17px}
+.fgx .rs-btn{width:100%;margin:0}
+.fgx .gocrowd{justify-content:center;color:#D8D0FF;margin-top:4px}
+.fgx-prev{margin:14px 2px 0;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.05);font-size:12.5px;color:#CFC8F2}
+.fgx-prev b{color:#FFE3A0}
+.fgx-how{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 0}
+.fgx-how div{padding:10px 8px;border-radius:14px;background:rgba(255,255,255,.05);text-align:center;font-size:11.5px;line-height:1.3;color:#CFC8F2}
+.fgx-how div.on{background:rgba(157,139,255,.2);color:#fff;box-shadow:inset 0 0 0 1px rgba(157,139,255,.6)}
+.fgx-how b{display:block;font:900 12.5px var(--f-body);color:#FFE3A0;margin-bottom:2px}
+.fgx-h{margin:16px 2px 2px;font:900 10.5px var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:#FFD98A}
+/* halka kuruluyor */
+.hk-ft .hk-bld{display:inline-flex;gap:3px;margin-right:6px;vertical-align:1px}.hk-ft .hk-bld i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.35)}.hk-ft .hk-bld i.on{background:#fff}
+.hk-kur{margin:8px 12px 0;padding:11px 12px;border-radius:14px;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;background:linear-gradient(135deg,var(--a),var(--b));color:#fff}
+.hk-kur b{display:block;font:900 13.5px var(--f-body)}.hk-kur small{display:block;font-size:12px;opacity:.92;margin-top:2px}
+.hk-kur .hk-dots{display:flex;gap:4px;margin-top:6px}.hk-kur .hk-dots i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.35)}.hk-kur .hk-dots i.on{background:#fff}
+.hk-kur button{border:0;border-radius:99px;padding:9px 13px;font:900 12.5px var(--f-body);background:#fff;color:var(--b);cursor:pointer;white-space:nowrap}
+</style>
+<script>
+/* ===== v2.15.0 Pazar Film Gecesi: hafta boyu oylama → pazar 21:00 herkes aynı filmi izler → yorumlar ve halkada sohbet ===== */
+const FG_A=["nottinghill","prettywoman","notebook","dirtydancing","youvegotmail","harrysally","prideprejudice","holiday","loveactually","ghost","autumnny","amelie","romanholiday","tiffany","casablanca","chocolat","beforesunrise"];
+const FG_Y=["selvi","neseli","hababam","mavi","babamoglum","vizontele","ayla","kelebek","birudum"];
+const FG_I=["mammamia","prada","juliejulia","littlewomen","eatpraylove","steelmagnolias","thelmalouise","erin","hiddenfigures","tuscan","intern"];
+const FG_MOON=`<span class="tc-q fg-tcm" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="#FFE3A0"/></svg></span>`;
+GO_W.fg=["izleyecek","Bu gece ilk izleyecek sensin","Bu gece ilk izleyecek sen ol"];
+const PFG={at:0};
+function pfgWeek(off){const d=new Date();const m=new Date(d.getFullYear(),d.getMonth(),d.getDate()-((d.getDay()+6)%7)+7*(off||0));return {k:m.getFullYear()+"-"+pad2(m.getMonth()+1)+"-"+pad2(m.getDate()),w:Math.round((m-new Date(2026,0,5))/6048e5),mon:m};}
+function pfgCands(W){const w=Math.abs(W.w);const pick=(L,i)=>{for(let j=0;j<L.length;j++){const f=spFilm(L[(i+j)%L.length]);if(f)return f;}return null;};return [pick(FG_A,w*7),pick(FG_Y,w),pick(FG_I,w*5)].filter(Boolean);}
+function pfgPhase(){const d=new Date();if(d.getDay()===0&&d.getHours()>=18)return d.getHours()>=21?"live":"night";return "vote";}
+function pfgKey(W,f){return "fg:"+W.k+":"+f[0];}
+function pfgSt(){st.pfg=st.pfg||{};return st.pfg;}
+function pfgMine(W){const S=pfgSt();return S.k===W.k?S.v:null;}
+function pfgN(k){return GO.at[k]?(GO.c[k]||0):0;}
+function pfgWin(W){const C=pfgCands(W);let b=C[0],bn=-1;C.forEach(f=>{const n=pfgN(pfgKey(W,f));if(n>bn){bn=n;b=f;}});return b;}
+async function pfgLoad(){const W=pfgWeek(),P=pfgWeek(-1);const ks=pfgCands(W).map(f=>pfgKey(W,f)).concat(pfgCands(P).map(f=>pfgKey(P,f)),["fgw:"+W.k,"fgw:"+P.k]);try{await goCounts(ks);}catch(e){}PFG.at=Date.now();}
+function pfgLeft(){const d=new Date(),ph=pfgPhase();let t;if(ph==="vote"){t=new Date(d);t.setDate(d.getDate()+((7-d.getDay())%7));t.setHours(18,0,0,0);}else if(ph==="night"){t=new Date(d);t.setHours(21,0,0,0);}else return "";
+ const ms=t-d,dd=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),mi=Math.max(1,Math.floor(ms%36e5/6e4));return dd?`${dd} gün ${h} saat`:h?`${h} sa ${mi} dk`:`${mi} dk`;}
+function pfgStrip(){const W=pfgWeek(),ph=pfgPhase(),C=pfgCands(W);if(!C.length)return "";const my=pfgMine(W);const win=pfgWin(W);
+ const t=ph==="vote"?(my?"Oyun sayıldı · pazar 21:00":"Bu pazar ne izliyoruz?"):ph==="night"?`Bu gece 21:00 · ${esc(win[1])}`:`Şimdi izleniyor · ${esc(win[1])}`;
+ const s=ph==="vote"?(my?`${esc((spFilm(my)||[0,""])[1])} için oy verdin`:`3 aday var · oylama ${pfgLeft().split(" ").slice(0,2).join(" ")} sonra kapanıyor`):ph==="night"?`Başlamasına ${pfgLeft()} · ruh eşinle izle`:"Herkes aynı filmde · gel, konuşalım";
+ return `<button type="button" class="fgs" id="fgs"><span class="fgs-moon" aria-hidden="true"></span><span class="fgs-t"><small>${ph==="live"?"<i></i>":""}Pazar film gecesi</small><b>${t}</b><em>${s}</em></span><span class="fgs-p${ph==="vote"?"":" one"}">${(ph==="vote"?C:[win]).map(f=>spPoster(f)).join("")}</span></button>`;}
+function pfgStripPaint(){const b=document.getElementById("fgs");if(!b)return;const h=pfgStrip();if(!h)return;b.outerHTML=h;const n=document.getElementById("fgs");if(n)n.onclick=pfgOpen;}
+function pfgBody(){const W=pfgWeek(),P=pfgWeek(-1),ph=pfgPhase(),C=pfgCands(W),my=pfgMine(W),win=pfgWin(W);
+ const how=`<div class="fgx-how"><div class="${ph==="vote"?"on":""}"><b>Hafta içi</b>Oyunu ver</div><div class="${ph==="night"?"on":""}"><b>Pazar 18:00</b>Film belli olur</div><div class="${ph==="live"?"on":""}"><b>21:00</b>Herkes izler</div></div>`;
+ let body="";
+ if(ph==="vote"){const tot=C.reduce((a,f)=>a+pfgN(pfgKey(W,f)),0);
+  body=`<div class="fgx-h">Bu haftanın adayları</div>${C.map(f=>{const n=pfgN(pfgKey(W,f)),on=my===f[0],pc=tot?Math.round(n/tot*100):0;
+   return `<div class="fgx-c${on?" on":""}"><span data-fgf="${f[0]}">${spPoster(f)}</span><div class="fgx-ci"><b>${esc(f[1])}</b><small>${f[3]}${f[4]?" · "+esc(f[4].split(",")[0]):""}</small><p>${esc(f[7]||"")}</p><div class="fgx-bar"><i style="width:${pc}%"></i></div>
+    <div class="fgx-row"><span>${n?`${n} oy · %${pc}`:"Henüz oy yok"}</span><button type="button" class="fgx-v" data-fgv="${f[0]}">${on?`${ySvg("check")}Oyum bu`:"Oy ver"}</button></div></div></div>`;}).join("")}`;}
+ else{const k="fgw:"+W.k,on=!!pfgSt()["w"+W.k];
+  body=`<div class="fgx-win" data-fgf="${win[0]}">${spPoster(win)}<h4>${esc(win[1])}</h4><p>${win[3]}${win[4]?" · "+esc(win[4].split(",")[0]):""} ${pfgN(pfgKey(W,win))?` · ${pfgN(pfgKey(W,win))} oyla seçildi`:""}</p></div>
+  <div class="fgx-act">${ph==="night"?`<button type="button" class="fgx-go${on?" done":""}" id="fgx-w">${ySvg(on?"check":"film")}${on?"Bu gece izliyorum":"Ben de izleyeceğim"}</button>`:`<button type="button" class="fgx-go" id="fgx-c">${ySvg("chat")}Film gecesi halkasında konuş</button>`}
+   ${goHTML(k,on,"fg")}<span id="fgx-rs"></span><button type="button" class="fgx-gh" id="fgx-f">${ySvg("star")}${ph==="live"?"Bitince puanla, yorumunu yaz":"Filmin sayfası"}</button>${ph==="night"?`<button type="button" class="fgx-gh" id="fgx-c">${ySvg("chat")}Film gecesi halkası</button>`:""}</div>`;}
+ const pw=pfgWin(P),pn=pfgN("fgw:"+P.k);
+ const prev=ph==="vote"&&pw&&PFG.at&&pn?`<div class="fgx-prev">Geçen pazar <b>${esc(pw[1])}</b> izlendi · ${pn} kişi birlikteydi.</div>`:"";
+ return {hd:ph==="vote"?"Oyunu ver, pazar akşamı birlikte izleyelim.":ph==="night"?"Kazanan belli. Bu gece 21:00'de herkes aynı filmde.":"Şu an herkes aynı filmde.",clock:ph==="live"?"Şimdi izleniyor":ph==="night"?`Başlamasına ${pfgLeft()}`:`Oylama ${pfgLeft()} sonra kapanıyor`,html:body+how+prev};}
+async function pfgOpen(){const O=ySheet("ysheet",`<div class="fgx-hd"><button type="button" class="shs-x" aria-label="Kapat">✕</button><span class="fgx-moon" aria-hidden="true"></span><small>ME FIRST</small><h3>Pazar Film Gecesi</h3><p id="fgx-p"></p><span class="fgx-clock" id="fgx-k"></span></div><div class="fgx-bd" id="fgx-bd"></div>`,"fgx");
+ O.querySelector(".shs-x").onclick=O._close;pfgPaint();await pfgLoad();pfgPaint();}
+function pfgPaint(){const B=document.getElementById("fgx-bd");if(!B)return;const W=pfgWeek(),ph=pfgPhase(),R=pfgBody();B.innerHTML=R.html;document.getElementById("fgx-p").textContent=R.hd;document.getElementById("fgx-k").textContent=R.clock;
+ B.querySelectorAll("[data-fgf]").forEach(x=>x.onclick=e=>{if(e.target.closest("button"))return;spFilmOpen(x.dataset.fgf);});
+ B.querySelectorAll("[data-fgv]").forEach(b=>b.onclick=()=>{const S=pfgSt(),id=b.dataset.fgv,old=S.k===W.k?S.v:null;if(old===id)return;const f=spFilm(id);if(!f)return;
+  if(old){const of=spFilm(old);if(of)goSet(pfgKey(W,of),0);}goSet(pfgKey(W,f),1);S.k=W.k;S.v=id;save();try{navigator.vibrate&&navigator.vibrate(12);}catch(e){}
+  if(!old)try{mfConfetti(`Oyun ${f[1]} için sayıldı`,["#9D8BFF","#FFD98A","#fff"],"linear-gradient(135deg,#28205E,#120E2E)");}catch(e){}pfgPaint();pfgStripPaint();});
+ const win=pfgWin(W);
+ const w=B.querySelector("#fgx-w");if(w)w.onclick=()=>{const S=pfgSt(),k="w"+W.k;S[k]=S[k]?0:1;save();goSet("fgw:"+W.k,!!S[k]);if(S[k]){try{spSt().want[win[0]]=1;save();}catch(e){}}pfgPaint();pfgStripPaint();};
+ B.querySelectorAll("#fgx-c").forEach(c=>c.onclick=()=>{try{hkRoom("film");}catch(e){}});
+ const fb=B.querySelector("#fgx-f");if(fb)fb.onclick=()=>spFilmOpen(win[0]);
+ const rs=B.querySelector("#fgx-rs");if(rs&&typeof rsBtn==="function"&&ph!=="vote")try{rs.replaceWith(rsBtn({k:"film",id:win[0],t:win[1]}));}catch(e){rs.remove();}else if(rs)rs.remove();
+ goFill(B);}
+/* Film sekmesine: vitrinin hemen üstüne kompakt şerit */
+(function(){const _r=spRender;spRender=function(){const r=_r.apply(this,arguments);try{if(SP.tab!=="perde")return r;const P=document.getElementById("sppanel");if(!P||P.querySelector("#fgs"))return r;const h=pfgStrip();if(!h)return r;
+ const fv=P.querySelector(".fv"),ft=P.querySelector(".sp-feat");const t=document.createElement("div");t.innerHTML=h;const el=t.firstElementChild;if(fv)fv.before(el);else if(ft)ft.after(el);else P.prepend(el);el.onclick=pfgOpen;
+ if(!PFG.at||Date.now()-PFG.at>120000)pfgLoad().then(pfgStripPaint);}catch(e){console.error(e);}return r;};})();
+/* Bugün senin için: perşembe-cumartesi oy hatırlatması, pazar akşamı davet */
+(function(){const _r=tcRich;tcRich=function(){const O=_r.apply(this,arguments);try{const W=pfgWeek(),ph=pfgPhase(),d=new Date().getDay(),C=pfgCands(W);if(!C.length)return O;
+ if(ph!=="vote"){const win=pfgWin(W);O.splice(Math.min(1,O.length),0,{k:"fg"+ph,t:"soru",e:"Pazar film gecesi",h:ph==="live"?`Şimdi izleniyor: ${win[1]}`:`Bu gece 21:00 · ${win[1]}`,d:ph==="live"?"Herkes aynı filmde, gel konuşalım":"Ruh eşinle izle, sonra yorumları oku",cta:"Aç",art:FG_MOON,go:pfgOpen});}
+ else if(d>=4||d===0){if(!pfgMine(W))O.splice(Math.min(2,O.length),0,{k:"fgvote",t:"soru",e:"Pazar film gecesi",h:"Bu pazar ne izliyoruz?",d:`${C.map(f=>f[1]).join(", ")}`,cta:"Oy ver",art:FG_MOON,go:pfgOpen});}}catch(e){}return O;};})();
+
+/* ===== Halka kuruluyor: 5 kişiye kadar ilerleme + arkadaşını çağır ===== */
+const HK_MIN=5;
+function hkCall(d){const t=`${d[1]} halkasını kuruyoruz, sen de gel 💛 ${typeof refLink==="function"?refLink():"https://mefirst.app"}`;if(navigator.share)navigator.share({text:t}).catch(()=>{});else window.open("https://wa.me/?text="+encodeURIComponent(t),"_blank","noopener");}
+(function(){const _c=hkCard;hkCard=function(d){let h=_c.apply(this,arguments);try{const L=HK.list[d[0]]||{},n=L.n|0;if(HK.missing||n>=HK_MIN||L.at)return h;
+ const dots=`<span class="hk-bld">${Array.from({length:HK_MIN},(_,i)=>`<i class="${i<n?"on":""}"></i>`).join("")}</span>`;
+ h=h.replace(/<span class="hk-ft">[\s\S]*?<\/span>(?=<\/button>)/,`<span class="hk-ft">${dots}${L.in?"Kuruyorsun":"Kuruluyor"} · ${n}/${HK_MIN}</span>`);}catch(e){}return h;};})();
+(function(){const _p=hkPull;hkPull=async function(first){const r=await _p.apply(this,arguments);try{const C=HK.chat;if(!C||!C.T)return r;const d=hkDef(C.id);const n=C.T.n|0;const O=document.getElementById("hkroom");if(!O)return r;let k=O.querySelector(".hk-kur");
+ if(!C.T.in||n>=HK_MIN){if(k)k.remove();return r;}
+ const html=`<div><b>Halka kuruluyor · ${n}/${HK_MIN}</b><small>${HK_MIN-n} kişi daha gelince halka canlanır.</small><div class="hk-dots">${Array.from({length:HK_MIN},(_,i)=>`<i class="${i<n?"on":""}"></i>`).join("")}</div></div><button type="button">Arkadaşını çağır</button>`;
+ if(!k){k=document.createElement("div");k.className="hk-kur";k.style.cssText=`--a:${d[4]};--b:${d[5]}`;const mem=O.querySelector("#hr-mem");(mem||O.querySelector("#hr-m")).before(k);}
+ if(k.dataset.n!==String(n)){k.dataset.n=n;k.innerHTML=html;k.querySelector("button").onclick=()=>hkCall(d);}}catch(e){}return r;};})();
+</script>
 </body>
 </html>
