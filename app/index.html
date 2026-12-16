@@ -25001,5 +25001,14 @@ function hkCall(d){const t=`${d[1]} halkasını kuruyoruz, sen de gel 💛 ${typ
 .fvq-lk{margin-left:auto;display:inline-flex;align-items:center;gap:4px;font-weight:900;color:#FF8FB0}
 .fvq-lk svg{width:14px;height:14px;fill:#E0315A}
 </style>
+<style>
+/* v2.15.3: #zsh zaten güvenli alan kadar içeride; iç düğmeler ve içerik ikinci kez eklemesin (telefonda üstte boşluk + çakışma) */
+html body #zsh:not(.pzmode) .zs-in:not(#_z){padding-top:10px!important}
+html body #zsh:not(.pzmode) .zs-x:not(#_z1):not(#_z2):not(#_z3),html body #zsh:not(.pzmode) .kf-back:not(#_z1):not(#_z2):not(#_z3){top:14px!important}
+/* Burcum: başlık düğmelerin arasında, aynı satırda */
+html body #zsh .bz-in:not(#_z){padding-top:14px!important}
+#zsh .bz-hero>small{min-height:44px;display:flex!important;align-items:center;justify-content:center;flex-wrap:nowrap;gap:4px;padding:0 50px;font-size:11.5px!important;letter-spacing:.1em!important;white-space:nowrap;margin:0 0 14px!important;line-height:1.35;text-align:center}
+#zsh .bz-hero>small .bz-pen{flex:0 0 auto}
+</style>
 </body>
 </html>
