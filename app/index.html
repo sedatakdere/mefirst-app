@@ -25006,7 +25006,10 @@ function hkCall(d){const t=`${d[1]} halkasını kuruyoruz, sen de gel 💛 ${typ
 html body #zsh:not(.pzmode) .zs-in:not(#_z){padding-top:10px!important}
 html body #zsh:not(.pzmode) .zs-x:not(#_z1):not(#_z2):not(#_z3),html body #zsh:not(.pzmode) .kf-back:not(#_z1):not(#_z2):not(#_z3){top:14px!important}
 /* Burcum: başlık düğmelerin arasında, aynı satırda */
-html body #zsh .bz-in:not(#_z){padding-top:14px!important}
+html body #zsh .bz-in:not(#_z){padding-top:calc(14px + env(safe-area-inset-top,0px))!important;border-radius:0!important;box-shadow:none!important}
+/* Burcum tek katman: mor panel ekranın tamamı, arkada ikinci zemin yok */
+html body #zsh:has(.bz-in):not(#_z){padding-top:0!important;padding-left:0!important;padding-right:0!important;background:#1A0F3A!important}
+html body #zsh .bz-in .zs-x:not(#_z1):not(#_z2):not(#_z3),html body #zsh .bz-in .kf-back:not(#_z1):not(#_z2):not(#_z3){top:calc(16px + env(safe-area-inset-top,0px))!important}
 #zsh .bz-hero>small{min-height:44px;display:flex!important;align-items:center;justify-content:center;flex-wrap:nowrap;gap:4px;padding:0 50px;font-size:11.5px!important;letter-spacing:.1em!important;white-space:nowrap;margin:0 0 14px!important;line-height:1.35;text-align:center}
 #zsh .bz-hero>small .bz-pen{flex:0 0 auto}
 </style>
