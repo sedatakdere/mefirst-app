@@ -25013,5 +25013,13 @@ html body #zsh .bz-in .zs-x:not(#_z1):not(#_z2):not(#_z3),html body #zsh .bz-in 
 #zsh .bz-hero>small{min-height:44px;display:flex!important;align-items:center;justify-content:center;flex-wrap:nowrap;gap:4px;padding:0 50px;font-size:11.5px!important;letter-spacing:.1em!important;white-space:nowrap;margin:0 0 14px!important;line-height:1.35;text-align:center}
 #zsh .bz-hero>small .bz-pen{flex:0 0 auto}
 </style>
+<script>
+/* v2.15.5 Burcum: geri/ev düğmeleri başlığın tam hizasında (telefonun üst boşluğu ne olursa olsun) */
+function bzAlign(){try{const O=document.getElementById("zsh");const I=O&&O.querySelector(".bz-in");if(!I)return;const t=I.querySelector(".bz-hero>small");if(!t)return;
+ const ir=I.getBoundingClientRect(),tr=t.getBoundingClientRect();const y=Math.round(tr.top-ir.top+(tr.height-40)/2);
+ I.querySelectorAll(".kf-back,.zs-x").forEach(b=>{if(b.parentElement===I||I.contains(b))b.style.setProperty("top",y+"px","important");});}catch(e){}}
+(function(){const _k=keyRender;keyRender=function(){const r=_k.apply(this,arguments);try{if(kv==="burc"){bzAlign();requestAnimationFrame(bzAlign);setTimeout(bzAlign,300);}}catch(e){}return r;};})();
+addEventListener("resize",()=>{try{if(kv==="burc")bzAlign();}catch(e){}});
+</script>
 </body>
 </html>
