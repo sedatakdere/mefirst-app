@@ -8047,7 +8047,7 @@ html body .bn.bnm:has(.bn-ring) .bnm-k{left:52px;top:23px}
 /* v2.1.1 oyun sonu kartı: kapat/geri her zaman erişilir, bölüm kartı üstüne binmez */
 #zsh .zs-x,#zsh .kf-back{z-index:60!important}
 .tm:has(#tm-ov:not([hidden])) .tm-intro,.ws:has(#ws-ov:not([hidden])) .tm-intro{display:none!important}
-.m3 svg.zg,svg.zg{filter:drop-shadow(0 2px 6px rgba(20,10,60,.35))}
+.m3 svg.zg,svg.zg{filter:drop-shadow(0 3px 8px rgba(20,10,60,.3))}
 .bz-md .bz-gl .m3{width:1.45em;height:1.45em;vertical-align:-.2em}
 /* v2.2 Meyve Keyfi güçler */
 .mv-pw{width:100%;max-width:430px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:2px 6px}
@@ -23094,7 +23094,9 @@ function bkCenter(){const B=document.getElementById("bk2-b");if(!B)return [inner
 "♓":"M16.5 13.5c5.2 4.3 5.2 16.7 0 21M31.5 13.5c-5.2 4.3-5.2 16.7 0 21M14.5 24h19"};
  const EL={"♈":"#FF9C74","♌":"#FF9C74","♐":"#FF9C74","♉":"#A6DC92","♍":"#A6DC92","♑":"#A6DC92","♊":"#B4CCFF","♎":"#B4CCFF","♒":"#B4CCFF","♋":"#86E3E0","♏":"#86E3E0","♓":"#86E3E0"};
  const defs='<defs><radialGradient id="zgB" cx="38%" cy="30%" r="80%"><stop offset="0" stop-color="#4A3A8E"/><stop offset=".55" stop-color="#2A1F62"/><stop offset="1" stop-color="#140E36"/></radialGradient><linearGradient id="zgG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1C4"/><stop offset=".55" stop-color="#FFD27A"/><stop offset="1" stop-color="#E5A24A"/></linearGradient></defs>';
- Object.keys(G).forEach(z=>{M3[z]=`<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" class="zg">${defs}<circle cx="24" cy="24" r="21.5" fill="url(#zgB)"/><circle cx="24" cy="24" r="21.5" fill="none" stroke="url(#zgG)" stroke-width="1.3"/><circle cx="24" cy="24" r="18.3" fill="none" stroke="${EL[z]}" stroke-width=".9" opacity=".55"/><path d="${G[z]}" fill="none" stroke="#FFD27A" stroke-opacity=".35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" style="filter:blur(1.2px)"/><path d="${G[z]}" fill="none" stroke="url(#zgG)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>`;});
+ const ZE={"♈":"f","♌":"f","♐":"f","♉":"e","♍":"e","♑":"e","♊":"a","♎":"a","♒":"a","♋":"w","♏":"w","♓":"w"},ZP={f:["#FF9A76","#E8615A"],e:["#8FD39A","#3F9A63"],a:["#A9B6FF","#6574E0"],w:["#7FDCDC","#2E9AA8"]};
+ /* v2.15.2: gradyan kimliği yok (aynı id çakışınca bazen mat çıkıyordu); elemente göre canlı, zeminle uyumlu madalyon */
+ Object.keys(G).forEach(z=>{const c=ZP[ZE[z]];M3[z]=`<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" class="zg"><circle cx="24" cy="24" r="21.5" fill="${c[1]}"/><circle cx="24" cy="21" r="19" fill="${c[0]}"/><ellipse cx="18" cy="14" rx="10" ry="6" fill="#fff" opacity=".22"/><circle cx="24" cy="24" r="21.5" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.4"/><path d="${G[z]}" fill="none" stroke="${c[1]}" stroke-opacity=".55" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 1)"/><path d="${G[z]}" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;});
  try{document.querySelectorAll(".m3").forEach(i=>{});}catch(e){}})();
 /* ===== v2.2 Meyve Keyfi coşkusu: ifadeli yüzler, meyve suyu sıçraması, kombo, güçler (Değiştir · Bomba · Büyüt · Salla) ===== */
 function mvFace(g,r,t){const ink="#3A1E14",ey=-r*.02,ex=r*.27,es=Math.max(1.6,r*.1),lw=Math.max(1.2,r*.055);g.lineCap="round";g.lineJoin="round";
@@ -24732,7 +24734,7 @@ function fvSheet(kind){const O=ySheet("ysheet",`<div class="fvx-hd"><button type
   if(!D.hot.length&&!D.loved.length){B.innerHTML=`<p class="fvx-e">Vitrin henüz boş.<br>İzlediğin bir ${unit}a puan verip yorum yaz; kırmızı halıya ilk sen çık.</p>`;return;}
   let H="";const pod=(D.hot.length?D.hot:D.loved).slice(0,3);
   H+=`<div class="fvx-h"><b>Bu hafta en çok konuşulanlar</b><small>podyum</small></div><div class="fvx-pod">${[pod[1],pod[0],pod[2]].map((x,i)=>{if(!x)return "<span></span>";const r=[2,1,3][i];return `<button type="button" class="fvx-p r${r}" data-fvp="${esc(x.id)}" data-rk="${r}">${x.poster}${fvStat(D.S,x.id)}<span class="fvx-ped">${r}</span></button>`;}).join("")}</div><div class="fvx-spot" id="fvx-spot"></div>`;
-  if(D.q){const x=fvItem(k,D.q.film_id),nm=D.q.name||"Me First üyesi";H+=`<button type="button" class="fvx-q" data-fvo="${esc(D.q.film_id)}"><span class="fv-qt">Haftanın yorumu</span>${D.q.like_count?`<span class="fv-lk">♥ ${D.q.like_count}</span>`:""}<p>${esc(D.q.body)}</p><span class="fv-by"><span class="spc-av">${D.q.avatar?`<img src="${esc(D.q.avatar)}" alt="">`:esc(nm.charAt(0).toLocaleUpperCase("tr-TR"))}</span><b>${esc(nm.split(" ")[0])}</b>${D.q.rating?spcH(D.q.rating,"sm"):""}<em>${esc(x.n)}</em></span></button>`;}
+  if(D.q){const x=fvItem(k,D.q.film_id),nm=D.q.name||"Me First üyesi";H+=`<button type="button" class="fvx-q fvx-q2" data-fvo="${esc(D.q.film_id)}"><span class="fvq-pos">${x&&x.poster||""}</span><span class="fvq-in"><span class="fv-qt">Haftanın yorumu</span><b class="fvq-n">${esc(x?x.n:"")}</b><p>${esc(D.q.body)}</p><span class="fv-by"><span class="spc-av">${D.q.avatar?`<img src="${esc(D.q.avatar)}" alt="">`:esc(nm.charAt(0).toLocaleUpperCase("tr-TR"))}</span><b>${esc(nm.split(" ")[0])}</b>${D.q.rating?spcH(D.q.rating,"sm"):""}${D.q.like_count?`<span class="fvq-lk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.7 7.8 3.9 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.8 1.1-1.7 2.7-2.8 4.7-2.8 3.4 0 5.6 3.3 4.5 6.6-1.7 4.8-9.2 9.4-9.2 9.4z"/></svg>${D.q.like_count}</span>`:""}</span></span></button>`;}
   if(D.loved.length)H+=`<div class="fvx-h"><b>Me First'ün en sevdikleri</b><small>puana göre</small></div><div class="fvx-l">${D.loved.slice(0,8).map((x,i)=>{const s=D.S[x.id]||{};return `<button type="button" class="fvx-r" data-fvo="${esc(x.id)}"><i>${i+1}</i>${x.poster}<span><b>${esc(x.n)}</b><small>${s.n_rating||0} puan · ${s.n||0} yorum</small></span>${fvStat(D.S,x.id).replace(/<em>.*?<\/em>/,"")}</button>`;}).join("")}</div>`;
   const R=fvRecent(k).slice(0,8);if(R.length)H+=`<div class="fvx-h"><b>Son yorumlar</b><small>canlı</small></div><div class="fvx-l">${R.map(r=>{const x=fvItem(k,r.film_id);return `<button type="button" class="fvx-c" data-fvo="${esc(r.film_id)}">${x.poster}<span><b>${esc((r.name||"Me First üyesi").split(" ")[0])} <em>· ${esc(x.n)} · ${sbAgo(r.created_at)}</em></b>${r.body?`<p class="${r.spoiler?"sp":""}">${esc(r.body)}</p>`:r.rating?`<p>${spcH(r.rating,"sm")}</p>`:""}</span></button>`;}).join("")}</div>`;
   B.innerHTML=H;fvPod(B,k,D,O);B.querySelectorAll("[data-fvo]").forEach(b=>b.onclick=()=>{const x=fvItem(k,b.dataset.fvo);if(x){O._close();setTimeout(x.open,260);}});try{dzObserve(B);}catch(e){}};
@@ -24985,5 +24987,19 @@ function hkCall(d){const t=`${d[1]} halkasını kuruyoruz, sen de gel 💛 ${typ
  if(!k){k=document.createElement("div");k.className="hk-kur";k.style.cssText=`--a:${d[4]};--b:${d[5]}`;const mem=O.querySelector("#hr-mem");(mem||O.querySelector("#hr-m")).before(k);}
  if(k.dataset.n!==String(n)){k.dataset.n=n;k.innerHTML=html;k.querySelector("button").onclick=()=>hkCall(d);}}catch(e){}return r;};})();
 </script>
+<style>
+/* v2.15.2 haftanın yorumu: afişli, hangi film/dizi olduğu net */
+.fvx-q.fvx-q2{display:grid;grid-template-columns:84px 1fr;gap:14px;align-items:start;padding:14px!important}
+.fvx-q.fvx-q2::before{display:none}
+.fvq-pos .spp,.fvq-pos .dzp,.fvq-pos>*{width:84px!important;height:122px!important;border-radius:10px;overflow:hidden;box-shadow:0 0 0 2px #E9C46A,0 10px 20px -10px #000;display:block}
+.fvq-pos .spp b,.fvq-pos .spp small{font-size:10px}
+.fvq-in{min-width:0;display:block}
+.fvx-q2 .fv-qt{margin:2px 0 4px!important}
+.fvq-n{display:block;font-family:"Playfair Display",serif;font-size:17px;line-height:1.2;color:#FFE9C8;margin-bottom:6px}
+.fvx-q2 p{font-size:15.5px!important;margin:0 0 10px!important;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.fvx-q2 .fv-by{flex-wrap:wrap}
+.fvq-lk{margin-left:auto;display:inline-flex;align-items:center;gap:4px;font-weight:900;color:#FF8FB0}
+.fvq-lk svg{width:14px;height:14px;fill:#E0315A}
+</style>
 </body>
 </html>
