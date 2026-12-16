@@ -25025,5 +25025,27 @@ function bzAlign(){try{const O=document.getElementById("zsh");const I=O&&O.query
 (function(){const _k=keyRender;keyRender=function(){const r=_k.apply(this,arguments);try{if(kv==="burc"){bzAlign();requestAnimationFrame(bzAlign);setTimeout(bzAlign,300);}}catch(e){}return r;};})();
 addEventListener("resize",()=>{try{if(kv==="burc")bzAlign();}catch(e){}});
 </script>
+<style>
+/* v2.15.9 Blok Keyfi: oyun bitişi görünür — sığmayan parçalar sallanır, tahtaya bakılabilir */
+@keyframes bkxSh{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+.bk2-slot.bkx-shake{animation:bkxSh .5s ease 2;opacity:.55!important;filter:grayscale(.6)}
+.bkx-msg{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:25;padding:12px 18px;border-radius:16px;background:rgba(28,17,69,.92);color:#FFE3A0;font:800 15px var(--f-body);text-align:center;box-shadow:0 14px 30px -12px rgba(0,0,0,.7),inset 0 0 0 1.5px rgba(255,227,160,.4);white-space:nowrap;animation:fadeIn .25s}
+.bkx-msg small{display:block;margin-top:3px;font-weight:600;font-size:12px;color:#E6DEFF}
+.bk2-ov.peek{background:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;pointer-events:none;place-items:start center}
+.bk2-ov.peek .bk2-card{display:none}
+.bkx-back{display:none;pointer-events:auto;margin-top:8px;border:0;border-radius:99px;padding:10px 18px;font:900 14px var(--f-body);background:linear-gradient(135deg,#FFE3A0,#E9A83A);color:#2A1A00;box-shadow:0 10px 22px -10px rgba(0,0,0,.7);cursor:pointer}
+.bk2-ov.peek .bkx-back{display:block}
+.bkx-peek{margin-top:10px;border:0;background:none;color:#D8D0FF;font:800 13px var(--f-body);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+</style>
+<script>
+(function(){const _o=bkOver;bkOver=function(){if(BK._ending)return;const self=this,args=arguments;BK.over=1;BK._ending=1;try{bkSave();}catch(e){}
+ let host=null;try{const B=document.getElementById("bk2-b");host=B&&B.parentElement;document.querySelectorAll("#bk2-tray .bk2-slot").forEach(sl=>{const p=BK.tray[+sl.dataset.ti];if(p)sl.classList.add("dead","bkx-shake");});
+  if(host){if(getComputedStyle(host).position==="static")host.style.position="relative";const m=document.createElement("div");m.className="bkx-msg";m.innerHTML=`Kalan parçalar sığmıyor<small>Skorun: ${BK.sc}</small>`;host.appendChild(m);}}catch(e){}
+ setTimeout(()=>{BK._ending=0;document.querySelectorAll(".bkx-msg").forEach(x=>x.remove());document.querySelectorAll(".bkx-shake").forEach(x=>x.classList.remove("bkx-shake"));
+  _o.apply(self,args);try{const O=document.getElementById("bk2-ov");const C=O&&O.querySelector(".bk2-card");if(!C||C.querySelector(".bkx-peek"))return;
+   C.insertAdjacentHTML("beforeend",`<button type="button" class="bkx-peek">Tahtaya bak</button>`);O.insertAdjacentHTML("afterbegin",`<button type="button" class="bkx-back">Sonuca dön</button>`);
+   C.querySelector(".bkx-peek").onclick=()=>O.classList.add("peek");O.querySelector(".bkx-back").onclick=()=>O.classList.remove("peek");
+   const again=O.querySelector("#bk2-again");if(again){const f=again.onclick;again.onclick=function(){O.classList.remove("peek");return f.apply(this,arguments);};}}catch(e){}},1900);};})();
+</script>
 </body>
 </html>
