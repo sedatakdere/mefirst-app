@@ -25012,11 +25012,14 @@ html body #zsh:has(.bz-in):not(#_z){padding-top:0!important;padding-left:0!impor
 html body #zsh .bz-in .zs-x:not(#_z1):not(#_z2):not(#_z3),html body #zsh .bz-in .kf-back:not(#_z1):not(#_z2):not(#_z3){top:calc(16px + env(safe-area-inset-top,0px))!important}
 #zsh .bz-hero>small{min-height:44px;display:flex!important;align-items:center;justify-content:center;flex-wrap:nowrap;gap:4px;padding:0 50px;font-size:11.5px!important;letter-spacing:.1em!important;white-space:nowrap;margin:0 0 14px!important;line-height:1.35;text-align:center}
 #zsh .bz-hero>small .bz-pen{flex:0 0 auto}
+#zsh .bz-hero>small{position:relative;top:10px}
+#zsh .bz-hero .bz-big3{margin-top:10px}
 </style>
 <script>
 /* v2.15.5 Burcum: geri/ev düğmeleri başlığın tam hizasında (telefonun üst boşluğu ne olursa olsun) */
+const BZ_DROP=10;
 function bzAlign(){try{const O=document.getElementById("zsh");const I=O&&O.querySelector(".bz-in");if(!I)return;const t=I.querySelector(".bz-hero>small");if(!t)return;
- const ir=I.getBoundingClientRect(),tr=t.getBoundingClientRect();const y=Math.round(tr.top-ir.top+(tr.height-40)/2);
+ const ir=I.getBoundingClientRect(),tr=t.getBoundingClientRect();const y=Math.round(tr.top-ir.top+(tr.height-40)/2)-BZ_DROP;
  I.querySelectorAll(".kf-back,.zs-x").forEach(b=>{if(b.parentElement===I||I.contains(b))b.style.setProperty("top",y+"px","important");});}catch(e){}}
 (function(){const _k=keyRender;keyRender=function(){const r=_k.apply(this,arguments);try{if(kv==="burc"){bzAlign();requestAnimationFrame(bzAlign);setTimeout(bzAlign,300);}}catch(e){}return r;};})();
 addEventListener("resize",()=>{try{if(kv==="burc")bzAlign();}catch(e){}});
