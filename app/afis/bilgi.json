@@ -1538,6 +1538,9 @@
 "t20261218-candle-session-karaman": {},
 "t20261218-cemadrian-ankara": {},
 "t20261218-csobrahms-ankara": {},
+"t20261218-ebru-gundes-beraber-istanbul": {
+"mekan": "Volkswagen Arena, Almanya'nın VfL Wolfsburg takımının iç saha maçlarını oynadığı stadyumdur."
+},
 "t20261218-feridun-duzagac": {},
 "t20261218-feridun-duzagac-mersin": {},
 "t20261218-hayrettin-malatya": {},
@@ -1551,6 +1554,7 @@
 "t20261218-kurk-mantolu-madonna": {},
 "t20261218-lumera-trio-sezen-aksu-s": {},
 "t20261218-mahser-i-cumbus": {},
+"t20261218-mavi-dostlar-bingol": {},
 "t20261218-ozlem-kosif-hayatim-yanl-yalova": {},
 "t20261218-palto": {},
 "t20261218-seksendort-sivas": {},
@@ -1581,6 +1585,8 @@
 },
 "t20261219-kucuk-prens-edirne": {},
 "t20261219-meksika-acmazi-sakarya": {},
+"t20261219-nevzat-can-unsal-fade": {},
+"t20261219-notalarim-nereye-dustu-istanbul": {},
 "t20261219-sefiller-bitlis": {},
 "t20261219-seksendort-kayseri": {},
 "t20261219-shirley-valentine-ankara": {
@@ -1608,6 +1614,7 @@
 "t20261220-gokhan-turkmen-elazig": {},
 "t20261220-guldur-guldur-show-istanbul": {},
 "t20261220-hamlet-elazig": {},
+"t20261220-hayal-adasi-muzikali-tekirdag": {},
 "t20261220-hijyenikasklar-antep": {},
 "t20261220-hologram-sirki-malatya": {},
 "t20261220-huysuz-palyaco-ve-sihirb": {},
@@ -1625,6 +1632,9 @@
 "t20261220-seksendort-konya": {},
 "t20261220-sezuanin-iyi-insani-fade": {},
 "t20261220-super-patiler-kirsehir": {},
+"t20261220-the-nutcracker-findikkiran-ankara": {
+"mekan": "Congresium Ankara veya eski adıyla ATO Congresium; Türkiye'nin başkenti Ankara'da bulunan çok amaçlı bir kongre ve gösteri salonu kompleksidir."
+},
 "t20261220-tolga-sag-bir-tel-bir-ne": {},
 "t20261220-yeni-turku-bursa": {},
 "t20261221-7-kocali-hurmuz-kutahya": {},
@@ -1642,6 +1652,7 @@
 "t20261222-suc-ve-ceza-kocaeli": {},
 "t20261222-tom-dick-harry-hatay": {},
 "t20261223-ask-listesi-antalya": {},
+"t20261223-baba-haluk-bilginer-istanbul": {},
 "t20261223-bana-normal-fade": {},
 "t20261223-faust-zonguldak": {},
 "t20261223-fosforlu-cevriye-istanbul": {
@@ -1659,6 +1670,7 @@
 "t20261223-sahane-pazar-sahnede": {},
 "t20261223-serdar-ortac-bolu": {},
 "t20261223-sevgili-arsiz-olum-dirmi": {},
+"t20261223-yalanci-araniyor-bingol": {},
 "t20261224-ask-listesi-sakarya": {},
 "t20261224-berlin-berlin-duvarin-go-sivas": {},
 "t20261224-buyuk-iskenderin-ati-van": {},
@@ -1683,14 +1695,21 @@
 },
 "t20261224-sefiller": {},
 "t20261224-the-nutcracker-findikkir-istanbul": {},
+"t20261224-yabanci-siirt": {},
 "t20261224-yani-standup-4lu-fade": {},
 "t20261225-7-kocali-hurmuz-muzikali-canakkale": {},
+"t20261225-afife-ankara": {
+"mekan": "Congresium Ankara veya eski adıyla ATO Congresium; Türkiye'nin başkenti Ankara'da bulunan çok amaçlı bir kongre ve gösteri salonu kompleksidir."
+},
+"t20261225-birsen-tezer-istanbul": {},
 "t20261225-dogu-demirkol-stand-up-mardin": {},
 "t20261225-emir-can-igrek": {},
 "t20261225-emre-fel": {},
 "t20261225-evin-dulek": {},
+"t20261225-evlilikte-ufak-tefek-istanbul": {},
 "t20261225-harry-s-magic-symphony": {},
 "t20261225-idso-yeni-yil-esintileri-izmir": {},
+"t20261225-idso-yeni-yil-izmir": {},
 "t20261225-kalben-yeni-yil-konseri": {},
 "t20261225-karanlikta-kumpas-ordu": {},
 "t20261225-kerimcan-durmaz": {},
@@ -1704,9 +1723,13 @@
 "t20261225-uclu-standup-fade": {},
 "t20261225-yabanci-batman": {},
 "t20261225-yeni-yil-gala-antalya": {},
+"t20261226-alice-harikalar-diyarinda-erzurum": {},
 "t20261226-buyuk-afrika-sirki-burdur": {},
 "t20261226-cem-adrian": {},
 "t20261226-ersay-uner": {},
+"t20261226-fazil-say-geleneksel-istanbul": {
+"mekan": "Volkswagen Arena, Almanya'nın VfL Wolfsburg takımının iç saha maçlarını oynadığı stadyumdur."
+},
 "t20261226-gaye-su-akyol": {},
 "t20261226-haybeden-gercekustu-ask-erzurum": {},
 "t20261226-kari-koca-isleri-osmaniye": {},
@@ -1719,6 +1742,7 @@
 "mekan": "Samsun Devlet Opera ve Balesi, Türkiye'de Devlet Opera ve Balesi Genel Müdürlüğü'ne bağlı olarak faaliyet gösteren altı opera-bale müdürlüğünden biridir."
 },
 "t20261226-yilbasi-konseri-antalya": {},
+"t20261227-ari-maya-sivas": {},
 "t20261227-cok-guzel-hareketler-sanliurfa": {},
 "t20261227-fatih-erkoc-kerem-gorsev-izmir": {
 "sanatci": "Mehmet Fatih Erkoç, Türk müzisyen.",
@@ -1733,6 +1757,7 @@
 "t20261227-huysuz-palyaco-bolu": {},
 "t20261227-iki-sehrin-hikayesi": {},
 "t20261227-inatci-profesor-ankara": {},
+"t20261227-istiklal-akarsu-fade": {},
 "t20261227-ketcapli-spagetti-istanbul": {
 "mekan": "Kağıthane Sadabad Sahnesi, İstanbul'un Kâğıthane ilçesinde yerleşik olan İstanbul Şehir Tiyatroları'nın sahnelerinden biri."
 },
@@ -1742,6 +1767,7 @@
 "t20261227-kucuk-prens-tekirdag": {},
 "t20261227-nilgun-belgun-ask-ve-kom": {},
 "t20261227-sefiller-kars": {},
+"t20261228-aassm-18-yil-izmir": {},
 "t20261228-bir-idam-mahkumu-bartin": {},
 "t20261228-luz-casal-izmir": {},
 "t20261228-uyarlariz-bir-seyler-fade": {},
@@ -1754,6 +1780,9 @@
 "t20261229-sancak-osmaniye": {},
 "t20261229-yeni-yil-konseri-izm-izmir": {},
 "t20261229-yeni-yil-konseri-mersin": {},
+"t20261230-yalin-bir-buyulu-istanbul": {
+"mekan": "Volkswagen Arena, Almanya'nın VfL Wolfsburg takımının iç saha maçlarını oynadığı stadyumdur."
+},
 "t20261231-aycin-asan-yilbasi": {},
 "t20270102-cem-adrian-kartal": {},
 "t20270102-emre-altug": {},
@@ -1770,6 +1799,7 @@
 "t20270105-suc-ve-ceza-usak": {},
 "t20270106-ayse-sicimoglu": {},
 "t20270106-kuyucakli-yusuf-aydin": {},
+"t20270106-lucia-di-lammermoor-istanbul": {},
 "t20270107-afife-istanbul-dob-istanbul": {},
 "t20270107-dus-payi-sinop": {},
 "t20270107-mario-frangoulis": {},
@@ -1789,13 +1819,18 @@
 "t20270108-meksika-acmazi-eskisehir": {},
 "t20270108-nafiye-mersin": {},
 "t20270108-palto-bitlis": {},
+"t20270108-palto-hakkari": {},
 "t20270108-pinhani-adiyaman": {},
 "t20270108-simge": {},
 "t20270108-suc-ve-ceza-burdur": {},
 "t20270108-teoman-kayseri": {},
+"t20270109-agustos-bocegi-ile-istanbul": {},
 "t20270109-dogu-demirkol-stand-antalya": {},
 "t20270109-english-open-mic-fade": {},
 "t20270109-fadil-aydin": {},
+"t20270109-fazil-say-2027-izmir": {
+"mekan": "Ahmed Adnan Saygun Sanat Merkezi, İzmir'in Konak ilçesinde bulunan, 2008 yılında hizmete girmiş kültür merkezidir."
+},
 "t20270109-hande-yener": {},
 "t20270109-hey-douglas-izmir": {},
 "t20270109-kuyucakli-yusuf-afyonkarahisar": {},
@@ -1804,6 +1839,9 @@
 "t20270109-timecraft-cocuk-tiya-bursa": {},
 "t20270109-uluslararasi-hologra-kahramanmaras": {},
 "t20270109-zeynep-ozyilmazel": {},
+"t20270110-aida-garifullina-murat-ankara": {
+"mekan": "Congresium Ankara veya eski adıyla ATO Congresium; Türkiye'nin başkenti Ankara'da bulunan çok amaçlı bir kongre ve gösteri salonu kompleksidir."
+},
 "t20270110-baba-canakkale": {},
 "t20270110-bejna-demir-fade": {},
 "t20270110-buyuk-afrika-sirki-karabuk": {},
@@ -1812,9 +1850,11 @@
 "t20270110-hologram-sirki-kilis": {},
 "t20270110-kirmizi-baslikli-kiz-manisa": {},
 "t20270110-kuyucakli-yusuf-denizli": {},
+"t20270110-muzeyyen-istanbul": {},
 "t20270110-olaganustu-bir-gece-adana": {
 "mekan": "Adana Büyükşehir Belediyesi Tiyatro Salonu, Türkiye'nin Adana kentinde bulunan bir tiyatro merkezidir."
 },
+"t20270110-palto-siirt": {},
 "t20270110-sefiller-ardahan": {},
 "t20270111-baba-balikesir": {},
 "t20270111-fatih-erkoc": {
@@ -1830,12 +1870,21 @@
 "t20270112-meksika-acmazi-yalova": {},
 "t20270112-ruh-okuzum-konya": {},
 "t20270113-ali-poyrazoglu-singi-izmir": {},
+"t20270113-candlelight-sezen-aksu-izmir": {},
 "t20270113-findikkiran-ankara-d-ankara": {},
 "t20270113-levent-yuksel": {},
 "t20270114-ali-congun-adliye-ca-kastamonu": {},
+"t20270114-hande-bizi-sezen-ankara": {
+"mekan": "Congresium Ankara veya eski adıyla ATO Congresium; Türkiye'nin başkenti Ankara'da bulunan çok amaçlı bir kongre ve gösteri salonu kompleksidir."
+},
+"t20270114-jekyll-hyde-bursa": {},
+"t20270114-teoman-konseri-diyarbakir": {},
 "t20270115-aysegul-aldinc-izmir": {},
+"t20270115-donusum-franz-kafka-balikesir": {},
 "t20270115-iki-basyapit-unutulm-antalya": {},
+"t20270115-taha-ercoskun-fade": {},
 "t20270115-touche-izmir": {},
+"t20270115-yaramazlar-sirki-cocuk-nigde": {},
 "t20270116-bulasikcilar-bursa": {},
 "t20270116-cevdet-bagca-igdir": {},
 "t20270116-demir-demirkan-ile-a-izmir": {
@@ -1843,16 +1892,22 @@
 "wp": "tr:Demir Demirkan"
 },
 "t20270116-iclal-aydin-ama-degi-bursa": {},
+"t20270116-nurettin-rencber-konseri-kahramanmaras": {},
+"t20270116-rojda-senses-konseri-hakkari": {},
 "t20270116-serdar-ortac-istanbul": {},
 "t20270116-sesler-salih-bademci-ankara": {},
 "t20270116-the-illusionist-enve-adana": {},
 "t20270117-cevdet-bagca-kars": {},
 "t20270117-cok-guzel-hareketler-izmir": {},
 "t20270117-dus-payi-konya": {},
+"t20270117-emre-aydin-konseri-gaziantep": {},
 "t20270117-etekler-ve-pantolonl-konya": {},
 "t20270117-seyfi-bey-kutahya": {},
 "t20270119-celik-aksaray": {},
 "t20270119-ozge-arslan-solo-kon-antalya": {},
+"t20270120-miray-akovaligil-ya-hatay": {},
+"t20270120-sabahat-akkiraz-konseri-sakarya": {},
+"t20270122-ummuhan-ozden-fade": {},
 "thelmalouise": {
 "imdb": "tt0103074",
 "konu": "Thelma ve Louise, 1991 yapımı bir yol filmidir. Senaryosunu  Callie Khouri'nin yazdığı filmin yönetmenliğini Ridley Scott üstlenmiştir. Başrol oyuncularından Geena Davis, \"Thelma\" karakterini, Susan Sarandon \"Louise\" karakterini, Harvey Keitel, filmin iki kadın karakterinin işlediği suçları aydınlatma çabasında olan bir dedektifi; Hal kerekterini, Michael Madsen Louise'in erkek arkadaşını, Christopher McDonald Thelma'nın eşini, Brad Pitt ise Thelma ve Louise'in yanlarına aldıkları otostopçuyu canlandırmıştır.\nDiğer bazı yol filmleriyle ve özellikle Alain Tanner'in yönettiği 1979 yapımı Messido",
@@ -1940,6 +1995,28 @@
 "Audrey Wells"
 ]
 },
+"v-2ailearasinda": {
+"imdb": "tt43350807",
+"konu": "2 Aile Arasında, yönetmenliğini Ozan Açıktan'ın, senaristliğini ise Gülse Birsel'in üstlendiği, komedi türündeki Türk sinema filmidir. Filmin başrollerinde Engin Günaydın, Demet Evgâr, Erdal Özyağcılar, Devrim Yakut, Fatih Artman, Ayta Sözeri, Gülse Birsel, Derya Karadaş, Devin Özgür Çınar, Deniz Hamzaoğlu, Su Kutlu, Şevket Çoruh ve Batuhan Bozkurt Yüzgüleç yer almaktadır. 2017 yapımı Aile Arasında'nın devamı niteliğindeki film, 4 Aralık 2026 tarihinde vizyona girmiştir.",
+"oyuncu": [
+"Demet Evgâr",
+"Gülse Birsel",
+"Engin Günaydın",
+"Derya Karadaş",
+"Erdal Özyağcılar",
+"Ayta Sözeri"
+],
+"sure": 137,
+"tur": [
+"komedi"
+],
+"ulke": [
+"Türkiye"
+],
+"yonetmen": [
+"Ozan Açıktan"
+]
+},
 "v-ebenezer": {
 "imdb": "tt38773219",
 "oyuncu": [
@@ -1961,6 +2038,28 @@
 ],
 "yonetmen": [
 "Ti West"
+]
+},
+"v-hayaletsarkisi": {
+"imdb": "tt36501204",
+"konu": "Hayalet Şarkısı Fatih Akın'ın senaryosunu yazdığı ve yönetmenliğini yaptığı 2026 yapımı bir Alman fantastik drama filmidir. Bir mezuniyet partisinde tanışan ve ilk görüşte âşık olan Farasha ve Faris'in hikâyesini anlatan film 18 Eylül 2026'da 74. San Sebastián Uluslararası Film Festivali'nde açılış filmi olarak dünya prömiyerini yaptı ve Altın İstiridye ödülü için yarıştı. 5 Kasım'da Warner Bros.",
+"oyuncu": [
+"Anna Bederke",
+"David Schütter",
+"Carlotta von Falkenhayn",
+"Eren Güvercin",
+"Mariam Dawoud"
+],
+"sure": 106,
+"tur": [
+"fantastik dram",
+"romantic drama"
+],
+"ulke": [
+"Almanya"
+],
+"yonetmen": [
+"Fatih Akın"
 ]
 },
 "v-hexe": {
