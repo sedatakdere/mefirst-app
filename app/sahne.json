@@ -1,21 +1,8 @@
 {
  "v": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-18",
  "note": "Me First Sahne & Perde. sahne: [id,ad,tur(tiyatro|konser|cocuk|standup|dans|opera),baslangic,bitis|'',saat|'',mekan,il,link,kisa not,gorsel]. vizyon: [id,Türkçe ad,özgün ad,vizyon tarihi,tür,tek satır (kendi cümlesi),link,afis]. afis: {film_id: afis url}",
  "sahne": [
-  [
-   "t20261117-cephedepiknik-ankara",
-   "Cephede Piknik",
-   "tiyatro",
-   "2026-11-17",
-   "2026-12-17",
-   "",
-   "Ankara Devlet Tiyatrosu (sahne belirtilmemiş)",
-   "Ankara",
-   "https://biletinial.com/tr-tr/tiyatro/cephede-piknik?cinemaBranchId=1246",
-   "Arrabal'ın absürt savaş oyunu, yön. Ergin Özdemir; 55 dakika.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cephede-piknik-202612613565747ece1dbdcd44a091dba1a12877086e.jpg"
-  ],
   [
    "t20261117-triyandafilis-ankara",
    "Sen de Gitme Triyandafilis",
@@ -82,19 +69,6 @@
    "https://www.evrensel.net/images/1280/upload/dosya/370490.jpg"
   ],
   [
-   "t20261207-sebiarus-konya",
-   "Şeb-i Arus – Hz. Mevlana'nın 753. Vuslat Yıldönümü",
-   "konser",
-   "2026-12-07",
-   "2026-12-17",
-   "",
-   "Mevlana Kültür Merkezi Sema Salonu",
-   "Konya",
-   "https://sebiarus.ktb.gov.tr/TR-383026/toren-programi.html",
-   "Sema ayinli uluslararası anma törenleri; 7 Aralık 18:00",
-   ""
-  ],
-  [
    "t20261210-carmina-burana-antalya",
    "Carmina Burana",
    "opera",
@@ -106,19 +80,6 @@
    "https://biletinial.com/tr-tr/opera-bale/carmina-burana-antalya-dob?cinemaBranchId=1271",
    "Orff'un kantatı koro ve dansla; 10, 12 ve 24 Aralık.",
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/carmina-burana-antalya-dob-2026107155141a766658c0c1497ca230ac06dc3c6cac.jpg"
-  ],
-  [
-   "t20261210-tosca-izmir",
-   "Tosca",
-   "opera",
-   "2026-12-10",
-   "2026-12-16",
-   "",
-   "İzmir Devlet Opera ve Balesi",
-   "İzmir",
-   "https://biletinial.com/tr-tr/mekan/izmir-devlet-opera-balesi",
-   "Puccini operası İZDOB repertuvarında, seçili günlerde.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/tosca-izmir-dob-20263231630807eabe7056bd40cdb3218b97a0ff075f.jpeg"
   ],
   [
    "t20261214-okulumuz-orman",
@@ -134,71 +95,6 @@
    "https://yenialanyacom.teimg.com/crop/1280x720/yenialanya-com/uploads/2026/11/ya-1795958130345.jpg"
   ],
   [
-   "t20261215-7-kocali-hurmuz-tiyatro",
-   "7 Kocalı Hürmüz - Tiyatro Kafe",
-   "tiyatro",
-   "2026-12-15",
-   "",
-   "19:30",
-   "Edirne Belediyesi Kültür Merkezi",
-   "Edirne",
-   "https://biletinial.com/tr-tr/tiyatro/yedikocali-hurmuz-atf",
-   "Sadık Şendil'in klasik komedisi, 21 kişilik kadroyla.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/7-kocali-hurmuz-tiyatro-kafe-20269121317491747a7f837c74db8a713e050871035e5.jpg"
-  ],
-  [
-   "t20261215-destanlarin-dansi",
-   "Destanların Dansı",
-   "dans",
-   "2026-12-15",
-   "",
-   "20:00",
-   "Kocaeli Kongre Merkezi",
-   "Kocaeli",
-   "https://biletinial.com/tr-tr/muzik/destanlarin-dansi?cinemaBranchId=16305",
-   "Türk destanlarını müzik ve dansla anlatan gösteri, 7+.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/destanlarin-dansi-20252102127cc50a68b3b5847ecb43848eaab183c58.jpg"
-  ],
-  [
-   "t20261215-eser-yenenler-ile-itiraf",
-   "Eser Yenenler ile İtiraf Et",
-   "standup",
-   "2026-12-15",
-   "",
-   "20:00",
-   "Çorlu Ünal Baysan Kültür Merkezi",
-   "Tekirdağ",
-   "https://biletinial.com/tr-tr/tiyatro/eser-yenenler-ile-itiraf-et",
-   "Seyirci itiraflarından doğan doğaçlama komedi gösterisi.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/eser-yenenler-ile-itiraf-et-202581893823a6e07943b88d4c388ff9e6c167e63b21.png"
-  ],
-  [
-   "t20261215-findikkiran-antdob-antalya",
-   "Fındıkkıran (Antalya DOB)",
-   "opera",
-   "2026-12-15",
-   "",
-   "20:00",
-   "Antalya Haşim İşcan K.M. Opera Sahnesi",
-   "Antalya",
-   "https://sanatcepte.com/etkinlik/etkinlik-detay/findikkiran-antdob",
-   "Bale 17 ve 19 Aralık'ta da sahnelenecek.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/findikkiran-antalya-dob-2025119124751a8dda184bf1248e0b6b880ddafe178a7.jpg"
-  ],
-  [
-   "t20261215-mahser-i-cumbus-corum",
-   "Mahşer-i Cümbüş",
-   "tiyatro",
-   "2026-12-15",
-   "",
-   "20:00",
-   "Çorum Devlet Tiyatrosu",
-   "Çorum",
-   "https://www.biletix.com/etkinlik/5LWFE/TURKIYE/tr/mahser-i-cumbus-15-12-2026-corum",
-   "Türkiye'nin öncü doğaçlama tiyatro ekibi Çorum'da.",
-   "https://www.biletix.com/static/images/live/event/eventimages/26su_mehsericumbusnew.png"
-  ],
-  [
    "t20261215-nizamulmulk",
    "Nizamülmülk",
    "tiyatro",
@@ -210,318 +106,6 @@
    "https://www.haberekspres.com.tr/izmir-devlet-tiyatrosu-aralik-ayi-programini-acikladi",
    "İzmir Devlet Tiyatrosu; 19 Aralık'ta 15:00'te ek gösteri.",
    "https://habereksprescomtr.teimg.com/crop/1280x720/haberekspres-com-tr/uploads/2026/11/144438347-1600775959586-gfhfghfgh.webp"
-  ],
-  [
-   "t20261215-sefiller-ordu",
-   "Sefiller",
-   "tiyatro",
-   "2026-12-15",
-   "",
-   "20:00",
-   "Ordu Atatürk Kültür Merkezi",
-   "Ordu",
-   "https://iticket.com.tr/en/events/theatre/ordu/sefiller-tiyatrosu-15-aralik-ordu-bilet",
-   "Victor Hugo'nun ölümsüz eseri Ordu seyircisiyle buluşuyor.",
-   "https://cdn.iticket.com.tr/cdn-cgi/image/width=1400,height=470,quality=92,format=auto/event/cover/5ZWIMMGsEwzYN4l0lyIT6c4mWVjZkONIhm8UZdRE.jpg"
-  ],
-  [
-   "t20261215-saticinin-olumu-istanbul",
-   "Satıcının Ölümü",
-   "tiyatro",
-   "2026-12-15",
-   "2026-12-17",
-   "20:30",
-   "Zorlu PSM Turkcell Sahnesi",
-   "İstanbul",
-   "https://www.zorlupsm.com/etkinlikler/turkcell-sahnesi",
-   "Arthur Miller klasiği; Willy Loman rolünde Halit Ergenç",
-   "https://www.zorlupsm.com/medium/Activity/Image/a799d624-2e3d-4382-a205-3ce0fcc81f7a"
-  ],
-  [
-   "t20261215-yeni-turku-konseri-artvin",
-   "Yeni Türkü Konseri",
-   "konser",
-   "2026-12-15",
-   "",
-   "20:30",
-   "Artvin Nihat Gökyiğit Kongre Merkezi",
-   "Artvin",
-   "https://biletinial.com/tr-tr/muzik/yeni-turku-fthaydnypm?cinemaBranchId=17171",
-   "Yeni Türkü sevilen şarkılarıyla Artvin'de",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yeni-turku-konseri-2023213154926.jpg"
-  ],
-  [
-   "t20261215-amadeus-eskisehir",
-   "Amadeus - Veda Turnesi",
-   "tiyatro",
-   "2026-12-15",
-   "2026-12-16",
-   "",
-   "Atatürk Kültür Sanat ve Kongre Merkezi",
-   "Eskişehir",
-   "https://biletinial.com/tr-tr/tiyatro/amadeus-piu",
-   "Peter Shaffer'ın oyunu veda turnesiyle Eskişehir'de.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/amadeus-2026941627409175b20963ef4e5ea65a24f82669603b.jpg"
-  ],
-  [
-   "t20261215-ersin-korkut-sanliurfa",
-   "Ersin Korkut - Ben mi Yapmışım?",
-   "standup",
-   "2026-12-15",
-   "",
-   "",
-   "Mehmet Akif İnan Konferans Salonu (Urfa City AVM)",
-   "Şanlıurfa",
-   "https://biletinial.com/tr-tr/tiyatro/ben-mi-yapmisim?cinemaBranchId=16398",
-   "Ersin Korkut'un tek kişilik gösterisi.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ben-mi-yapmisim-20269241131262d300f571d554b8885b153340112a727.jpg"
-  ],
-  [
-   "t20261215-la-boheme-mersin",
-   "La Bohème",
-   "opera",
-   "2026-12-15",
-   "",
-   "",
-   "Mersin Kültür Merkezi",
-   "Mersin",
-   "https://biletinial.com/tr-tr/mekan/mersin-devlet-opera-balesi",
-   "Puccini operası.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/la-boheme-mersin-dob-2024122311314691dc9e86114148b4b2dc95ac9fe5f465.jpg"
-  ],
-  [
-   "t20261215-ozgur-turhan-eskisehir",
-   "Özgür Turhan - Yepyenisi",
-   "standup",
-   "2026-12-15",
-   "",
-   "",
-   "Hasan Polatkan Kültür Merkezi",
-   "Eskişehir",
-   "https://biletinial.com/tr-tr/tiyatro/ozgur-turhan-yepyenisi",
-   "",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozgur-turhan-yepyenisi-2026130175056babb6b85a98147238ce997fcc8092e0f.jpg"
-  ],
-  [
-   "t20261216-nazim-erzincan",
-   "Nazım",
-   "tiyatro",
-   "2026-12-16",
-   "",
-   "19:00",
-   "Erzincan Belediyesi Kültür Sanat Merkezi",
-   "Erzincan",
-   "https://biletinial.com/tr-tr/tiyatro/nazim?cinemaBranchId=16268",
-   "Nazım Hikmet'in şiir ve mektuplarından canlı müzikli oyun",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/46266/Kapak-1517b5cff48b44569f8e04b90cb8c9b9.jpg"
-  ],
-  [
-   "t20261216-havva",
-   "Havva",
-   "tiyatro",
-   "2026-12-16",
-   "",
-   "20:00",
-   "Sinop Kültür Merkezi",
-   "Sinop",
-   "https://biletinial.com/tr-tr/tiyatro/havva?cinemaBranchId=16382",
-   "Sinem Koşar'ın yazıp oynadığı tragikomik tek kişilik oyun.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/havva-2024213173311140d034167fb422a8b1df348fcfc52c5.jpg"
-  ],
-  [
-   "t20261216-mahser-i-cumbus-tokat",
-   "Mahşer-i Cümbüş",
-   "tiyatro",
-   "2026-12-16",
-   "",
-   "20:00",
-   "Tokat 26 Haziran Atatürk Kültür Merkezi",
-   "Tokat",
-   "https://www.biletix.com/etkinlik/5LWFF/DIGER/tr/mahser-i-cumbus-16-12-2026-tokat",
-   "Doğaçlama tiyatronun sevilen ekibi Tokat'ta",
-   "https://www.biletix.com/static/images/live/event/eventimages/mahsericumbus-31226-su.png"
-  ],
-  [
-   "t20261216-morkomedyen-stand-up",
-   "Morkomedyen Stand Up",
-   "standup",
-   "2026-12-16",
-   "",
-   "20:00",
-   "Lüleburgaz Yıldızları Sanat Merkezi Cahit Irgat",
-   "Kırklareli",
-   "https://biletinial.com/tr-tr/tiyatro/morkomedyen",
-   "Murat Genç'in stand-up gösterisi.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/morkomedyen-stand-up-2026515174733de703e5bfd064e94b182e81450b82a03.jpg"
-  ],
-  [
-   "t20261216-ozlemkosif-izmir",
-   "Özlem Kosif – Hayatım Yanlış Anlama",
-   "standup",
-   "2026-12-16",
-   "",
-   "20:00",
-   "Karşıyaka Belediyesi Hikmet Şimşek Sanat Merkezi",
-   "İzmir",
-   "https://biletinial.com/tr-tr/tiyatro/izmir",
-   "",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozlem-kosif-hayatim-yanlis-anlama-2026108171847705b0c4372b848b6be9fc2e5f69c4c85.jpg"
-  ],
-  [
-   "t20261216-piyango-fade",
-   "Piyango",
-   "tiyatro",
-   "2026-12-16",
-   "",
-   "20:00",
-   "FADE Stage & Coffee, Çankaya",
-   "Ankara",
-   "https://www.biletix.com/mekan/06059/TURKIYE/tr",
-   "Oyunu çark ve tombala toplarının seçtiği doğaçlama.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/piyango-202693017162758e4dab8900845bebfd13e4d6540534e.jpg"
-  ],
-  [
-   "t20261216-ayna-edirne",
-   "Ayna Konseri",
-   "konser",
-   "2026-12-16",
-   "",
-   "20:30",
-   "Edirne Belediyesi AKM Konservatuvar Binası",
-   "Edirne",
-   "https://biletinial.com/tr-tr/muzik/ayna-konserii",
-   "Ayna sevilen şarkılarıyla sahnede",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ayna-konseri-20258291439432127eec3c7ed49268e8cc2b7087be819.jpg"
-  ],
-  [
-   "t20261216-bu-hikaye-senden-uzun-osman-hatay",
-   "Bu Hikaye Senden Uzun Osman",
-   "tiyatro",
-   "2026-12-16",
-   "",
-   "20:30",
-   "İskenderun TED Koleji",
-   "Hatay",
-   "https://www.biletix.com/etkinlik/5STEV/TURKIYE/en/art-bu-hikaye-senden-uzun-osman-16-12-2026-hatay",
-   "Şenay Gürler'in sahnelediği oyun İskenderun'da",
-   "https://www.biletix.com/static/images/live/event/eventimages/5STDC-osman1304.png"
-  ],
-  [
-   "t20261216-erkek-akli-isparta",
-   "Erkek Aklı Oksimoron",
-   "standup",
-   "2026-12-16",
-   "",
-   "20:30",
-   "Isparta Belediyesi Kültür Merkezi Gül Salonu",
-   "Isparta",
-   "https://biletinial.com/tr-tr/tiyatro/erkek-akli-oksimoron-tyndn",
-   "Emre Karayel'in 'Kadınlar ne ister?' komedi gösterisi.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/erkek-akli-oksimoron-202495161754bdc25e84a59744558aad54b0eb55240e.jpg"
-  ],
-  [
-   "t20261216-ersin-korkut-diyarbakir",
-   "Ersin Korkut - Ben mi Yapmışım?",
-   "standup",
-   "2026-12-16",
-   "",
-   "20:30",
-   "Diyarbakır Sezai Karakoç Kültür ve Kongre Merkezi",
-   "Diyarbakır",
-   "https://www.biletix.com/etkinlik/5ORE9/TURKIYE/tr/ersin-korkut-ben-mi-yapmisim-16-12-2026-diyarbakir",
-   "Ersin Korkut'un yeni tek kişilik komedi gösterisi",
-   "https://www.biletix.com/static/images/live/event/eventimages/5ORD0-ekorkut-1920.png"
-  ],
-  [
-   "t20261216-musti-kusti-stand-up-yen-yalova",
-   "Musti Kusti - Stand Up (Yeni Gösteri)",
-   "standup",
-   "2026-12-16",
-   "",
-   "20:30",
-   "Yalova Halk Eğitim Merkezi Konferans Salonu",
-   "Yalova",
-   "https://biletinial.com/tr-tr/tiyatro/musti-kusti-stand-up-yeni-gosteri",
-   "Musti Kusti yeni stand-up gösterisinin Yalova durağı",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/musti-kusti-stand-up-yeni-gosteri-202641202735c5ba9d166ba14d25a04fc642d8128cc0.jpg"
-  ],
-  [
-   "t20261216-kurtulus-kus-mest-of-ara",
-   "Kurtuluş Kuş - Mest of Arabesq",
-   "konser",
-   "2026-12-16",
-   "",
-   "22:00",
-   "Bursa Hayal Kahvesi",
-   "Bursa",
-   "https://bilettakvimi.com/bursa/kurtulus-kus-mest-of-arabesq-16-aralik-2026",
-   "Kurtuluş Kuş'tan arabesk şarkılar gecesi.",
-   "https://www.biletix.com/static/images/live/event/groupimages/5ZRV1kurtuls-26sugrp.jpg"
-  ],
-  [
-   "t20261216-ali-congun-kahramanmaras",
-   "Ali Congun - Adliye Çayı",
-   "standup",
-   "2026-12-16",
-   "",
-   "",
-   "Mehmet Akif Ersoy Kültür Merkezi",
-   "Kahramanmaraş",
-   "https://biletinial.com/tr-tr/tiyatro/ali-congun-adliye-cayi-stand-up?cinemaBranchId=17585",
-   "Ali Congun Adliye Çayı stand-up gösterisiyle Kahramanmaraş'ta.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ali-congun-adliye-cayi-stand-up-20251127135242b8fdd6e9cdc444b5a886dff92ddc9b45.jpg"
-  ],
-  [
-   "t20261216-lumera-sezen-aksu-antalya",
-   "Lumera - Sezen Aksu Şarkıları",
-   "konser",
-   "2026-12-16",
-   "",
-   "",
-   "Antalya AKM Aspendos Salonu",
-   "Antalya",
-   "https://biletinial.com/tr-tr/muzik/lumera-trio-sezen-aksu-sarkilari",
-   "Sezen Aksu şarkılarından oluşan bir konser.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/lumera-trio-sezen-aksu-sarkilari-202682913123442a82d42ccab4ddcaee1b29391375e1a.jpg"
-  ],
-  [
-   "t20261216-plastik-asklar-zonguldak",
-   "Plastik Aşklar",
-   "tiyatro",
-   "2026-12-16",
-   "",
-   "",
-   "BEÜ Sezai Karakoç Konferans Salonu",
-   "Zonguldak",
-   "https://biletinial.com/tr-tr/tiyatro/plastik-asklar",
-   "Oya Başar ve Begüm Birgören'li Hıdırellez komedisi.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/plastik-asklar-oya-basar-begum-birgoren-ort-20261022173332967e4a6179e44000b7c4a8ee0dfc748d.jpg"
-  ],
-  [
-   "t20261216-triggerfinger-izmir",
-   "Triggerfinger",
-   "konser",
-   "2026-12-16",
-   "",
-   "",
-   "SoldOut Performance Hall",
-   "İzmir",
-   "https://www.songkick.com/concerts/43484762-triggerfinger-at-soldout-performance-hall",
-   "Belçikalı rock üçlüsü; kapılar 21:00.",
-   "https://www.biletix.com/static/images/live/event/eventimages/5BLA6-BU27.png"
-  ],
-  [
-   "t20261217-nazim",
-   "Nazım",
-   "tiyatro",
-   "2026-12-17",
-   "",
-   "19:00",
-   "Gümüşhane Kültür Merkezi",
-   "Gümüşhane",
-   "https://biletinial.com/tr-tr/tiyatro/nazim?cinemaBranchId=6171",
-   "Nazım Hikmet'i anlatan müzikli tek kişilik oyun; Ahmet Erdem Kayalı.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/nazim-202522417332fa9073474b914a63be982cff9c79a82c.png"
   ],
   [
    "t20261217-beyaz-sivas-dt-sivas",
@@ -550,19 +134,6 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/karar-van-dt-202611271645476e82aabb80d2409996004c4a94c0cd6c.jpeg"
   ],
   [
-   "t20261217-evgeny-grinko",
-   "Evgeny Grinko",
-   "konser",
-   "2026-12-17",
-   "",
-   "20:00",
-   "Diyarbakır Sezai Karakoç Kültür ve Kongre Merkezi",
-   "Diyarbakır",
-   "https://bilettakvimi.com/diyarbakir/evgeny-grinko-17-aralik-2026",
-   "Rus besteci-piyanist Evgeny Grinko'nun piyano konseri.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/evgeny-grinko-202482211565621b6a7d9a50b40ad80698fc44f0adb09.jpg"
-  ],
-  [
    "t20261217-faust-idob-istanbul",
    "Faust (İDOB)",
    "opera",
@@ -574,32 +145,6 @@
    "https://akmistanbul.gov.tr/tr/etkinlik/faust-tiyatro",
    "Gounod operası; 17, 23, 24 ve 26 Aralık (26'sı 15:00)",
    "https://cdn.akmistanbul.gov.tr/other/faust-400x250-yatay.png"
-  ],
-  [
-   "t20261217-koma-amed-sanliurfa",
-   "Koma Amed",
-   "konser",
-   "2026-12-17",
-   "",
-   "20:00",
-   "Mehmet Akif İnan Konferans Salonu (Urfa City AVM)",
-   "Şanlıurfa",
-   "https://biletinial.com/tr-tr/muzik/koma-amed?cinemaBranchId=16398",
-   "Kürtçe halk ezgileri ve besteleriyle Koma Amed; tükendi.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/koma-amed-2026112103225a58f857b7bd94e118364cdd3496cd350.png"
-  ],
-  [
-   "t20261217-mahser-i-cumbus",
-   "Mahşer-i Cümbüş",
-   "tiyatro",
-   "2026-12-17",
-   "",
-   "20:00",
-   "Samsun Büyükşehir Belediyesi Atakum Sanat Merkezi",
-   "Samsun",
-   "https://biletinial.com/tr-tr/tiyatro/mahseri-cumbus-sanart",
-   "Doğaçlama komedi gösterisi.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/mahseri-cumbus-20269171439106a03e9b6722f4cc2aa063d298d30934e.jpg"
   ],
   [
    "t20261217-on-ikinci-gece",
@@ -615,30 +160,17 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/on-ikinci-gece-kocaeli-buyuksehir-20261031185339759cb1fd9cdb4b8da9777feed1cccd04.jpg"
   ],
   [
-   "t20261217-yarim-akillar-fade",
-   "Yarım Akıllar Tam Kalpler",
-   "tiyatro",
-   "2026-12-17",
+   "t20261218-mavi-dostlar-bingol",
+   "Mavi Dostlar",
+   "cocuk",
+   "2026-12-18",
    "",
-   "20:00",
-   "FADE Stage & Coffee, Çankaya",
-   "Ankara",
-   "https://www.biletix.com/mekan/06059/TURKIYE/tr",
-   "",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yarim-akillilar-tam-kalpler-2026869342752ec7646be0844d38c07761c184aa9a5.jpg"
-  ],
-  [
-   "t20261217-kurk-mantolu-madonna-aksaray",
-   "Kürk Mantolu Madonna",
-   "tiyatro",
-   "2026-12-17",
-   "",
-   "20:30",
-   "Aksaray Somuncu Baba Kültür Merkezi",
-   "Aksaray",
-   "https://biletinial.com/tr-tr/tiyatro/kurk-mantolu-madonna-aygun?cinemaBranchId=37403",
-   "Sabahattin Ali romanından sahne uyarlaması",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kurk-mantolu-madonna-aygun-202511141440431faf4f529a8b432e89fd5991035fbea0.png"
+   "16:30",
+   "Bingöl Belediyesi Konferans Salonu",
+   "Bingöl",
+   "https://eventpal.co/bingol/etkinlikler/mavi-dostlar--tI5QBmTP",
+   "Bingöl'de çocuklar için aile oyunu; hafta sonu öncesi minikler için keyifli bir seçenek.",
+   "https://cdn.eventpal.co/images/event/biletinial-0274387a1e56c43dc01fd2bd.webp"
   ],
   [
    "t20261218-palto",
@@ -664,7 +196,7 @@
    "Muş",
    "https://eventpal.co/mus/etkinlikler/bir-idam-mahkumunun-son-gunu--Xdizdsi1",
    "Victor Hugo'nun klasiğinden dram",
-   ""
+   "https://cdn.eventpal.co/images/event/biletinial-4e8ec52ff2b2ad52473572dd.webp"
   ],
   [
    "t20261218-tartuffe-diyarbakir",
@@ -898,7 +430,20 @@
    "Ankara",
    "https://www.biletix.com/mekan/06059/TURKIYE/tr",
    "TuzBiber gecesi; Farabi Sokak'taki sahne kafede.",
-   ""
+   "https://tuzbiberstandup.com/_next/image?url=http%3A%2F%2Flocalhost%3A1342%2Fuploads%2Fumutcan_arslan_websize_32b9e9ff55.png&w=1080&q=75"
+  ],
+  [
+   "t20261218-ebru-gundes-beraber-istanbul",
+   "Ebru Gündeş - Beraber Söylüyoruz",
+   "konser",
+   "2026-12-18",
+   "2026-12-19",
+   "21:00",
+   "Volkswagen Arena",
+   "İstanbul",
+   "https://www.biletix.com/etkinlik/55AU5/TURKIYE/tr/ebru-gundes-beraber-soyluyoruz-18-12-2026-istanbul",
+   "Ebru Gündeş iki akşam üst üste sevilen şarkılarını seyirciyle birlikte söylüyor.",
+   "https://www.biletix.com/static/images/live/event/eventimages/55AL7_19201080.png"
   ],
   [
    "t20261218-feridun-duzagac",
@@ -940,6 +485,19 @@
    "https://jjticketingstorage.blob.core.windows.net/content/83f5b097-743d-4c3f-a403-ff5a4d92e1ce.jpg"
   ],
   [
+   "t20261219-notalarim-nereye-dustu-istanbul",
+   "Notalarım Nereye Düştü? (Çocuk Etkinliği)",
+   "cocuk",
+   "2026-12-19",
+   "",
+   "13:00",
+   "CRR Konser Salonu",
+   "İstanbul",
+   "https://www.biletix.com/etkinlik/5CRSO/TURKIYE/tr/notalarim-nereye-dustu-cocuk-etkinligi-19-12-2026-istanbul",
+   "6-11 yaş çocuklar için CRR'de müzikle tanışma etkinliği.",
+   "https://www.biletix.com/static/images/live/event/eventimages/crr19aralik-26su.png"
+  ],
+  [
    "t20261219-cocuk-sirki-sinop",
    "Çocuk Sirki",
    "cocuk",
@@ -977,6 +535,19 @@
    "https://biletinial.com/tr-tr/tiyatro/kucuk-prens-arkadaslari",
    "Küçük Prens'in dans ve şarkılarla çocuklara uyarlanan müzikli oyunu",
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-prens-ve-arkadaslari-deniz-2025820927302ac9994e568a4696a79215885b4b85fd.jpeg"
+  ],
+  [
+   "t20261219-nevzat-can-unsal-fade",
+   "Nevzat Can Ünsal Tek Kişilik Stand Up",
+   "standup",
+   "2026-12-19",
+   "",
+   "19:00",
+   "FADE Stage & Coffee, Çankaya",
+   "Ankara",
+   "https://www.biletix.com/mekan/06059/TURKIYE/tr",
+   "6 ve 23 Ocak 19:00 seansları da var",
+   "https://cdn.biletsirasi.com/images/jpegs/nevzat-can-unsal-tek-kisilik-212-HZvoIT.jpeg"
   ],
   [
    "t20261219-simyaci",
@@ -1226,6 +797,32 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/super-patiler-caliskan-yapim-20269318499cf71086f821446d8a2bae74f044ba40b.png"
   ],
   [
+   "t20261220-hayal-adasi-muzikali-tekirdag",
+   "Hayal Adası Müzikali",
+   "cocuk",
+   "2026-12-20",
+   "",
+   "13:30",
+   "Çorlu Memduh Şevket Esendal Sahnesi",
+   "Tekirdağ",
+   "https://eventpal.co/tekirdag/etkinlikler/hayal-adasi-muzikali--3szjzjxX",
+   "Çocuklar için şarkılı, renkli bir müzikal; pazar öğleden sonra aile programı.",
+   "https://cdn.eventpal.co/images/event/biletinial-a25d0faed402a7d483eb45b4.webp"
+  ],
+  [
+   "t20261220-the-nutcracker-findikkiran-ankara",
+   "The Nutcracker (Fındıkkıran Balesi) - Gürcistan Devlet Balesi",
+   "opera",
+   "2026-12-20",
+   "",
+   "14:30",
+   "Congresium Ankara",
+   "Ankara",
+   "https://www.biletix.com/etkinlik/5PE27/IZMIR/tr/the-nutcracker-findikkiran-balesi-20-12-2026-ankara",
+   "Gürcistan Devlet Balesi'nden Fındıkkıran; 14:30 ve 19:30 gösterimleri.",
+   "https://www.biletix.com/static/images/live/event/eventimages/nutcrackerank_guncel_19201080_27112026.png"
+  ],
+  [
    "t20261220-sezuanin-iyi-insani-fade",
    "Sezuan'ın İyi İnsanı",
    "tiyatro",
@@ -1236,7 +833,7 @@
    "Ankara",
    "https://www.biletix.com/mekan/06059/TURKIYE/tr",
    "Brecht'in klasiği küçük sahnede",
-   ""
+   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sezuanin-iyi-insani-2026123152129d8118a72cdb1467992cbee3a38410461.jpg"
   ],
   [
    "t20261220-melis-fis",
@@ -1249,7 +846,7 @@
    "Kayseri",
    "https://kayserietkinlik.net/melis-fis-konseri",
    "Melis Fis'in Kayseri konseri.",
-   ""
+   "https://kayserietkinlik.net/uploads/etkinlikler/bubilet-1789856638-1727.jpg"
   ],
   [
    "t20261220-cem-eren-ozturk-erte-fade",
@@ -1379,7 +976,7 @@
    "Ankara",
    "https://www.biletix.com/mekan/06059/TURKIYE/tr",
    "TuzBiber gecesi; Farabi Sokak'taki sahne kafede.",
-   ""
+   "https://tuzbiberstandup.com/_next/image?url=http%3A%2F%2Flocalhost%3A1342%2Fuploads%2Femrecan_websize_a10e1d302b.png&w=1080&q=75"
   ],
   [
    "t20261220-seksendort-konya",
@@ -1483,7 +1080,7 @@
    "Ankara",
    "https://www.biletix.com/mekan/06059/TURKIYE/tr",
    "",
-   ""
+   "https://bilettakvimi.com/uploads/events/71/71e264c2d4df84279e4ecf6be2bb299c.png"
   ],
   [
    "t20261221-kuyucakli-yusuf-trabzon",
@@ -1681,6 +1278,19 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/romeo-ve-juliet-manisa-bb-2025925131328a12ec5e6f49f41a68cb3b8c7d6b1cf06.jpg"
   ],
   [
+   "t20261223-yalanci-araniyor-bingol",
+   "Yalancı Aranıyor",
+   "tiyatro",
+   "2026-12-23",
+   "",
+   "19:00",
+   "Bingöl Belediyesi Konferans Salonu",
+   "Bingöl",
+   "https://eventpal.co/bingol/etkinlikler/yalanci-araniyor--Cj0dNGLM",
+   "Bingöl'de güldüren bir komedi oyunu; uygun fiyatlı akşam tiyatrosu.",
+   "https://cdn.eventpal.co/images/event/biletinial-f22ab2e67fe262bcb56eb9b6.webp"
+  ],
+  [
    "t20261223-ask-listesi-antalya",
    "Aşk Listesi",
    "tiyatro",
@@ -1692,6 +1302,19 @@
    "https://biletinial.com/tr-tr/tiyatro/ask-listesi-",
    "Bir hediyeyle hayatı değişen iki arkadaşın ideal partner listesi komedisi",
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ask-listesi-2024101893724e240f091bcb44790b79f4c3dcdebe5e1.jpg"
+  ],
+  [
+   "t20261223-haybeden-gercekustu-bayburt",
+   "Haybeden Gerçeküstü Aşk",
+   "tiyatro",
+   "2026-12-23",
+   "",
+   "20:00",
+   "Bayburt Belediyesi Çoruh Kültür Merkezi",
+   "Bayburt",
+   "https://biletinial.com/tr-tr/tiyatro/haybeden-gercekustu-ask-kyb",
+   "Yılmaz Erdoğan kitabından iki kişilik komedi",
+   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/haybeden-gercekustu-ask-kyb-202512181429315cb18e77826340278a36865e75d6d492.jpg"
   ],
   [
    "t20261223-himiko-trio-bursa",
@@ -1720,17 +1343,17 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ihsan-gorgulu-stand-up-2026111717340932fafe259f44f749ba68b000732f5cc.jpg"
   ],
   [
-   "t20261223-haybeden-gercekustu-bayburt",
-   "Haybeden Gerçeküstü Aşk",
+   "t20261223-baba-haluk-bilginer-istanbul",
+   "Baba - Haluk Bilginer",
    "tiyatro",
    "2026-12-23",
-   "",
-   "20:00",
-   "Bayburt Belediyesi Çoruh Kültür Merkezi",
-   "Bayburt",
-   "https://biletinial.com/tr-tr/tiyatro/haybeden-gercekustu-ask-kyb",
-   "Yılmaz Erdoğan kitabından iki kişilik komedi",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/haybeden-gercekustu-ask-kyb-202512181429315cb18e77826340278a36865e75d6d492.jpg"
+   "2026-12-24",
+   "20:30",
+   "Caddebostan Kültür Merkezi Büyük Salon",
+   "İstanbul",
+   "https://www.biletix.com/etkinlik/52738/TURKIYE/tr/baba-haluk-bilginer-23-12-2026-istanbul",
+   "Haluk Bilginer'in tek perdelik oyunu Baba iki akşam Caddebostan'da.",
+   "https://www.biletix.com/static/images/live/event/eventimages/52694-28-8-26.png"
   ],
   [
    "t20261223-ozgur-turhan-duzce",
@@ -1785,6 +1408,19 @@
    "https://iticket.com.tr/og/event/serdar-ortac-konseri-aralik-bolu-bilet.jpg?c=konser&lang=tr&v=e1.1stxfbg"
   ],
   [
+   "t20261223-bana-normal-fade",
+   "Bana Normal",
+   "tiyatro",
+   "2026-12-23",
+   "",
+   "",
+   "FADE Stage & Coffee, Çankaya",
+   "Ankara",
+   "https://www.biletix.com/mekan/06059/TURKIYE/tr",
+   "Saat için Biletix sayfasına bakın.",
+   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bana-normal-202511111721394f22adf3b16241c18ce534688207018b.jpg"
+  ],
+  [
    "t20261223-faust-zonguldak",
    "Faust",
    "tiyatro",
@@ -1809,19 +1445,6 @@
    "https://kayserietkinlik.net/sahane-pazar-sahnede",
    "Şahane Pazar ekibinin canlı komedi gösterisi.",
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sahane-pazar-sahnede-2026831103636b0b51ca5446e4f9aba147d1142698401.png"
-  ],
-  [
-   "t20261223-bana-normal-fade",
-   "Bana Normal",
-   "tiyatro",
-   "2026-12-23",
-   "",
-   "",
-   "FADE Stage & Coffee, Çankaya",
-   "Ankara",
-   "https://www.biletix.com/mekan/06059/TURKIYE/tr",
-   "Saat için Biletix sayfasına bakın.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bana-normal-202511111721394f22adf3b16241c18ce534688207018b.jpg"
   ],
   [
    "t20261224-cizmeli-kedi-rize",
@@ -1980,6 +1603,19 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/piraye-2021910134333.jpg"
   ],
   [
+   "t20261224-romeo-juliet-aksaray",
+   "Romeo & Juliet",
+   "tiyatro",
+   "2026-12-24",
+   "",
+   "20:00",
+   "Aksaray Somuncu Baba Kültür Merkezi",
+   "Aksaray",
+   "https://www.bubilet.com.tr/aksaray/etkinlik/romeo-juliet",
+   "Taner Cindoruk'un Shakespeare uyarlaması",
+   "https://cdn.bubilet.com.tr/cdn-cgi/image/width=1200,quality=100,format=auto/files/Etkinlik/romeo-juliet-20260921064245386-7561d28b0fc5.jpg"
+  ],
+  [
    "t20261224-sefiller",
    "Sefiller",
    "tiyatro",
@@ -1993,17 +1629,17 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sefiller-sek-202610201656587f7066cb23a3452faac36f957f751d15.jpg"
   ],
   [
-   "t20261224-romeo-juliet-aksaray",
-   "Romeo & Juliet",
+   "t20261224-yabanci-siirt",
+   "Yabancı",
    "tiyatro",
    "2026-12-24",
    "",
    "20:00",
-   "Aksaray Somuncu Baba Kültür Merkezi",
-   "Aksaray",
-   "https://www.bubilet.com.tr/aksaray/etkinlik/romeo-juliet",
-   "Taner Cindoruk'un Shakespeare uyarlaması",
-   "https://cdn.bubilet.com.tr/cdn-cgi/image/width=1200,quality=100,format=auto/files/Etkinlik/romeo-juliet-20260921064245386-7561d28b0fc5.jpg"
+   "Siirt Barosu Av. Tahir Elçi Konferans Salonu",
+   "Siirt",
+   "https://eventpal.co/en/siirt/events/yabanci--BphJgk6h",
+   "Camus'nün romanından uyarlanan tek perdelik, düşündüren bir oyun.",
+   "https://cdn.eventpal.co/images/event/passo-882632d7a0d83410a058beae.webp"
   ],
   [
    "t20261224-ask-listesi-sakarya",
@@ -2028,8 +1664,8 @@
    "FADE Stage & Coffee, Çankaya",
    "Ankara",
    "https://www.biletix.com/mekan/06059/TURKIYE/tr",
-   "Dört komedyenli stand-up gecesi; 31 Aralık 20:30 yılbaşı seansı da var.",
-   ""
+   "4 komedyen bir arada; 31 Ara 20:30 seansı da var",
+   "https://bilettakvimi.com/uploads/events/4b/4b15f481d3d1baf7ddd140a4d7b75668.jpg"
   ],
   [
    "t20261225-7-kocali-hurmuz-muzikali-canakkale",
@@ -2058,6 +1694,19 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/harrys-magic-symphony-202611315103121e8d0c354d44bd087df823a5691c99c.jpg"
   ],
   [
+   "t20261225-idso-yeni-yil-izmir",
+   "İDSO Yeni Yıl Konseri: Viyana'dan Yeni Yıl Esintileri",
+   "konser",
+   "2026-12-25",
+   "",
+   "20:00",
+   "Ahmed Adnan Saygun Sanat Merkezi Büyük Salon",
+   "İzmir",
+   "https://www.aassm.org.tr/tr/Etkinlikler/Detay/-1815996683",
+   "Strauss, Lehár, Kálmán eserleriyle Viyana tarzı yeni yıl konseri; şef Ola Rudner.",
+   "https://kultursanatapi.izmir.bel.tr/uploads/event/26-11-23/ffb6a83f-ea00-4e1b-bee1-f901b388b278-wllfes1y.jpeg"
+  ],
+  [
    "t20261225-karanlikta-kumpas-ordu",
    "Karanlıkta Kumpas",
    "tiyatro",
@@ -2069,6 +1718,19 @@
    "https://www.biletix.com/etkinlik/5LWA9/TURKIYE/tr/karanlikta-kumpas-25-12-2026-ordu",
    "Şafak Sezer'den karlı bir çiftlik evinde polisiye komedi",
    "https://www.biletix.com/static/images/live/event/eventimages/5LWH5-BU27.png"
+  ],
+  [
+   "t20261225-kuyucakli-yusuf-giresun",
+   "Kuyucaklı Yusuf",
+   "tiyatro",
+   "2026-12-25",
+   "",
+   "20:00",
+   "Giresun Belediyesi Kültür ve Fuar Merkezi",
+   "Giresun",
+   "https://biletinial.com/tr-tr/tiyatro/kuyucakli-yusuf-sirius",
+   "Sabahattin Ali uyarlaması, Karadeniz turnesinde",
+   "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/59100/Kapak-916a112a495f44499ba1a7562641bd17.jpg"
   ],
   [
    "t20261225-lumera-amasya",
@@ -2110,19 +1772,6 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/romeo-juliet-sek-2026101613637f227393328df457c933c9edf553e7895.jpg"
   ],
   [
-   "t20261225-kuyucakli-yusuf-giresun",
-   "Kuyucaklı Yusuf",
-   "tiyatro",
-   "2026-12-25",
-   "",
-   "20:00",
-   "Giresun Belediyesi Kültür ve Fuar Merkezi",
-   "Giresun",
-   "https://biletinial.com/tr-tr/tiyatro/kuyucakli-yusuf-sirius",
-   "Sabahattin Ali uyarlaması, Karadeniz turnesinde",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/59100/Kapak-916a112a495f44499ba1a7562641bd17.jpg"
-  ],
-  [
    "t20261225-yabanci-batman",
    "Yabancı",
    "tiyatro",
@@ -2147,6 +1796,19 @@
    "https://biletinial.com/tr-tr/tiyatro/dogu-demirkol-stand-up-gosterisi?cinemaBranchId=17652",
    "Doğu Demirkol stand-up gösterisi Mardin'de",
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogu-demirkol-2024814152646798dab89b2249f492282b518130426c.png"
+  ],
+  [
+   "t20261225-evlilikte-ufak-tefek-istanbul",
+   "Evlilikte Ufak Tefek Cinayetler",
+   "tiyatro",
+   "2026-12-25",
+   "",
+   "20:30",
+   "Caddebostan Kültür Merkezi Büyük Salon",
+   "İstanbul",
+   "https://www.biletix.com/etkinlik/52749/TURKIYE/tr/evlilikte-ufak-tefek-cinayetler-25-12-2026-istanbul",
+   "Dolunay Soysert ve Mehmet Bülent İnal'lı evlilik üzerine kara komedi.",
+   "https://www.biletix.com/static/images/live/event/eventimages/evlilik-3007-bu26.png"
   ],
   [
    "t20261225-salim-balikesir",
@@ -2188,6 +1850,32 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yeni-yil-gala-konseri%20-pop-muzigin-senfonik-bulusmasi-2026111713535132e583e6694340e4b1ad513c085bb382.jpg"
   ],
   [
+   "t20261225-afife-ankara",
+   "Afife",
+   "tiyatro",
+   "2026-12-25",
+   "2026-12-26",
+   "21:00",
+   "Congresium Ankara",
+   "Ankara",
+   "https://www.biletix.com/etkinlik/5MN89/IZMIR/tr/afife-25-12-2026-ankara",
+   "Afife Jale'nin hikâyesi; 22 Ocak'ta aynı salonda yeniden sahnede.",
+   "https://www.biletix.com/static/images/live/event/eventimages/5mn26_afifee.png"
+  ],
+  [
+   "t20261225-birsen-tezer-istanbul",
+   "Birsen Tezer",
+   "konser",
+   "2026-12-25",
+   "",
+   "21:00",
+   "Blind İstanbul",
+   "İstanbul",
+   "https://www.biletix.com/etkinlik/5SCYG/TURKIYE/tr/birsen-tezer-25-12-2026-istanbul",
+   "Birsen Tezer'in sakin ve şiirsel şarkılarıyla samimi bir kulüp konseri.",
+   "https://www.biletix.com/static/images/live/event/eventimages/5SCYG_19201080.png"
+  ],
+  [
    "t20261225-emir-can-igrek",
    "Emir Can İğrek",
    "konser",
@@ -2225,6 +1913,19 @@
    "https://www.eskisehir.net/eskisehirde-aralik-ayi-konser-takvimi-belli-oldu-hangi-sanatci-ne-zaman-sahne-alacak",
    "Nurettin Rençber şarkılarıyla Eskişehir konseri.",
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/nurettin-rencber-konseri-202495161123e6e8433293f14348a3be36171d21f1e2.jpg"
+  ],
+  [
+   "t20261226-alice-harikalar-diyarinda-erzurum",
+   "Alice Harikalar Diyarında",
+   "cocuk",
+   "2026-12-26",
+   "",
+   "13:00",
+   "Erzurum Necip Fazıl Kısakürek Kültür Merkezi",
+   "Erzurum",
+   "https://eventpal.co/erzurum/etkinlikler/alice-harikalar-diyarinda--sXLgUXr9",
+   "Dünya klasiği Alice, çocuklar için sahnede; öğle saatinde aile programı.",
+   "https://cdn.eventpal.co/images/event/biletinial-2b8e8647033b47b035e7177a.webp"
   ],
   [
    "t20261226-buyuk-afrika-sirki-burdur",
@@ -2331,6 +2032,19 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ersay-uner-jj-2026511165335dc84c414fe7e4e3a9433a251920e1d06.jpeg"
   ],
   [
+   "t20261226-fazil-say-geleneksel-istanbul",
+   "Fazıl Say - Geleneksel Yıl Sonu Konseri",
+   "konser",
+   "2026-12-26",
+   "",
+   "21:00",
+   "Volkswagen Arena",
+   "İstanbul",
+   "https://www.biletix.com/etkinlik/5UVAC/TURKIYE/tr/music-fazil-say-geleneksel-yil-sonu-konseri-26-12-2026-istanbul",
+   "Fazıl Say'ın her yıl beklenen yıl sonu piyano konseri.",
+   "https://www.biletix.com/static/images/live/event/eventimages/5UVAC_19201080.png"
+  ],
+  [
    "t20261226-serdar-nalcakar-cok-fade",
    "Serdar Nalçakar · Çok Bozdu",
    "standup",
@@ -2435,6 +2149,19 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-prens-ve-arkadaslari-deniz-2025820927302ac9994e568a4696a79215885b4b85fd.jpeg"
   ],
   [
+   "t20261227-ari-maya-sivas",
+   "Arı Maya",
+   "cocuk",
+   "2026-12-27",
+   "",
+   "15:00",
+   "Sivas Muhsin Yazıcıoğlu Kültür Merkezi",
+   "Sivas",
+   "https://www.bubilet.com.tr/sivas/etkinlik/ari-maya",
+   "Arı Maya ve arkadaşlarının bahçe macerası; 40 dakikalık çocuk oyunu.",
+   "https://cdn.bubilet.com.tr/cdn-cgi/image/width=1200,quality=100,format=auto/files/Etkinlik/ari-maya-20261011152940896-11c27e4d78e4.jpg"
+  ],
+  [
    "t20261227-cok-guzel-hareketler-sanliurfa",
    "Çok Güzel Hareketler 2",
    "tiyatro",
@@ -2459,6 +2186,19 @@
    "https://www.biletix.com/mekan/06059/TURKIYE/tr",
    "Bülent Bektaş'ın tek kişilik epik uyarlaması; 16+.",
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/gilgamis-destani-fade-20261023108457f102d4a58fe4784bda8244a1bf2ae1a.jpeg"
+  ],
+  [
+   "t20261227-istiklal-akarsu-fade",
+   "İstiklal Akarsu",
+   "standup",
+   "2026-12-27",
+   "",
+   "19:30",
+   "FADE Stage & Coffee, Çankaya",
+   "Ankara",
+   "https://www.biletix.com/mekan/06059/TURKIYE/tr",
+   "TuzBiber organizasyonuyla stand-up gecesi",
+   "https://tuzbiberstandup.com/_next/image?url=http%3A%2F%2Flocalhost%3A1342%2Fuploads%2Fistiklal_akarsu_websize_43682cc9d8.png&w=1080&q=75"
   ],
   [
    "t20261227-iki-sehrin-hikayesi",
@@ -2526,6 +2266,19 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/victor-hugodan-bir-idam-mahkumu-20261089242639b0f3f3f42a430ebca072c35091cc92.jpg"
   ],
   [
+   "t20261228-aassm-18-yil-izmir",
+   "AASSM 18. Yıl & Yeni Yıl Konseri: Luz Casal",
+   "konser",
+   "2026-12-28",
+   "",
+   "20:00",
+   "Ahmed Adnan Saygun Sanat Merkezi Büyük Salon",
+   "İzmir",
+   "https://www.aassm.org.tr/tr/Etkinlikler/Detay/-884138054",
+   "İspanyol şarkıcı Luz Casal, AASSM'nin 18. yaşını kutlayan yeni yıl konserinde.",
+   "https://kultursanatapi.izmir.bel.tr/uploads/event/26-12-02/f139f4ba-c112-4879-8bc9-6c55857dd4b7-luk04hbs.jpg"
+  ],
+  [
    "t20261228-uyarlariz-bir-seyler-fade",
    "Uyarlarız Bir Şeyler",
    "tiyatro",
@@ -2565,32 +2318,6 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/oguz-pasaoglu-tek-kisilik-stand-up-202412819533309ba3063cb274299bf34abd870ebb979.jpg"
   ],
   [
-   "t20261229-yeni-yil-konseri-mersin",
-   "Yeni Yıl Konseri - Mersin DOB",
-   "konser",
-   "2026-12-29",
-   "",
-   "20:00",
-   "Mersin Opera Büyük Sahne",
-   "Mersin",
-   "https://biletinial.com/tr-tr/opera-bale/yeni-yil-konseri-mersin-dob?cinemaBranchId=1270",
-   "Mersin DOB'un yeni yıl konseri; satış 28 Kasım'da.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yeni-yil-konseri-mersin-dob-2025121191314b6b280d869e44b76b8db671acad6262a.jpg"
-  ],
-  [
-   "t20261229-yeni-yil-konseri-izm-izmir",
-   "Yeni Yıl Konseri - İzmir DOB",
-   "konser",
-   "2026-12-29",
-   "2026-12-30",
-   "20:00",
-   "Bornova KSM Necdet Aydın Sahnesi",
-   "İzmir",
-   "https://biletinial.com/tr-tr/opera-bale/yeni-yil-konseri-izdob",
-   "Orkestra, solistler ve dansçılarla yeni yıl; biletler tükendi",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/17600/Kapak-d3ac1281491d4ddca47c2380eb1789d6.jpg"
-  ],
-  [
    "t20261229-komik-para-adana",
    "Komik Para",
    "tiyatro",
@@ -2615,6 +2342,45 @@
    "https://eventpal.co/osmaniye/etkinlikler/sancak-konseri--Rrnx6BBq",
    "Sancak sevilen şarkılarıyla Kadirli'de",
    "https://cdn.bubilet.com.tr/cdn-cgi/image/width=1200,quality=80/files/Etkinlik/sancak-konseri-38656.png"
+  ],
+  [
+   "t20261229-yeni-yil-konseri-izm-izmir",
+   "Yeni Yıl Konseri - İzmir DOB",
+   "konser",
+   "2026-12-29",
+   "2026-12-30",
+   "20:00",
+   "Bornova KSM Necdet Aydın Sahnesi",
+   "İzmir",
+   "https://biletinial.com/tr-tr/opera-bale/yeni-yil-konseri-izdob",
+   "Orkestra, solistler ve dansçılarla yeni yıl; biletler tükendi",
+   "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/17600/Kapak-d3ac1281491d4ddca47c2380eb1789d6.jpg"
+  ],
+  [
+   "t20261229-yeni-yil-konseri-mersin",
+   "Yeni Yıl Konseri - Mersin DOB",
+   "konser",
+   "2026-12-29",
+   "",
+   "20:00",
+   "Mersin Opera Büyük Sahne",
+   "Mersin",
+   "https://biletinial.com/tr-tr/opera-bale/yeni-yil-konseri-mersin-dob?cinemaBranchId=1270",
+   "Mersin DOB'un yeni yıl konseri; satış 28 Kasım'da.",
+   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yeni-yil-konseri-mersin-dob-2025121191314b6b280d869e44b76b8db671acad6262a.jpg"
+  ],
+  [
+   "t20261230-yalin-bir-buyulu-istanbul",
+   "Yalın - Bir Büyülü Yeniyıl Gecesi",
+   "konser",
+   "2026-12-30",
+   "",
+   "21:00",
+   "Volkswagen Arena",
+   "İstanbul",
+   "https://www.biletix.com/etkinlik/5YP0P/TURKIYE/tr/yalin-bir-buyulu-yeniyil-gecesi-30-12-2026-istanbul",
+   "Yalın'dan yeni yılı karşılayan büyük konser.",
+   "https://www.biletix.com/static/images/live/event/eventimages/5YP0P-GORSEL.png"
   ],
   [
    "t20261231-aycin-asan-yilbasi",
@@ -2678,8 +2444,8 @@
    "FADE Stage & Coffee, Çankaya",
    "Ankara",
    "https://www.biletix.com/mekan/06059/TURKIYE/tr",
-   "Tek kişilik stand-up; 3 Ocak 20:30 seansı da var.",
-   ""
+   "3 Oca 20:30 seansı da var",
+   "https://cdn.bubilet.com.tr/cdn-cgi/image/width=1200,quality=100,format=auto/files/Etkinlik/salih-tiras-20260807143232797-c2caba91ff5c.png"
   ],
   [
    "t20270103-uluslararasi-hologra-karaman",
@@ -2747,19 +2513,6 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/7-kocali-hurmuz-tiyatro-kafe-20269121317491747a7f837c74db8a713e050871035e5.jpg"
   ],
   [
-   "t20270105-suc-ve-ceza-usak",
-   "Suç ve Ceza",
-   "tiyatro",
-   "2027-01-05",
-   "",
-   "20:00",
-   "Uşak Atatürk Kültür Merkezi 1 Nolu Salon",
-   "Uşak",
-   "https://biletinial.com/tr-tr/tiyatro/suc-ve-ceza-sek",
-   "Dostoyevski'nin romanından Raskolnikov'un vicdan hesaplaşması",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/suc-ve-ceza-sek-2026810132677d65d501b93b41d2a05ff01a1da1b62d.jpg"
-  ],
-  [
    "t20270105-pinokyo-exe-istanbul-istanbul",
    "Pinokyo.exe - İstanbul DOB",
    "dans",
@@ -2773,6 +2526,19 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/62873/Kapak-a8a5d5f3cc8a45acb703f82bbd814658.jpg"
   ],
   [
+   "t20270105-suc-ve-ceza-usak",
+   "Suç ve Ceza",
+   "tiyatro",
+   "2027-01-05",
+   "",
+   "20:00",
+   "Uşak Atatürk Kültür Merkezi 1 Nolu Salon",
+   "Uşak",
+   "https://biletinial.com/tr-tr/tiyatro/suc-ve-ceza-sek",
+   "Dostoyevski'nin romanından Raskolnikov'un vicdan hesaplaşması",
+   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/suc-ve-ceza-sek-2026810132677d65d501b93b41d2a05ff01a1da1b62d.jpg"
+  ],
+  [
    "t20270106-kuyucakli-yusuf-aydin",
    "Kuyucaklı Yusuf",
    "tiyatro",
@@ -2784,6 +2550,32 @@
    "https://biletinial.com/tr-tr/tiyatro/kuyucakli-yusuf-sirius",
    "Sabahattin Ali uyarlaması; 7 Ocak'ta Nazilli'de de sahnede",
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kuyucakli-yusuf-entropi-sirius-2026121142310f54b78416beb4091b964921143eb8626.jpg"
+  ],
+  [
+   "t20270106-lucia-di-lammermoor-istanbul",
+   "Lucia Di Lammermoor - İstanbul DOB",
+   "opera",
+   "2027-01-06",
+   "2027-01-09",
+   "20:00",
+   "AKM Türk Telekom Opera Salonu",
+   "İstanbul",
+   "https://biletinial.com/tr-tr/opera-bale/lucia-di-lammermoor-idob-akm?cinemaBranchId=1267",
+   "Donizetti'nin trajik operası İDOB yorumuyla; 9 Ocak gösterimi 15:00'te.",
+   "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/73045/Kapak-f6f93ff1d2ed47259e50afad5471a03e.jpg"
+  ],
+  [
+   "t20270107-afife-istanbul-dob-istanbul",
+   "Afife - İstanbul DOB",
+   "opera",
+   "2027-01-07",
+   "",
+   "20:00",
+   "AKM Türk Telekom Opera Salonu",
+   "İstanbul",
+   "https://biletinial.com/tr-tr/opera-bale/afife-idob-akm",
+   "İDOB'un Afife Jale balesi; 13, 14 ve 16 Ocak'ta da sahnede",
+   "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/73041/Kapak-899205427be14f19989a7d23bd7a366c.png"
   ],
   [
    "t20270107-dus-payi-sinop",
@@ -2838,19 +2630,6 @@
    "https://cdn.biletevo.com/events/01a17c4a-8655-7f41-b24b-7f0652925444/poster-01a17c4c54ed7894a57c36519634ce83.jpg"
   ],
   [
-   "t20270107-afife-istanbul-dob-istanbul",
-   "Afife - İstanbul DOB",
-   "opera",
-   "2027-01-07",
-   "",
-   "20:00",
-   "AKM Türk Telekom Opera Salonu",
-   "İstanbul",
-   "https://biletinial.com/tr-tr/opera-bale/afife-idob-akm",
-   "İDOB'un Afife Jale balesi; 13, 14 ve 16 Ocak'ta da sahnede",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/73041/Kapak-899205427be14f19989a7d23bd7a366c.png"
-  ],
-  [
    "t20270107-mario-frangoulis",
    "Mario Frangoulis · Yeni Yıl Konseri",
    "konser",
@@ -2903,6 +2682,19 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kuyucakli-yusuf-entropi-sirius-2026121142310f54b78416beb4091b964921143eb8626.jpg"
   ],
   [
+   "t20270108-palto-hakkari",
+   "Palto",
+   "tiyatro",
+   "2027-01-08",
+   "",
+   "20:00",
+   "Hakkari Yüksekova Astra Sahne",
+   "Hakkari",
+   "https://eventpal.co/hakkari/etkinlikler/palto--xWTcfcRM",
+   "Gogol'ün dünya klasiği Palto, Yüksekova'da sahneleniyor.",
+   "https://cdn.eventpal.co/images/event/biletinial-6487cc319cf99d0f4cfd28c1.webp"
+  ],
+  [
    "t20270108-suc-ve-ceza-burdur",
    "Suç ve Ceza",
    "tiyatro",
@@ -2914,6 +2706,19 @@
    "https://biletinial.com/tr-tr/tiyatro/suc-ve-ceza-sek",
    "Dostoyevski'nin romanından Raskolnikov'un vicdan hesaplaşması",
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/suc-ve-ceza-sek-2026810132677d65d501b93b41d2a05ff01a1da1b62d.jpg"
+  ],
+  [
+   "t20270108-dogudan-batiya-senfo-antalya",
+   "Doğudan Batıya Senfonik Renkler",
+   "konser",
+   "2027-01-08",
+   "",
+   "20:30",
+   "Antalya AKM Aspendos Salonu",
+   "Antalya",
+   "https://biletinial.com/tr-tr/muzik/dogudan-batiya-senfonik-renkler",
+   "Antalya DSO, şef Fuad İbrahimov yönetiminde",
+   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogudan-batiya-senfonik-renkler-2026111714835a8e9714a19e47338567b6372a860575.jpg"
   ],
   [
    "t20270108-meksika-acmazi-eskisehir",
@@ -2953,19 +2758,6 @@
    "https://www.biletix.com/etkinlik/6SO00/TURKIYE/en/pinhani-08-01-2027-adiyaman",
    "Sevilen grubun Adıyaman konseri",
    "https://www.biletix.com/static/images/live/event/eventimages/pinhani-gorsel-bu.png"
-  ],
-  [
-   "t20270108-dogudan-batiya-senfo-antalya",
-   "Doğudan Batıya Senfonik Renkler",
-   "konser",
-   "2027-01-08",
-   "",
-   "20:30",
-   "Antalya AKM Aspendos Salonu",
-   "Antalya",
-   "https://biletinial.com/tr-tr/muzik/dogudan-batiya-senfonik-renkler",
-   "Antalya DSO, şef Fuad İbrahimov yönetiminde",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogudan-batiya-senfonik-renkler-2026111714835a8e9714a19e47338567b6372a860575.jpg"
   ],
   [
    "t20270108-demet-akalin",
@@ -3059,6 +2851,19 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/60318/Kapak-86d0d854f2f746eca52c54e5ed854e93.jpg"
   ],
   [
+   "t20270109-agustos-bocegi-ile-istanbul",
+   "Ağustos Böceği ile Karınca Müzikali",
+   "cocuk",
+   "2027-01-09",
+   "",
+   "14:00",
+   "Caddebostan Kültür Merkezi Büyük Salon",
+   "İstanbul",
+   "https://www.biletix.com/etkinlik/6US07/TURKIYE/tr/agustos-bocegi-ile-karinca-muzikali-09-01-2027-istanbul",
+   "Bilinen masalın şarkılı çocuk müzikali; 2 yaş üstüne bilet gerekir.",
+   "https://www.biletix.com/static/images/live/event/eventimages/5USYO-gorsel-140826-gorsel.png"
+  ],
+  [
    "t20270109-english-open-mic-fade",
    "Ankara English Stand-up Comedy Open Mic",
    "standup",
@@ -3096,6 +2901,19 @@
    "https://biletinial.com/tr-tr/tiyatro/ran-entropi?cinemaBranchId=17995",
    "Nazım Hikmet şiir ve mektuplarından tek perdelik oyun",
    "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/21466/Kapak-d8cdd18cb4784625a0c4c18cbc2a6f1e.jpg"
+  ],
+  [
+   "t20270109-fazil-say-2027-izmir",
+   "Fazıl Say: 2027 Beethoven Yılı Konserleri",
+   "konser",
+   "2027-01-09",
+   "",
+   "20:00",
+   "Ahmed Adnan Saygun Sanat Merkezi",
+   "İzmir",
+   "https://www.biletix.com/etkinlik/6UVAA/IZMIR/en/fazil-say-2027-beethoven-yili-konserleri-09-01-2027-izmir",
+   "Fazıl Say, Beethoven Yılı kapsamında piyano resitali veriyor.",
+   "https://www.biletix.com/static/images/live/event/eventimages/6UVAA_19201080.png"
   ],
   [
    "t20270109-piraye-sirnak",
@@ -3176,6 +2994,19 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kirmizi-baslikli-kiz-ve-yalanci-kurt-2025313154945a9f8e4cced2f48d8befcea1aa82a747d.jpg"
   ],
   [
+   "t20270110-bejna-demir-fade",
+   "Bejna Demir Stand-Up",
+   "standup",
+   "2027-01-10",
+   "",
+   "19:00",
+   "FADE Stage & Coffee, Çankaya",
+   "Ankara",
+   "https://www.biletix.com/mekan/06059/TURKIYE/tr",
+   "",
+   "https://cdn.bubilet.com.tr/files/Etkinlik/bejna-demir-stand-up-20261120123349417-d36f88c532a4.png"
+  ],
+  [
    "t20270110-kuyucakli-yusuf-denizli",
    "Kuyucaklı Yusuf",
    "tiyatro",
@@ -3189,17 +3020,17 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kuyucakli-yusuf-entropi-sirius-2026121142310f54b78416beb4091b964921143eb8626.jpg"
   ],
   [
-   "t20270110-bejna-demir-fade",
-   "Bejna Demir Stand-Up",
-   "standup",
+   "t20270110-palto-siirt",
+   "Palto",
+   "tiyatro",
    "2027-01-10",
    "",
    "19:00",
-   "FADE Stage & Coffee, Çankaya",
-   "Ankara",
-   "https://www.biletix.com/mekan/06059/TURKIYE/tr",
-   "",
-   ""
+   "Siirt Milli Eğitim Konferans Salonu",
+   "Siirt",
+   "https://eventpal.co/en/siirt/events/palto-the-overcoat--uc9UiFkU",
+   "Gogol'ün klasik öyküsü Palto, Siirt sahnesinde.",
+   "https://cdn.eventpal.co/images/event/biletinial-98106d6742569ce5a60a2156.webp"
   ],
   [
    "t20270110-baba-canakkale",
@@ -3228,19 +3059,6 @@
    "https://www.biletix.com/static/images/live/event/eventimages/6FBU0-26su.png"
   ],
   [
-   "t20270110-olaganustu-bir-gece-adana",
-   "Olağanüstü Bir Gece",
-   "tiyatro",
-   "2027-01-10",
-   "",
-   "20:00",
-   "Adana Büyükşehir Belediyesi Tiyatro Salonu",
-   "Adana",
-   "https://biletinial.com/tr-tr/tiyatro/olaganustu-bir-gece",
-   "Stefan Zweig uyarlaması tek kişilik dram",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/70986/Kapak-744ce43de0a9489283787a5f82821b92.jpg"
-  ],
-  [
    "t20270110-hijyenik-asklar-karabuk",
    "Hijyenik Aşklar",
    "tiyatro",
@@ -3254,6 +3072,32 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hijyenik-asklar-tiyatro-oyunu-202679131832fae94821195b47eb91ee86e5e1e10400.png"
   ],
   [
+   "t20270110-muzeyyen-istanbul",
+   "Müzeyyen",
+   "tiyatro",
+   "2027-01-10",
+   "",
+   "20:00",
+   "Sahne Dragos",
+   "İstanbul",
+   "https://www.biletix.com/etkinlik/6AY01/TURKIYE/tr/art-muzeyyen-10-01-2027-istanbul",
+   "Müzeyyen Senar'ın hayatını anlatan iki kişilik biyografik oyun.",
+   "https://www.biletix.com/static/images/live/event/eventimages/4AY39-muzeyyen.jpg"
+  ],
+  [
+   "t20270110-olaganustu-bir-gece-adana",
+   "Olağanüstü Bir Gece",
+   "tiyatro",
+   "2027-01-10",
+   "",
+   "20:00",
+   "Adana Büyükşehir Belediyesi Tiyatro Salonu",
+   "Adana",
+   "https://biletinial.com/tr-tr/tiyatro/olaganustu-bir-gece",
+   "Stefan Zweig uyarlaması tek kişilik dram",
+   "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/70986/Kapak-744ce43de0a9489283787a5f82821b92.jpg"
+  ],
+  [
    "t20270110-sefiller-ardahan",
    "Sefiller",
    "tiyatro",
@@ -3265,6 +3109,19 @@
    "https://biletinial.com/tr-tr/tiyatro/sefiller-tiyatro-oyunu?cinemaBranchId=17751",
    "Pera Tiyatro'dan minimalist Sefiller uyarlaması",
    "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/73563/Kapak-d649a328470a4cc3845a114d44ef28e6.jpg"
+  ],
+  [
+   "t20270110-aida-garifullina-murat-ankara",
+   "Aida Garifullina & Murat Karahan: Yeni Yıl Konseri",
+   "konser",
+   "2027-01-10",
+   "",
+   "21:00",
+   "Congresium Ankara",
+   "Ankara",
+   "https://www.biletix.com/etkinlik/6PE21/IZMIR/tr/aida-garifullina-murat-karahan-yeni-yil-konseri-10-01-2027-ankara",
+   "Soprano Aida Garifullina ve tenor Murat Karahan'dan yeni yıl konseri.",
+   "https://www.biletix.com/static/images/live/event/eventimages/6PE20_19201080.png"
   ],
   [
    "t20270111-pamira-ve-agustos-bo-izmir",
@@ -3371,6 +3228,19 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/meksika-acmazi-iyi-misin-2026211144257f2af8cab67c2405199f46cfbe461cdfb.jpg"
   ],
   [
+   "t20270113-candlelight-sezen-aksu-izmir",
+   "Candlelight: Sezen Aksu Şarkıları",
+   "konser",
+   "2027-01-13",
+   "",
+   "19:00",
+   "Ahmed Adnan Saygun Sanat Merkezi Küçük Salon",
+   "İzmir",
+   "https://feverup.com/m/841839/en",
+   "Mum ışığında Sezen Aksu şarkıları; 19:00 ve 21:00 seansları.",
+   "https://applications-media.feverup.com/image/upload/f_auto,ar_15:8,c_fill/fever2/plan/photo/fb3f56c8-b503-11f0-8b2a-62af2ccb4cba.jpg"
+  ],
+  [
    "t20270113-findikkiran-ankara-d-ankara",
    "Fındıkkıran - Ankara DOB",
    "opera",
@@ -3421,6 +3291,84 @@
    "https://biletinial.com/tr-tr/tiyatro/ali-congun-adliye-cayi-stand-up?cinemaBranchId=17706",
    "Ali Congun'un yeni stand-up gösterisi, 16+",
    "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/57428/Kapak-3b2b51873aa749fdab821c17a7a402f9.jpg"
+  ],
+  [
+   "t20270114-hande-bizi-sezen-ankara",
+   "Hande Bizi Sezen'e Götür",
+   "konser",
+   "2027-01-14",
+   "",
+   "21:00",
+   "Congresium Ankara",
+   "Ankara",
+   "https://www.biletix.com/etkinlik/6LW00/IZMIR/tr/hande-bizi-sezene-gotur-14-01-2027-ankara",
+   "Hande Yener, senfoni orkestrası eşliğinde Sezen Aksu şarkıları söylüyor.",
+   "https://www.biletix.com/static/images/live/event/eventimages/5LWB726su.png"
+  ],
+  [
+   "t20270114-jekyll-hyde-bursa",
+   "Jekyll & Hyde",
+   "tiyatro",
+   "2027-01-14",
+   "",
+   "21:00",
+   "Merinos AKKM Osmangazi Salonu",
+   "Bursa",
+   "https://www.biletix.com/etkinlik/6HYK0/IZMIR/en/jekyll-hyde-14-01-2027-bursa",
+   "Hayko Cepkin'in yer aldığı Jekyll & Hyde sahne yapımı.",
+   "https://www.biletix.com/static/images/live/event/eventimages/6HYK0-14ocak.png"
+  ],
+  [
+   "t20270114-teoman-konseri-diyarbakir",
+   "Teoman Konseri",
+   "konser",
+   "2027-01-14",
+   "",
+   "21:00",
+   "Diyarbakır Sezai Karakoç Kültür ve Kongre Merkezi",
+   "Diyarbakır",
+   "https://eventpal.co/diyarbakir/etkinlikler/teoman--4n1gBBQT",
+   "Teoman sevilen rock şarkılarıyla Diyarbakır sahnesinde.",
+   "https://cdn.eventpal.co/images/event/biletix-e42d4f4db592fe493a678c61.webp"
+  ],
+  [
+   "t20270115-yaramazlar-sirki-cocuk-nigde",
+   "Yaramazlar Sirki Çocuk Tiyatrosu",
+   "cocuk",
+   "2027-01-15",
+   "",
+   "18:00",
+   "Niğde Kültür Merkezi",
+   "Niğde",
+   "https://bilettakvimi.com/nigde/yaramazlar-sirki-cocuk-tiyatrosu-15-ocak-2027",
+   "Sömestr öncesi çocuklar için eğlenceli bir sirk temalı oyun.",
+   "https://cdn.bubilet.com.tr/files/Etkinlik/yaramazlar-sirki-cocuk-tiyatrosu-20260828120117907-c9deb69f0f00.jpg"
+  ],
+  [
+   "t20270115-donusum-franz-kafka-balikesir",
+   "Dönüşüm - Franz Kafka",
+   "tiyatro",
+   "2027-01-15",
+   "",
+   "20:00",
+   "Balıkesir Avlu Kongre Merkezi - Ertuğrul Salonu",
+   "Balıkesir",
+   "https://www.bubilet.com.tr/balikesir/etkinlik/donusum-franz-kafka",
+   "Kafka'nın Dönüşüm'ü Onur Gözeten'in yorumuyla 60 dakikada.",
+   "https://cdn.bubilet.com.tr/cdn-cgi/image/width=1200,quality=100,format=auto/files/Etkinlik/donusum-franz-kafka-20260910173422153-67df52034277.png"
+  ],
+  [
+   "t20270115-taha-ercoskun-fade",
+   "Taha Ercoşkun · Muhafazakar Background",
+   "standup",
+   "2027-01-15",
+   "",
+   "20:00",
+   "FADE Stage & Coffee, Çankaya",
+   "Ankara",
+   "https://www.biletix.com/mekan/06059/TURKIYE/tr",
+   "",
+   "https://bilettakvimi.com/uploads/events/ef/efe4c17719131a239b535b69b63d58c4.jpg"
   ],
   [
    "t20270115-iki-basyapit-unutulm-antalya",
@@ -3475,6 +3423,19 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/the-illusionist-enver-ertas-202592163833396f10e50e574e198d889a44322bf42a.jpg"
   ],
   [
+   "t20270116-rojda-senses-konseri-hakkari",
+   "Rojda Şenses Konseri",
+   "konser",
+   "2027-01-16",
+   "",
+   "15:00",
+   "Hakkari Kapalı Spor Salonu",
+   "Hakkari",
+   "https://eventpal.co/hakkari/etkinlikler/rojda--cUzNTDXD",
+   "Rojda Şenses'in sesiyle Hakkari'de gündüz konseri.",
+   "https://cdn.bubilet.com.tr/cdn-cgi/image/width=1200,quality=80/files/Etkinlik/rojda-58061.png"
+  ],
+  [
    "t20270116-iclal-aydin-ama-degi-bursa",
    "İclal Aydın - Ama Değil, RAĞMEN",
    "tiyatro",
@@ -3488,30 +3449,17 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/61452/Kapak-d6cc3b5319704591bc7ce684f44211bd.jpg"
   ],
   [
-   "t20270116-sesler-salih-bademci-ankara",
-   "Sesler - Salih Bademci",
-   "tiyatro",
-   "2027-01-16",
-   "",
-   "20:30",
-   "Yenimahalle Nazım Hikmet KSM Genco Erkal Salonu",
-   "Ankara",
-   "https://biletinial.com/tr-tr/tiyatro/sesler-salih-bademci",
-   "Salih Bademci seslere tutkun bir adamı oynuyor",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sesler-salih-bademci-202596142029591985ab928422196f27959cbddfb8a.jpg"
-  ],
-  [
-   "t20270116-demir-demirkan-ile-a-izmir",
-   "Demir Demirkan ile Akustik Bir Yolculuk",
+   "t20270116-nurettin-rencber-konseri-kahramanmaras",
+   "Nurettin Rençber Konseri",
    "konser",
    "2027-01-16",
    "",
-   "20:30",
-   "Bostanlı Suat Taşer Salonu",
-   "İzmir",
-   "https://biletinial.com/tr-tr/muzik/demir-demirkan",
-   "Şarkılarını hikâyeleriyle anlattığı akustik konser",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/demir-demirkan-20261118134355a56d7fc45ac4a31ad3be4aac437d3e7.jpg"
+   "20:00",
+   "Kahramanmaraş Mehmet Akif Ersoy Kültür Merkezi",
+   "Kahramanmaraş",
+   "https://eventpal.co/kahramanmaras/etkinlikler/nurettin-rencber-konseri--TbKiF0Bv",
+   "Nurettin Rençber'in duygusal şarkılarıyla bir cumartesi akşamı.",
+   "https://cdn.bubilet.com.tr/cdn-cgi/image/width=1200,quality=80/files/Etkinlik/nurettin-rencber-konseri-96990.png"
   ],
   [
    "t20270116-bulasikcilar-bursa",
@@ -3538,6 +3486,32 @@
    "https://www.bubilet.com.tr/igdir/etkinlik/cevdet-bagca-konseri",
    "Sevilen aşk şarkılarıyla bir akşam",
    "https://cdn.bubilet.com.tr/cdn-cgi/image/width=1200,quality=100,format=auto/files/Etkinlik/cevdet-bagca-konseri-20260930114136751-d4b4ebda84eb.jpg"
+  ],
+  [
+   "t20270116-demir-demirkan-ile-a-izmir",
+   "Demir Demirkan ile Akustik Bir Yolculuk",
+   "konser",
+   "2027-01-16",
+   "",
+   "20:30",
+   "Bostanlı Suat Taşer Salonu",
+   "İzmir",
+   "https://biletinial.com/tr-tr/muzik/demir-demirkan",
+   "Şarkılarını hikâyeleriyle anlattığı akustik konser",
+   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/demir-demirkan-20261118134355a56d7fc45ac4a31ad3be4aac437d3e7.jpg"
+  ],
+  [
+   "t20270116-sesler-salih-bademci-ankara",
+   "Sesler - Salih Bademci",
+   "tiyatro",
+   "2027-01-16",
+   "",
+   "20:30",
+   "Yenimahalle Nazım Hikmet KSM Genco Erkal Salonu",
+   "Ankara",
+   "https://biletinial.com/tr-tr/tiyatro/sesler-salih-bademci",
+   "Salih Bademci seslere tutkun bir adamı oynuyor",
+   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sesler-salih-bademci-202596142029591985ab928422196f27959cbddfb8a.jpg"
   ],
   [
    "t20270116-serdar-ortac-istanbul",
@@ -3592,6 +3566,19 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/73245/Kapak-5a47616d473f4764a228e598b9be21e6.jpg"
   ],
   [
+   "t20270117-emre-aydin-konseri-gaziantep",
+   "Emre Aydın Konseri",
+   "konser",
+   "2027-01-17",
+   "",
+   "20:00",
+   "Şahinbey Kongre ve Sanat Merkezi",
+   "Gaziantep",
+   "https://www.bubilet.com.tr/gaziantep/etkinlik/emre-aydin-konseri",
+   "Emre Aydın sevilen şarkılarıyla Gaziantep'te.",
+   "https://cdn.bubilet.com.tr/cdn-cgi/image/width=1200,quality=100,format=auto/files/Etkinlik/emre-aydin-konseri-15596.jpg"
+  ],
+  [
    "t20270117-seyfi-bey-kutahya",
    "Seyfi Bey",
    "tiyatro",
@@ -3618,6 +3605,19 @@
    "https://cdn.bubilet.com.tr/cdn-cgi/image/width=1200,quality=80/files/Etkinlik/cevdet-bagca-konseri-20260930114052837-6e2ab1fd8dc0.jpg"
   ],
   [
+   "t20270119-celik-aksaray",
+   "Çelik",
+   "konser",
+   "2027-01-19",
+   "",
+   "20:00",
+   "Aksaray Somuncu Baba Kültür Merkezi",
+   "Aksaray",
+   "https://www.bubilet.com.tr/aksaray/etkinlik/celik-konseri",
+   "90'lardan bugüne hitleriyle Çelik",
+   "https://cdn.bubilet.com.tr/cdn-cgi/image/width=1200,quality=100,format=auto/files/Etkinlik/celik-konseri-19579.jpg"
+  ],
+  [
    "t20270119-ozge-arslan-solo-kon-antalya",
    "Özge Arslan Solo Konser",
    "konser",
@@ -3631,17 +3631,43 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/74262/Kapak-21a3526da8ba428fbf209fa3cdd29f54.jpg"
   ],
   [
-   "t20270119-celik-aksaray",
-   "Çelik",
-   "konser",
-   "2027-01-19",
+   "t20270120-miray-akovaligil-ya-hatay",
+   "Miray Akovalıgil \"Ya Bende Bir Şey Yoksa?\"",
+   "standup",
+   "2027-01-20",
    "",
    "20:00",
-   "Aksaray Somuncu Baba Kültür Merkezi",
-   "Aksaray",
-   "https://www.bubilet.com.tr/aksaray/etkinlik/celik-konseri",
-   "90'lardan bugüne hitleriyle Çelik",
-   "https://cdn.bubilet.com.tr/cdn-cgi/image/width=1200,quality=100,format=auto/files/Etkinlik/celik-konseri-19579.jpg"
+   "TED İskenderun Koleji",
+   "Hatay",
+   "https://eventpal.co/hatay/etkinlikler/miray-akovaligil-ya-bende-bir-sey-yoksa--KxFUr1R7",
+   "Miray Akovalıgil'in kadın bakışıyla güldüren stand-up gösterisi İskenderun'da.",
+   "https://cdn.bubilet.com.tr/cdn-cgi/image/width=1200,quality=80/files/Etkinlik/miray-akovaligil-ya-bende-bir-sey-yoksa-91357.png"
+  ],
+  [
+   "t20270120-sabahat-akkiraz-konseri-sakarya",
+   "Sabahat Akkiraz Konseri",
+   "konser",
+   "2027-01-20",
+   "",
+   "20:00",
+   "Sakarya Ted Sahne",
+   "Sakarya",
+   "https://www.bubilet.com.tr/sakarya/etkinlik/sabahat-akkiraz-konseri",
+   "Sabahat Akkiraz türküler ve deyişlerle Sakarya'da.",
+   "https://cdn.bubilet.com.tr/cdn-cgi/image/width=1200,quality=100,format=auto/files/Etkinlik/sabahat-akkiraz-konseri-50205.jpeg"
+  ],
+  [
+   "t20270122-ummuhan-ozden-fade",
+   "Ümmühan Özden",
+   "standup",
+   "2027-01-22",
+   "",
+   "20:00",
+   "FADE Stage & Coffee, Çankaya",
+   "Ankara",
+   "https://www.biletix.com/mekan/06059/TURKIYE/tr",
+   "TuzBiber organizasyonuyla stand-up gecesi",
+   "https://tuzbiberstandup.com/_next/image?url=http%3A%2F%2Flocalhost%3A1342%2Fuploads%2Fuemmuehan_websize_2a440f2c78.png&w=1080&q=75"
   ]
  ],
  "vizyon": [
@@ -3686,16 +3712,6 @@
    "https://tr.web.img4.acsta.net/img/97/d7/97d79a50d1efd61ba27d54399d960a60.jpg"
   ],
   [
-   "v-karanliktaislik",
-   "Karanlıkta Islık Çalanlar",
-   "Karanlıkta Islık Çalanlar",
-   "2026-12-04",
-   "Dram, komedi",
-   "Ankaralı bir aile, ansızın gelen tuhaf bir konukla ertelenmiş hayalleriyle yüzleşiyor; ödüllü, buruk komedi.",
-   "https://www.beyazperde.com/filmler/film-1000042487/",
-   "https://tr.web.img4.acsta.net/img/86/41/8641f6f7e1203f19cf3af7b790b43964.webp"
-  ],
-  [
    "v-hayaletsarkisi",
    "Hayalet Şarkısı",
    "Geister",
@@ -3704,6 +3720,16 @@
    "Mezuniyet gecesi hayatını kaybeden Farasha, sevdiği Faris'le kırk gece rüyalarında buluşabileceğini öğrenir.",
    "https://www.beyazperde.com/filmler/film-298657/",
    "https://tr.web.img3.acsta.net/img/51/f9/51f95b16c180634d47436c8215d6011b.jpg"
+  ],
+  [
+   "v-rafadan",
+   "Rafadan Tayfa: Gordion",
+   "Rafadan Tayfa: Gordion",
+   "2026-12-25",
+   "Animasyon, aile, macera",
+   "Sevilen tayfa Ankara'da çalınan gizemli bir vazonun izini sürerken Midas efsanesine dalıyor.",
+   "https://www.beyazperde.com/filmler/film-1000029965/",
+   "https://tr.web.img4.acsta.net/img/0f/37/0f3709bbaea805141c3804081d7f2610.jpg"
   ]
  ],
  "afis": {
