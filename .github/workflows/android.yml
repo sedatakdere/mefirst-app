@@ -1,0 +1,48 @@
+name: Android paketi
+on:
+  push:
+    branches: [android]
+    paths: ["android/twa-manifest.json", ".github/workflows/android.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - name: İmzasız AAB derle
+        id: b
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          mkdir -p dist
+          {
+            echo "== $(date -u)"
+            npm i -g @bubblewrap/cli
+            yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "build-tools;35.0.0" "build-tools;36.0.0" "platforms;android-36" "platforms;android-35" > /dev/null || true
+            mkdir -p ~/.bubblewrap
+            echo "{\"jdkPath\":\"$JAVA_HOME\",\"androidSdkPath\":\"$ANDROID_HOME\"}" > ~/.bubblewrap/config.json
+            cd android
+            bubblewrap update --skipVersionUpgrade --manifest=./twa-manifest.json < /dev/null
+            sed -i -E 's/(compileSdkVersion|targetSdkVersion|compileSdk|targetSdk)([ =]+)[0-9]+/\1\236/' app/build.gradle
+            sed -i -E 's/minifyEnabled[ ]+false/minifyEnabled true/' app/build.gradle
+            grep -nE "compileSdk|targetSdk|minSdk|versionCode|versionName|applicationId|minifyEnabled" app/build.gradle
+            chmod +x gradlew
+            ./gradlew --no-daemon bundleRelease
+            cp app/build/outputs/bundle/release/app-release.aab ../dist/mefirst-unsigned.aab
+            ls -la ../dist
+          } 2>&1 | tee dist/build.log
+      - name: Sonucu android dalına kaydet
+        if: always()
+        run: |
+          git config user.name "mefirst-builder"
+          git config user.email "builder@users.noreply.github.com"
+          echo "outcome=${{ steps.b.outcome }}" >> dist/build.log
+          git add -f dist/
+          git commit -m "Android derleme çıktısı [skip ci]" || exit 0
+          git push origin HEAD:android
