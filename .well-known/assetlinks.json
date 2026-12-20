@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.whitestreamsai.mefirst",
+      "sha256_cert_fingerprints": ["6E:C8:BB:EF:31:48:61:62:7A:FC:3E:4F:76:A0:16:01:11:D5:96:0A:AB:E5:4E:0B:A9:16:37:19:06:1A:B9:EA"]
+    }
+  }
+]
