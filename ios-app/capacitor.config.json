@@ -1,0 +1,7 @@
+{
+  "appId": "com.whitestreamsai.mefirst",
+  "appName": "Me First",
+  "webDir": "www",
+  "backgroundColor": "#2E1A40",
+  "ios": { "contentInset": "never", "scrollEnabled": false, "allowsLinkPreview": false }
+}
