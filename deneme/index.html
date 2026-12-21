@@ -10815,7 +10815,7 @@ let _lvPrev=null;const _showLK=show;show=function(){const inL=step===9||step===1
   if(inL){if(_lvPrev===null){_lvPrev=R.dataset.mf||"day";tab="formula";bzsub="hafta";}R.dataset.mf="dusk";document.body.classList.add("love-on");const n=document.getElementById("lv-names");if(n)n.innerHTML=coupleLine();}
   else if(_lvPrev!==null){R.dataset.mf=_lvPrev;_lvPrev=null;document.body.classList.remove("love-on");}
   document.body.classList.toggle("mf-on",step===60);if(window._lastStep!==step){document.body.style.minHeight="";window._lastStep=step;}_showLK();try{surRender();ssBubRender();}catch(e){}{const bn=document.getElementById("bnav");if(bn)bn.classList.remove("nav-hide");}if(step===9){const b=document.getElementById("bnav");if(b)b.style.visibility="hidden";lkRender();}else{const b=document.getElementById("bnav");if(b)b.style.visibility="";}};
-function openLove(){if(love.unlocked){step=10;}else{lockSetup();step=9;}show();loveRender();}
+function openLove(){love.unlocked=true;if(love.unlocked){step=10;}else{lockSetup();step=9;}show();loveRender();}
 
 const PKIND=[["kopek","🐶","Köpek"],["kedi","🐱","Kedi"],["kus","🐦","Kuş"],["diger","🐰","Diğer"]];
 function petNew(kind,name){const ids=(st.pets||[]).map(p=>p.id);let n=0;while(ids.includes("p"+n))n++;return {id:"p"+n,name:name||"",kind:kind||"kedi",feeds:["08:00","19:00"],fedDay:"",fed:[],vax:[]};}
@@ -26817,5 +26817,5 @@ window.bondTheme=bondTheme;
 document.addEventListener("DOMContentLoaded",()=>{try{bondTheme((sessionStorage.getItem("mf-test-bond")||localStorage.getItem("mf-bond"))==="dost"?"dost":"ruh")}catch(e){}});
 })();
 </script>
-<button id="mf-deneme-rozet" type="button" onclick="try{const c=sessionStorage.getItem('mf-test-bond')==='dost'?'ruh':'dost';sessionStorage.setItem('mf-test-bond',c);location.reload()}catch(e){}" style="position:fixed;bottom:calc(env(safe-area-inset-bottom,0px) + 92px);right:10px;z-index:2147483647;background:#E8A23A;color:#1A1A1A;font:700 10px/1 system-ui;letter-spacing:.12em;padding:5px 10px;border:0;border-radius:99px;opacity:.92">TEST · <span id="mf-deneme-mod"></span></button><script>try{document.getElementById("mf-deneme-mod").textContent=(sessionStorage.getItem("mf-test-bond")||localStorage.getItem("mf-bond"))==="dost"?"CAN DOSTU":"RUH EŞİ"}catch(e){}</script></body>
+<button id="mf-deneme-rozet" type="button" onclick="try{const c=sessionStorage.getItem('mf-test-bond')==='dost'?'ruh':'dost';sessionStorage.setItem('mf-test-bond',c);location.reload()}catch(e){}" style="position:fixed;top:calc(env(safe-area-inset-top,0px) + 6px);left:50%;transform:translateX(-50%);z-index:2147483647;background:#E8A23A;color:#1A1A1A;font:700 10px/1 system-ui;letter-spacing:.12em;padding:5px 10px;border:0;border-radius:99px;opacity:.92">TEST · <span id="mf-deneme-mod"></span></button><script>try{document.getElementById("mf-deneme-mod").textContent=(sessionStorage.getItem("mf-test-bond")||localStorage.getItem("mf-bond"))==="dost"?"CAN DOSTU":"RUH EŞİ"}catch(e){}</script></body>
 </html>
