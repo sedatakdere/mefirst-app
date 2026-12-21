@@ -32,6 +32,17 @@ badge=('<button id="mf-deneme-rozet" type="button" onclick="try{const c=sessionS
        'z-index:2147483647;background:#E8A23A;color:#1A1A1A;font:700 10px/1 system-ui;'
        'letter-spacing:.12em;padding:5px 10px;border:0;border-radius:99px;opacity:.92">TEST · <span id="mf-deneme-mod"></span></button>'
        '<script>try{document.getElementById("mf-deneme-mod").textContent=(sessionStorage.getItem("mf-test-bond")||localStorage.getItem("mf-bond"))==="dost"?"CAN DOSTU":"RUH EŞİ"}catch(e){}</script>')
-s=s.replace('</body>',badge+'</body>',1)
+trace=('<script>(function(){if(!/[?&]iz=1/.test(location.search))return;function L(m){try{let b=document.getElementById("mf-trc");if(!b){b=document.createElement("div");b.id="mf-trc";'
+  'b.style.cssText="position:fixed;left:6px;right:6px;bottom:calc(env(safe-area-inset-bottom,0px) + 6px);z-index:2147483646;background:rgba(0,0,0,.78);color:#9f9;font:600 10px/1.3 monospace;padding:6px 8px;border-radius:8px;max-height:28vh;overflow:hidden;white-space:pre-wrap;pointer-events:none";'
+  'document.body.appendChild(b);b._l=[];}b._l.push(new Date().toTimeString().slice(3,8)+" "+m);b._l=b._l.slice(-12);b.textContent=b._l.join("\\n");}catch(e){}}'
+  'try{const so=show;show=function(){const a=step;let r;try{r=so.apply(this,arguments);}catch(e){L("show HATA "+e.message);throw e;}'
+  'L("show "+a+"->"+step+" gorunen="+[...document.querySelectorAll("[data-step]")].filter(x=>!x.hidden).map(x=>x.dataset.step).join(",")+" kilit="+love.unlocked);return r;};'
+  'const ol=openLove;openLove=function(){L("openLove kilit="+love.unlocked);return ol.apply(this,arguments);};'
+  'const lr=loveRender;loveRender=function(){try{return lr.apply(this,arguments);}catch(e){L("loveRender HATA "+e.message);throw e;}};'
+  'const ll=loveLock;loveLock=function(){L("loveLock!");return ll.apply(this,arguments);};'
+  'const lg=lockSetup;lockSetup=function(){L("lockSetup (step="+step+")");return lg.apply(this,arguments);};}catch(e){L("trace kurulamadı "+e.message);}'
+  'document.addEventListener("visibilitychange",()=>L("gorunurluk "+document.visibilityState));addEventListener("popstate",e=>L("geri/pop "+JSON.stringify(e.state)));'
+  'document.addEventListener("fullscreenchange",()=>L("tamekran "+!!document.fullscreenElement));L("iz basladi");})();</script>')
+s=s.replace('</body>',badge+trace+'</body>',1)
 open(dst,'w',encoding='utf-8').write(s)
 print('ok',len(s))
