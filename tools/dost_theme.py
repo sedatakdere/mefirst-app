@@ -37,16 +37,19 @@ def mapc(b):
     return b.replace(HEART_URI_PATH,GLASS_URI_PATH)
 KEYRE=re.compile(r'(love|[.#]cp-|[.#]bz-|\.cpa|[.#]lv-|\.lk-|\.lock|lhero|plove)')
 def pre(sel):
+    # her kopya aynı ek ağırlığı alır (html.bond-dost = +0,1,1); love-on kapsamı :where ile (ağırlıksız)
     out=[]
     for part in sel.split(','):
         part=part.strip()
         if not part: continue
         if part.startswith(':root'): return None
-        tile='go-love' in part
-        if part.startswith('html'): out.append('html.bond-dost'+part[4:]); continue
+        scoped=('love-on' in part) or ('go-love' in part)
+        if part.startswith('html'):
+            m=re.match(r'html((?:\[[^\]]*\]|[.#:][\w-]+(?:\([^)]*\))?)*)(.*)',part)
+            out.append('html.bond-dost'+m.group(1)+('' if scoped else ' :where(body.love-on)')+m.group(2)); continue
         if part.startswith('body'):
-            out.append('html.bond-dost '+(part if ('love-on' in part or tile) else part.replace('body','body.love-on',1))); continue
-        out.append('html.bond-dost '+part if ('love-on' in part or tile) else 'html.bond-dost body.love-on '+part)
+            out.append('html.bond-dost '+(part if scoped else 'body:where(.love-on)'+part[4:])); continue
+        out.append('html.bond-dost '+(part if scoped else ':where(body.love-on) '+part))
     return ','.join(out)
 def has_color(b):
     import colorsys
@@ -67,11 +70,16 @@ for st in re.findall(r'<style[^>]*>(.*?)</style>',s,re.S):
         if not has_color(b): continue
         ps=pre(a)
         if not ps: continue
-        nb=mapc(b)
-        if nb!=b: extra.append(ps+'{'+nb+'}')
+        # sadece rengi değişen bildirimleri kopyala (display/konum vb. ASLA)
+        decls=[d for d in re.split(r';(?![^(]*\))',b) if d.strip()]
+        keep=[]
+        for d in decls:
+            nd=mapc(d)
+            if nd!=d: keep.append(nd.strip())
+        if keep: extra.append(ps+'{'+';'.join(keep)+'}')
 emb_css="""
 html.bond-dost body.love-on{--pink:#F3C46B;--peach:#A9DCD3;--lilac:#9ED0CB;--pink-d:#B7791F}
-html.bond-dost body.love-on .love .btn{color:#2A1A08!important}
+html.bond-dost body.love-on .love .btn,html.bond-dost body.love-on .cp-go{color:#2A1A08!important}
 html.bond-dost body.love-on .love .lv-emb{filter:drop-shadow(0 8px 20px rgba(232,162,58,.5))}
 html.bond-dost #go-love .pi .dg{width:30px;height:30px;display:block}
 """
