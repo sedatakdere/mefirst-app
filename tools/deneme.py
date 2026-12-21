@@ -21,7 +21,12 @@ s=s.replace(ow,'if(!sessionStorage.getItem("mf-test-bond"))localStorage.setItem(
 ol='function openLove(){if(love.unlocked)'
 assert s.count(ol)==1
 s=s.replace(ol,'function openLove(){love.unlocked=true;if(love.unlocked)')
-pre='<script>try{const g=new URLSearchParams(location.search).get("gorunum");if(g==="dost"||g==="ruh")sessionStorage.setItem("mf-test-bond",g);}catch(e){}</script>'
+dbg=('<script>(function(){function box(m){try{let b=document.getElementById("mf-dbg");if(!b){b=document.createElement("div");b.id="mf-dbg";'
+     'b.style.cssText="position:fixed;left:8px;right:8px;bottom:calc(env(safe-area-inset-bottom,0px) + 90px);z-index:2147483647;background:#B00020;color:#fff;font:600 11px/1.35 monospace;padding:8px 10px;border-radius:10px;max-height:40vh;overflow:auto;white-space:pre-wrap";'
+     '(document.body||document.documentElement).appendChild(b);}b.textContent+=m+"\\n";}catch(e){}}'
+     'addEventListener("error",e=>box("HATA: "+e.message+" @"+(e.lineno||"")+":"+(e.colno||"")));'
+     'addEventListener("unhandledrejection",e=>box("HATA(async): "+(e.reason&&(e.reason.stack||e.reason.message)||e.reason)));})();</script>')
+pre=dbg+'<script>try{const g=new URLSearchParams(location.search).get("gorunum");if(g==="dost"||g==="ruh")sessionStorage.setItem("mf-test-bond",g);}catch(e){}</script>'
 s=s.replace(head,head+pre,1)
 badge=('<button id="mf-deneme-rozet" type="button" onclick="try{const c=sessionStorage.getItem(\'mf-test-bond\')===\'dost\'?\'ruh\':\'dost\';sessionStorage.setItem(\'mf-test-bond\',c);location.reload()}catch(e){}" style="position:fixed;top:calc(env(safe-area-inset-top,0px) + 6px);left:50%;transform:translateX(-50%);'
        'z-index:2147483647;background:#E8A23A;color:#1A1A1A;font:700 10px/1 system-ui;'
