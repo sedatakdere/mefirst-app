@@ -5085,8 +5085,22 @@
 "tr": 1,
 "g": [],
 "p": 6
+},
+{
+"id": "wd-Q3602916",
+"q": "Q3602916",
+"t": "Hamama Giren Terler",
+"o": "A forza di sberle",
+"y": 1974,
+"d": "Bruno Corbucci",
+"line": "1974 İtalyan filmi",
+"tr": 1,
+"g": [
+"nost"
+],
+"p": 6
 }
 ],
-"updated": "2026-12-18",
+"updated": "2026-12-21",
 "v2": 1
 }
