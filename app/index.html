@@ -12501,10 +12501,10 @@ function falHTML(){const t=KF.st;KF.rounds=KF.rounds||[];
   if(t==="wait"){const left=Math.max(0,Math.ceil((KF.end-Date.now())/1000));return `<div class="kf-hero sm"><h2>Fincan soğuyor…</h2><p>Telve yerine otursun; sen de bu arada derin bir nefes al.</p></div>${cup(true)}
     <div class="kf-timer" id="kf-t">${Math.floor(left/60)}:${String(left%60).padStart(2,"0")}</div><button class="ghost kf-skip" id="kf-skip" type="button">Sabredemedim, hemen bakalım 😅</button>`;}
   if(t==="photos")return falPhotosHTML();
-  if(t==="pick")return `<div class="kf-hero sm"><span class="kf-reg">${ri+1}. bakış · ${R[0]}</span><h2>${ri===0?"Fincanına bak":ri===KREG.length-1?"Şimdi tabağa bak":"Biraz daha bak"}</h2><p>${R[0]} ${R[1]} hakkında konuşur. Gördüğün şekillere dokun <small>(en fazla 5)</small>.</p></div>
+  if(t==="pick")return `<div class="kf-hero sm"><span class="kf-reg">${ri+1}. bakış · ${R[0]}</span><h2>${ri===0?"Fincanına bak":ri===KREG.length-1?"Şimdi tabağa bak":"Biraz daha bak"}</h2><p>${R[0]} ${R[1]} hakkında konuşur. Gördüğün şekillere dokun <small>(en fazla 3)</small>.</p></div>
     ${used.length?`<p class="kf-used">✓ ile işaretliler daha önce okundu.</p>`:""}
     <div class="kf-syms">${KSYM.map((x,i)=>{const u=used.includes(i);return `<button type="button" class="kf-sym${u?" used":""}" data-i="${i}" aria-pressed="${KF.sel.includes(i)}" ${u?"disabled":""}><span>${x[0]}</span>${x[1]}${u?'<em>✓</em>':""}</button>`;}).join("")}</div>
-    <div class="kf-pickbar"><button class="btn" id="kf-read" type="button" ${KF.sel.length?"":"disabled"}>${KF.sel.length?`${ri?"Yoruma ekle":"Falımı yorumla"} (${KF.sel.length}/5)`:"En az bir şekil seç"}</button>
+    <div class="kf-pickbar"><button class="btn" id="kf-read" type="button" ${KF.sel.length?"":"disabled"}>${KF.sel.length?`${ri?"Yoruma ekle":"Falımı yorumla"} (${KF.sel.length}/3)`:"En az bir şekil seç"}</button>
     ${ri?`<button class="ghost kf-skip" id="kf-back2" type="button">Vazgeç, yoruma dön</button>`:`<button class="ghost kf-skip" id="kf-rand" type="button">Göremedim, fincan kendi söylesin 🎲</button><button type="button" class="ghost kf-skip kf-phs" id="kf-gophotos">📸 3 fotoğraf çek, şekilleri ben bulayım</button>`}</div>`;
   if(t==="res"){const op=ksPick(KOPEN2,1),cl=ksPick(KCLOSE2,2),last=KF.rounds.length>=KREG.length;
     const secs=KF.rounds.map((rd,k)=>`<section class="kf-sec"><h4><span>${k+1}</span>${KREG[Math.min(k,KREG.length-1)][0]} <small>· ${KREG[Math.min(k,KREG.length-1)][1]}</small></h4>
@@ -12522,10 +12522,10 @@ function falBind(){const n=document.getElementById("kf-n");if(n)n.oninput=()=>KF
   if(KF.st==="wait"){const tick=()=>{const left=Math.max(0,Math.ceil((KF.end-Date.now())/1000));const el=document.getElementById("kf-t");if(el)el.textContent=`${Math.floor(left/60)}:${String(left%60).padStart(2,"0")}`;if(!left){KF.st="pick";keyRender();}};kTm=setInterval(tick,1000);}
   const sk=document.getElementById("kf-skip");if(sk)sk.onclick=()=>{KF.st="pick";keyRender();};
   document.querySelectorAll(".kf-sym:not(.used)").forEach(b=>b.onclick=()=>{const i=+b.dataset.i,on=KF.sel.includes(i);
-    if(!on&&KF.sel.length>=5){b.classList.remove("nope");void b.offsetWidth;b.classList.add("nope");return;}
+    if(!on&&KF.sel.length>=3){b.classList.remove("nope");void b.offsetWidth;b.classList.add("nope");return;}
     KF.sel=on?KF.sel.filter(x=>x!==i):[...KF.sel,i];b.setAttribute("aria-pressed",!on);
-    const rd=document.getElementById("kf-read"),ri=(KF.rounds||[]).length;if(rd){rd.disabled=!KF.sel.length;rd.textContent=KF.sel.length?`${ri?"Yoruma ekle":"Falımı yorumla"} (${KF.sel.length}/5)`:"En az bir şekil seç";}
-    document.querySelectorAll(".kf-sym:not(.used)").forEach(x=>x.classList.toggle("dim",KF.sel.length>=5&&x.getAttribute("aria-pressed")!=="true"));});
+    const rd=document.getElementById("kf-read"),ri=(KF.rounds||[]).length;if(rd){rd.disabled=!KF.sel.length;rd.textContent=KF.sel.length?`${ri?"Yoruma ekle":"Falımı yorumla"} (${KF.sel.length}/3)`:"En az bir şekil seç";}
+    document.querySelectorAll(".kf-sym:not(.used)").forEach(x=>x.classList.toggle("dim",KF.sel.length>=3&&x.getAttribute("aria-pressed")!=="true"));});
   const done=()=>{KF.rounds=[...(KF.rounds||[]),KF.sel];KF.sel=[];KF.st="res";st.kf={d:dkey(),rounds:KF.rounds,n:KF.n};save();keyRender();
     const O=document.getElementById("zsh");const secs=O.querySelectorAll(".kf-sec");if(KF.rounds.length>1&&secs.length){secs[secs.length-1].scrollIntoView({block:"start"});secs[secs.length-1].classList.add("new");}else O.scrollTop=0;};
   const rd=document.getElementById("kf-read");if(rd)rd.onclick=done;
@@ -14768,7 +14768,7 @@ async function falPhoto(file){const O=document.getElementById("zsh");const url=a
   /* bölge başına şekil seç: özelliklere göre, aynı fotoğraf hep aynı fal */
   let seed=Math.round(tex*10)*7+feat.reduce((a,v,i)=>a+Math.round(v*1000)*(i+3),0);const rnd=()=>{seed=(seed*1103515245+12345)&0x7fffffff;return seed/0x7fffffff;};
   const order=[0,1,2,3].sort((a,b)=>feat[b]-feat[a]);const used=new Set();const rounds=[];
-  [0,1,2].forEach(k=>{const n=feat[k]>.12?3:feat[k]>.05?2:1;const rd=[];let g=0;while(rd.length<n&&g<99){g++;const i=Math.floor(rnd()*KSYM.length);if(!used.has(i)){used.add(i);rd.push(i);}}rounds.push(rd);});
+  [0,1,2].forEach(k=>{const n=feat[k]>.12?2:1;const rd=[];let g=0;while(rd.length<n&&g<99){g++;const i=Math.floor(rnd()*KSYM.length);if(!used.has(i)){used.add(i);rd.push(i);}}rounds.push(rd);});
   let lit=0,grd=0,tot=0,grn=0;gc.forEach(c=>{const i=c[2]*H+c[1];const r=D2[i*4],g=D2[i*4+1],b=D2[i*4+2],mx=Math.max(r,g,b),mn=Math.min(r,g,b);tot++;if(LL[i]>110)lit++;if(c[0]>.04)grd++;if(g>r*1.25&&g>b*1.2&&mx-mn>40)grn++;});
   const sig=spots.map(p=>p.map(v=>Math.round(v)).join(",")).join(";")+"|"+Math.round(avg);
   const ok=lit/tot>=.12&&grd/tot>=.005&&grd/tot<=.75&&grn/tot<.4;const why=!ok?(grn/tot>=.4?"Bu fotoğrafta yeşillik var, fincana hiç benzemiyor 🌿":lit/tot<.12?"Burada fincanın açık renkli içini göremedim. Fincanı yakından, ışıkta çeker misin? ☕":grd/tot<.005?"Telve göremedim 🤔 Fincanı kapatıp biraz bekledin mi? İçinde kahve izi olmalı.":"Bu fotoğraf çok koyu; fincanın içi tam görünmüyor."):"";
@@ -14990,8 +14990,8 @@ function ksPick(A,salt){return A[((ksSeed()^Math.imul(salt,374761393))>>>0)%A.le
 /* her bölgede daha az ama daha özel şekil */
 falRounds3=(function(){return function(P){let seed=7;P.forEach((x,i)=>{x.order.forEach((o,j)=>seed=(seed*31+o*(j+1)+i*13)&0x7fffffff);x.spots.forEach(sp=>seed=(seed*17+sp[0]*3+sp[1])&0x7fffffff);});
   const rnd=()=>{seed=(seed*1103515245+12345)&0x7fffffff;return seed/0x7fffffff;};const used=new Set();const pick=n=>{const rd=[];let g=0;while(rd.length<n&&g<299){g++;const i=Math.floor(rnd()*KSYM.length);if(!used.has(i)){used.add(i);rd.push(i);}}return rd;};
-  /* v0.16.5: yakalanan her telve kümesi fala girsin — nokta sayısına göre şekil */const c=x=>Math.max(2,Math.min(6,Math.round(x.spots.length*.5)));const a=c(P[0]),b=c(P[1]),t=c(P[2]);
-  return [pick(Math.ceil(a*.6)),pick(a-Math.ceil(a*.6)||1),pick(Math.ceil(b*.6)),pick(b-Math.ceil(b*.6)||1),pick(t)];};})();
+  /* v2.16: gerçek bir fincan gibi az ama anlamlı şekil — toplam 5-7; telvesi yoğun bölge 2 şekil verir */const d=P[0].spots.length>=6?2:1,k=P[1].spots.length>=6?2:1;
+  return [pick(d),pick(1),pick(k),pick(1),pick(1)];};})();
 /* fotoğraf yuvası: kontrol et, uygunsuzsa kabul etme */
 (function(){const _b=falBind;falBind=function(){_b.apply(this,arguments);try{if(KF.st!=="photos")return;KF.perr=KF.perr||[null,null,null];
     [0,1,2].forEach(i=>{const inp=document.getElementById("kf-p"+i);if(!inp)return;inp.onchange=async e=>{const f=e.target.files&&e.target.files[0];e.target.value="";if(!f)return;
@@ -23400,7 +23400,7 @@ function compose(){const salt=KF.salt||0,seed=ksSeed(),av=recent(salt),P=picker(
   const nm0=((st.name||"").trim().split(/\s+/)[0]||"");const VOC=["canım","kuzum","güzelim","bir tanem","gülüm"];const vo=[...VOC].sort(()=>R()-.5);if(nm0)vo.splice(1,0,nm0);let vi=0;const V=()=>vo[vi++%vo.length];
   const topic=nTopic(KF.n);const op=P.from("OP",OPEN);const paras=[],plain=[];
   /* dokunuşlar hangi bölgelere düşsün */
-  const nR=KF.rounds.length,nF=Math.min(nR,nR>=4?3:2),fr=[...Array(nR).keys()].sort(()=>R()-.5).slice(0,nF);
+  const nR=KF.rounds.length,nF=Math.min(nR,1),fr=[...Array(nR).keys()].sort(()=>R()-.5).slice(0,nF);
   let prevMF=true;
   KF.rounds.forEach((rd,k)=>{const r=Math.min(k,4);let intro;
     if(r===4)intro=P.from("TB"+topic,TAB_N[topic]);else intro=P.from("RI"+r,RI[r]);
@@ -23417,7 +23417,9 @@ function compose(){const salt=KF.salt||0,seed=ksSeed(),av=recent(salt),P=picker(
         add(a(em(n))+` <span class="kf-cw">${b(cw,v)}</span>`,a(n)+" "+b(cw,v));return;}
       const rm=KRM[KSYM[i][1]]&&KRM[KSYM[i][1]][r],vv=KSYM[i].v||[KSYM[i][2]],m=noEmo(rm?P.best("r"+r+"m"+i,rm,sc):P.best("m"+i,vv,sc));fw.add(w1(m));
       if(!prevMF&&R()<.3){const f=MF[P.pick("MF",MF.length)],v=V();add(f(m,em(n),v),f(m,n,v));prevMF=true;return;}
-      prevMF=false;const A=first?S1:S2,a=A[P.pick(first?"S1":"S2",A.length)],b=MM[P.pick("MM",MM.length)],v=V();add(a(em(n))+" "+b(m,v),a(n)+" "+b(m,v));});
+      prevMF=false;const A=first?S1:S2,a=A[P.pick(first?"S1":"S2",A.length)],b=MM[P.pick("MM",MM.length)],v=V();add(a(em(n))+" "+b(m,v),a(n)+" "+b(m,v));
+      /* v2.16: bölgede tek şekil varsa onu derinleştir — ikinci bir anlam */
+      if(rd.length===1){const pool=(rm||vv).map(noEmo).filter(x=>x&&x!==m);if(pool.length){const m2=pool[P.pick("m2"+i,pool.length)],DEEP=["Bir de şu var:","Üstelik bu şekil bir şey daha fısıldıyor:","Biraz daha yakından bakınca:","Telve burada susmuyor, devam ediyor:"],dp=DEEP[P.pick("DP",DEEP.length)],t2=dp+" "+m2.charAt(0).toLocaleLowerCase(TR)+m2.slice(1);add(t2,t2);}}});
     if(fr.includes(k)){const f=FL[P.pick("FL",FL.length)](R);H.push(f);T.push(f);}
     paras.push(`<p class="kf-tell">${H.join(" ")}</p>`);plain.push(T.join(" "));});
   /* fincanın özeti: en çok tekrar eden aile */
