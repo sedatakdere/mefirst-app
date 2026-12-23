@@ -1,8 +1,7 @@
 {
- "tarih": "2026-12-16 14:49",
+ "tarih": "2026-12-23 10:50",
  "bulunan": {
   "Ruhlar Evi": "dr",
-  "Ove Adında Bir Adam": "dr",
   "Memleketimden İnsan Manzaraları": "dr"
  },
  "bulunamayan": {
@@ -68,56 +67,56 @@
   ]
  },
  "kaynak": {
-  "dr": 3
+  "dr": 2
  },
  "toplam": 55,
  "boyut": {
-  "orijinal": 3
+  "orijinal": 2
  },
  "dbg": {
   "Bekar ve Mutlu Nasıl Yaşanır?": [
    {
     "q": "Bekar ve Mutlu Nasıl Yaşanır? Jennifer Taitz",
-    "n": 648976,
+    "n": 651108,
     "alts": [
      "Bekar ve Mutlu Nasıl Yaşanır-Doğru Kişiyi Ararken Kendini Kaybetmenin Yolları"
     ],
-    "imgs": 95,
-    "raw": [
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0002245066001-1.jpg\" height=\"194px\" alt=\"Bekar ve Mutlu Nasıl Yaşanır-Doğru Kişiyi Ararken Kendini Kaybetmenin Yolları\" />",
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001909991001-1.jpg\" height=\"194px\" alt=\"Aşk Nedir ve Nasıl Yaşanır?\" />",
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001796150001-1.jpg\" height=\"194px\" alt=\"Bir &#214;m&#252;r Nasıl Yaşanır?\" />"
-    ]
-   },
-   {
-    "q": "Bekar ve Mutlu Nasıl Yaşanır?",
-    "n": 648879,
-    "alts": [
-     "Bekar ve Mutlu Nasıl Yaşanır-Doğru Kişiyi Ararken Kendini Kaybetmenin Yolları"
-    ],
-    "imgs": 95,
+    "imgs": 96,
     "raw": [
      "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0002245066001-1.jpg\" height=\"194px\" alt=\"Bekar ve Mutlu Nasıl Yaşanır-Doğru Kişiyi Ararken Kendini Kaybetmenin Yolları\" />",
      "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001909991001-1.jpg\" height=\"194px\" alt=\"Aşk Nedir ve Nasıl Yaşanır?\" />",
      "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0002216872001-1.jpg\" height=\"194px\" alt=\"24 Saat Nasıl Yaşanır\" />"
+    ]
+   },
+   {
+    "q": "Bekar ve Mutlu Nasıl Yaşanır?",
+    "n": 650678,
+    "alts": [
+     "Bekar ve Mutlu Nasıl Yaşanır-Doğru Kişiyi Ararken Kendini Kaybetmenin Yolları"
+    ],
+    "imgs": 96,
+    "raw": [
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0002245066001-1.jpg\" height=\"194px\" alt=\"Bekar ve Mutlu Nasıl Yaşanır-Doğru Kişiyi Ararken Kendini Kaybetmenin Yolları\" />",
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001909991001-1.jpg\" height=\"194px\" alt=\"Aşk Nedir ve Nasıl Yaşanır?\" />",
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001796150001-1.jpg\" height=\"194px\" alt=\"Bir &#214;m&#252;r Nasıl Yaşanır?\" />"
     ]
    }
   ],
   "Tante Rosa": [
    {
     "q": "Tante Rosa Sevgi Soysal",
-    "n": 431625,
+    "n": 432663,
     "alts": [],
-    "imgs": 69,
+    "imgs": 70,
     "raw": []
    },
    {
     "q": "Tante Rosa",
-    "n": 438026,
+    "n": 446954,
     "alts": [
      "Le Miroir De Ma Tante Margaret"
     ],
-    "imgs": 71,
+    "imgs": 73,
     "raw": [
      "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001855628001-1.jpg\" height=\"194px\" alt=\"Rosa\" />",
      "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0002215916001-1.jpg\" height=\"194px\" alt=\"Rosa Damascena\" />",
@@ -128,37 +127,37 @@
   "Kurt Seyit ve Şura": [
    {
     "q": "Kurt Seyit ve Şura Nermin Bezmen",
-    "n": 622038,
+    "n": 618600,
     "alts": [
+     "Kurt Seyit ve Murka",
      "Kurt Seyt ve Shura",
+     "Ayı ve Kurt",
+     "Kurt ve Ormancı",
+     "Kurt ve Kız",
+     "G&#252;zelim Portakal-B&#252;y&#252;k Kurt ve K&#252;&#231;&#252;k Kurt"
+    ],
+    "imgs": 96,
+    "raw": []
+   },
+   {
+    "q": "Kurt Seyit ve Şura",
+    "n": 609604,
+    "alts": [
+     "Kurt Seyit ve Murka",
      "Ayı ve Kurt",
      "Kurt ve Ormancı",
      "Kurt ve Kız",
      "Beklenmeyen Misafir-B&#252;y&#252;k Kurt ve K&#252;&#231;&#252;k Kurt",
      "G&#252;zelim Portakal-B&#252;y&#252;k Kurt ve K&#252;&#231;&#252;k Kurt"
     ],
-    "imgs": 95,
-    "raw": []
-   },
-   {
-    "q": "Kurt Seyit ve Şura",
-    "n": 612538,
-    "alts": [
-     "Ayı ve Kurt",
-     "Kurt ve Ormancı",
-     "Kurt ve Kız",
-     "Beklenmeyen Misafir-B&#252;y&#252;k Kurt ve K&#252;&#231;&#252;k Kurt",
-     "G&#252;zelim Portakal-B&#252;y&#252;k Kurt ve K&#252;&#231;&#252;k Kurt",
-     "K&#252;rt Sek&#252;lerleşmesi - K&#252;rt Solu ve Kuşakların D&#246;n&#252;ş&#252;m&#252;"
-    ],
-    "imgs": 95,
+    "imgs": 96,
     "raw": []
    }
   ],
   "Çocuklar Dinlesin Diye Nasıl Konuşmalı, Çocuklar Konuşsun Diye Nasıl Dinlemeli": [
    {
     "q": "Çocuklar Dinlesin Diye Nasıl Konuşmalı, Çocuklar Konuşsun Diye Nasıl Dinlemeli Adele Faber & Elaine Mazlish",
-    "n": 673982,
+    "n": 672602,
     "alts": [
      "&#199;ocuklar Nasıl Başarır?",
      "&#199;ocuklar Nasıl D&#252;ş&#252;n&#252;r?",
@@ -167,12 +166,12 @@
      "&#199;ocuklarımızla Cinsellik Hakkında Nasıl Konuşmalı?",
      "&#199;ocuklar Nasıl Anne-Baba İster?"
     ],
-    "imgs": 95,
+    "imgs": 96,
     "raw": []
    },
    {
     "q": "Çocuklar Dinlesin Diye Nasıl Konuşmalı, Çocuklar Konuşsun Diye Nasıl Dinlemeli",
-    "n": 668848,
+    "n": 667850,
     "alts": [
      "&#199;ocuklar Nasıl Başarır?",
      "&#199;ocuklar Nasıl D&#252;ş&#252;n&#252;r?",
@@ -181,20 +180,20 @@
      "&#199;ocuklarımızla Cinsellik Hakkında Nasıl Konuşmalı?",
      "&#199;ocuklar Nasıl Anne-Baba İster?"
     ],
-    "imgs": 95,
+    "imgs": 96,
     "raw": []
    }
   ],
   "Fi": [
    {
     "q": "Fi Azra Kohen",
-    "n": 350735,
+    "n": 351773,
     "alts": [
      "OFİS,&lt;br&gt;KIRTASİYE",
      "SAP FI",
      "G&uuml;venlik Sertifikası"
     ],
-    "imgs": 59,
+    "imgs": 60,
     "raw": [
      "<img width='1140px' height='60px' src='//i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/yilbasi_27_hellobar-2280-x-120.webp' alt=''>",
      "<img width='1140px' height='60px' src='//i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/lego_lp_hellobar-2280-x-120LEGO.webp' alt=''>",
@@ -203,7 +202,7 @@
    },
    {
     "q": "Fi",
-    "n": 615195,
+    "n": 615549,
     "alts": [
      "OFİS,&lt;br&gt;KIRTASİYE",
      "SAP FI",
@@ -212,7 +211,7 @@
      "SAP FI Danışman Rehberi",
      "Fi ve Pi Nerede?"
     ],
-    "imgs": 95,
+    "imgs": 96,
     "raw": [
      "<img width='1140px' height='60px' src='//i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/yilbasi_27_hellobar-2280-x-120.webp' alt=''>",
      "<img width='1140px' height='60px' src='//i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/lego_lp_hellobar-2280-x-120LEGO.webp' alt=''>",
@@ -223,19 +222,19 @@
   "Ve Sonra Hiç Kalmadı": [
    {
     "q": "Ve Sonra Hiç Kalmadı Agatha Christie",
-    "n": 739264,
+    "n": 744453,
     "alts": [
      "EV VE &lt;br&gt;YAŞAM",
-     "N veya M ?",
      "Ve Perde İndi",
+     "N veya M ?",
      "G&uuml;venlik Sertifikası"
     ],
-    "imgs": 89,
+    "imgs": 90,
     "raw": []
    },
    {
     "q": "Ve Sonra Hiç Kalmadı",
-    "n": 559101,
+    "n": 568587,
     "alts": [
      "EV VE &lt;br&gt;YAŞAM",
      "Gece ve Sonra",
@@ -244,22 +243,23 @@
      "Her ve Hi&#231;",
      "Ve Sonra Sana Yazdım"
     ],
-    "imgs": 85,
+    "imgs": 87,
     "raw": []
    }
   ],
   "Keşke Ailemin Okuduğu Bir Kitap Olsaydı": [
    {
     "q": "Keşke Ailemin Okuduğu Bir Kitap Olsaydı Philippa Perry",
-    "n": 645003,
+    "n": 647973,
     "alts": [
      "Keşke T&#252;m Sevdiklerim De Okusa Dediğiniz Kitap",
+     "Keşke Anne Babam da Okusaydı Dediğiniz Kitap",
      "Keşke Zamanım Olsaydı",
      "Keşke - Sessiz Kitap",
      "Bir K&#246;y Enstit&#252;s&#252; - Keşke",
      "Keşke Bir &#214;p&#252;p Koklasaydım"
     ],
-    "imgs": 95,
+    "imgs": 96,
     "raw": [
      "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001792450001-1.jpg\" height=\"194px\" alt=\"Keşke Zamanım Olsaydı\" />",
      "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0002020100001-1.jpg\" height=\"194px\" alt=\"Nietzsche Bir Denizgergedanı Olsaydı\" />",
@@ -268,15 +268,16 @@
    },
    {
     "q": "Keşke Ailemin Okuduğu Bir Kitap Olsaydı",
-    "n": 644070,
+    "n": 647039,
     "alts": [
      "Keşke Zamanım Olsaydı",
      "Keşke - Sessiz Kitap",
      "Bir K&#246;y Enstit&#252;s&#252; - Keşke",
      "Keşke Bir &#214;p&#252;p Koklasaydım",
-     "Keşke T&#252;m Sevdiklerim De Okusa Dediğiniz Kitap"
+     "Keşke T&#252;m Sevdiklerim De Okusa Dediğiniz Kitap",
+     "Keşke Anne Babam da Okusaydı Dediğiniz Kitap"
     ],
-    "imgs": 95,
+    "imgs": 96,
     "raw": [
      "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0001792450001-1.jpg\" height=\"194px\" alt=\"Keşke Zamanım Olsaydı\" />",
      "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/cache/180x245-0/originals/0002020100001-1.jpg\" height=\"194px\" alt=\"Nietzsche Bir Denizgergedanı Olsaydı\" />",
@@ -287,20 +288,19 @@
   "90'lar": [
    {
     "q": "90'lar Tüplü televizyon, Pazar akşamı",
-    "n": 316924,
+    "n": 317962,
     "alts": [],
-    "imgs": 56,
+    "imgs": 57,
     "raw": [
      "<img class=\"lazyload\" alt=\"\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Ephesus-Yayinlarinda-y50_340-x-120__Guncel.webp\" />",
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/LandingPage/rc/03-egitim-kitaplari.png\" alt=\"EĞİTİM &lt;br&gt;KİTAPLARI\" width=\"40\" height=\"40\" />",
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Yeni_02_Egitim_Kitaplari.webp\" alt=\"EĞİTİM &lt;br&gt;KİTAPLARI\" width=\"40\" height=\"40\" />",
      "<img class=\"lazyload\" alt=\"\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Aradigin-Tum-Sinav-ve-Ders-Kitaplari-Tek-Yerde340-x-120.webp\" />"
     ]
    },
    {
     "q": "90'lar",
-    "n": 372957,
+    "n": 365120,
     "alts": [
-     "Şimdi 90lar Plak",
      "Yine Yeni Yeniden 90&#39;lar",
      "Dijital &#199;ağda 90&#39;lar Nostaljisi",
      "90&#39;lar T&#252;rk&#231;e Pop M&#252;zik",
@@ -309,7 +309,7 @@
     "imgs": 61,
     "raw": [
      "<img class=\"lazyload\" alt=\"\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Ephesus-Yayinlarinda-y50_340-x-120__Guncel.webp\" />",
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/LandingPage/rc/03-egitim-kitaplari.png\" alt=\"EĞİTİM &lt;br&gt;KİTAPLARI\" width=\"40\" height=\"40\" />",
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Yeni_02_Egitim_Kitaplari.webp\" alt=\"EĞİTİM &lt;br&gt;KİTAPLARI\" width=\"40\" height=\"40\" />",
      "<img class=\"lazyload\" alt=\"\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Aradigin-Tum-Sinav-ve-Ders-Kitaplari-Tek-Yerde340-x-120.webp\" />"
     ]
    }
@@ -317,26 +317,26 @@
   "2000'ler": [
    {
     "q": "2000'ler Kumandası kayıp, akşamlar uzun",
-    "n": 332164,
+    "n": 333202,
     "alts": [],
-    "imgs": 57,
+    "imgs": 58,
     "raw": [
      "<img class=\"lazyload\" alt=\"\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/0%e2%80%99dan-Baslayan-Egitim-Serileri_340-x-120.webp\" />",
-     "<img class=\"lazyload\" alt=\"\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Prestij-Kalemlerde-40_340-x-120.webp\" />",
+     "<img class=\"lazyload\" alt=\"\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Kirtasiye-Urunlerinde-_40a-Varan-Indirim_340-x-120.webp\" />",
      "<img class=\"lazyload\" alt=\"\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Muzik-aletleri_340-x-120.webp\" />"
     ]
    },
    {
     "q": "2000'ler",
-    "n": 346126,
+    "n": 347164,
     "alts": [
      "Eşitsizlikler Kitabı: 2000&#39;ler T&#252;rkiyesin&#39;de Gelir T&#252;ketim ve Değişim",
      "Kadınlar Birbirine Doğru Y&#252;r&#252;yor - 2000&#39;ler T&#252;rkiyesinde Kadın Hareketleri"
     ],
-    "imgs": 60,
+    "imgs": 61,
     "raw": [
      "<img class=\"lazyload\" alt=\"\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/0%e2%80%99dan-Baslayan-Egitim-Serileri_340-x-120.webp\" />",
-     "<img class=\"lazyload\" alt=\"\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Prestij-Kalemlerde-40_340-x-120.webp\" />",
+     "<img class=\"lazyload\" alt=\"\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Kirtasiye-Urunlerinde-_40a-Varan-Indirim_340-x-120.webp\" />",
      "<img class=\"lazyload\" alt=\"\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Muzik-aletleri_340-x-120.webp\" />"
     ]
    }
@@ -344,23 +344,23 @@
   "2010'lar": [
    {
     "q": "2010'lar Ekranlar inceldi, diziler uzadı",
-    "n": 284228,
+    "n": 285265,
     "alts": [],
-    "imgs": 55,
+    "imgs": 56,
     "raw": [
      "<img class=\"lazyload\" alt=\"\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Ephesus-Yayinlarinda-y50_340-x-120__Guncel.webp\" />",
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/LandingPage/rc/03-egitim-kitaplari.png\" alt=\"EĞİTİM &lt;br&gt;KİTAPLARI\" width=\"40\" height=\"40\" />",
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Yeni_02_Egitim_Kitaplari.webp\" alt=\"EĞİTİM &lt;br&gt;KİTAPLARI\" width=\"40\" height=\"40\" />",
      "<img class=\"lazyload\" alt=\"\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Aradigin-Tum-Sinav-ve-Ders-Kitaplari-Tek-Yerde340-x-120.webp\" />"
     ]
    },
    {
     "q": "2010'lar",
-    "n": 341557,
+    "n": 342595,
     "alts": [],
-    "imgs": 58,
+    "imgs": 59,
     "raw": [
      "<img class=\"lazyload\" alt=\"\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Ephesus-Yayinlarinda-y50_340-x-120__Guncel.webp\" />",
-     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/LandingPage/rc/03-egitim-kitaplari.png\" alt=\"EĞİTİM &lt;br&gt;KİTAPLARI\" width=\"40\" height=\"40\" />",
+     "<img class=\"lazyload\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Yeni_02_Egitim_Kitaplari.webp\" alt=\"EĞİTİM &lt;br&gt;KİTAPLARI\" width=\"40\" height=\"40\" />",
      "<img class=\"lazyload\" alt=\"\" data-src=\"https://i.dr.com.tr/pimages/Content/Uploads/BannerFiles/dr/Aradigin-Tum-Sinav-ve-Ders-Kitaplari-Tek-Yerde340-x-120.webp\" />"
     ]
    }
