@@ -7,6 +7,10 @@ shutil.rmtree(WWW,ignore_errors=True);os.makedirs(os.path.join(WWW,'app'))
 html=open(os.path.join(ROOT,'app','index.html'),encoding='utf-8').read()
 html=re.sub(r'navigator\.serviceWorker\.register\([^)]*\)','Promise.resolve()',html)
 shim='''<meta name="mf-platform" content="ios"><base href="%s/app/"><script>
+/* iOS uygulaması: tam ekran isteği yok (iOS "tam ekrandasınız" uyarısı çıkarıyor), "Ana Ekrana Ekle" ipucu yok */
+(function(){try{["requestFullscreen","webkitRequestFullscreen","webkitRequestFullScreen"].forEach(function(k){try{Object.defineProperty(Element.prototype,k,{value:undefined,configurable:true,writable:true})}catch(e){}});}catch(e){}
+try{Object.defineProperty(Navigator.prototype,"standalone",{get:function(){return true},configurable:true})}catch(e){}
+try{localStorage.setItem("mefirst-inst","x")}catch(e){}})();
 /* iOS: mefirst.app görselleri hikâye stüdyosunda tuvale çizilebilsin diye CORS ile yüklenir */
 (function(){try{var d=Object.getOwnPropertyDescriptor(HTMLImageElement.prototype,"src"),R=/^https:\\/\\/mefirst\\.app\\//,A=/^[a-z]+:|^\\/\\/|^data:|^blob:/i;
 Object.defineProperty(HTMLImageElement.prototype,"src",{configurable:true,get:function(){return d.get.call(this)},set:function(v){try{var u=String(v);if(R.test(u)||!A.test(u))this.crossOrigin="anonymous";}catch(e){}d.set.call(this,v)}});}catch(e){}})();
