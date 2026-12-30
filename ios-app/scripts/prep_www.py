@@ -6,6 +6,10 @@ WWW=os.path.join(ROOT,'ios-app','www');REMOTE='https://mefirst.app'
 shutil.rmtree(WWW,ignore_errors=True);os.makedirs(os.path.join(WWW,'app'))
 html=open(os.path.join(ROOT,'app','index.html'),encoding='utf-8').read()
 html=re.sub(r'navigator\.serviceWorker\.register\([^)]*\)','Promise.resolve()',html)
+# <base> mefirst.app'e işaret ettiği için göreli yönlendirme uygulamadan çıkıp Safari'ye gidiyordu: yerel adrese sabitle
+_n=html.count('location.replace(location.pathname+"?silindi=1")')
+html=html.replace('location.replace(location.pathname+"?silindi=1")','location.replace(location.href.split("#")[0].split("?")[0]+"?silindi=1")')
+print('silindi yönlendirmesi düzeltildi:',_n)
 shim='''<meta name="mf-platform" content="ios"><base href="%s/app/"><script>
 /* iOS uygulaması: tam ekran isteği yok (iOS "tam ekrandasınız" uyarısı çıkarıyor), "Ana Ekrana Ekle" ipucu yok */
 (function(){try{["requestFullscreen","webkitRequestFullscreen","webkitRequestFullScreen"].forEach(function(k){try{Object.defineProperty(Element.prototype,k,{value:undefined,configurable:true,writable:true})}catch(e){}});}catch(e){}
