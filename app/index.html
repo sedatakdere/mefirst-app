@@ -23991,7 +23991,7 @@ function dzOpen(id,meta){let d=dzGet(id);if(!d&&meta){dzSet(id,{st:"yok"},meta);
  const p=(DZS.pr||{})[id];const pn=CP.c?(CP.c.partner_name||"Ruh eşin").split(" ")[0]:"";
  let spoil="";if(CP.c&&p&&e&&(e.ortak||p.ortak)&&p.ep){const me=dzV(e),o=dzV(p);if(me>o)spoil=`<div class="dz-spoil">${ySvg("dzsush")}<span><b>Sus, spoiler yok!</b> ${esc(pn)} henüz ${p.se}. sezon ${p.ep}. bölümde; sen öndesin.<br><button type="button" id="dz-durt">${esc(pn)}’i dürt</button></span></div>`;
   else if(me<o)spoil=`<div class="dz-spoil ahead">${ySvg("eye")}<span><b>${esc(pn)} senden önde!</b> ${p.se}. sezon ${p.ep}. bölüme gelmiş… Bensiz mi izledin diye sor bakalım.<br><button type="button" id="dz-durt">${esc(pn)}’e yaz</button></span></div>`;}
- const O=ySheet("ysheet",`<div class="dz-hd" style="--a:${d.a};--b:${d.b}">${u?`<span class="dz-bg" style="background-image:url('${spImg(u,300)}')"></span>`:""}<button type="button" class="shs-x" aria-label="Kapat">✕</button>${dzPoster(d,"hd")}<div><h3>${esc(d.n)}</h3><p>${[dzYears(d),dzPlName(d),d.tr?"Yerli":"",d.mini?"Mini dizi":""].filter(Boolean).map(esc).join(" · ")}</p></div></div>
+ const O=ySheet("ysheet",`<div class="dz-hd" style="--a:${d.a};--b:${d.b}">${u?`<span class="dz-bg" style="background-image:url('${spImg(u,300)}')"></span>`:""}<button type="button" class="shs-x" aria-label="Kapat">✕</button>${dzPoster(d,"hd")}<div class="dz-ttl"><small class="dz-eye">${d.mini?"Mini dizi":"Dizi"}</small><h3>${esc(d.n)}</h3><p class="dz-chips">${[dzYears(d),dzPlName(d),d.tr?"Yerli":""].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("")}</p></div></div>
   <div class="y-bd dz-bd">${d.line?`<p class="dz-line">${esc(d.line)}</p>`:""}${d.m&&d.m.length?`<div class="dz-tags">${d.m.map(k=>DZ_MOOD[k]?`<span>${ySvg(DZ_MOOD[k][0])}${DZ_MOOD[k][1]}</span>`:"").join("")}</div>`:""}
   ${spoil}<div id="dz-trk"></div>
   ${pol?`<div class="spf-seen"><div class="mep-pol sp-pol"><span class="clip"></span><span class="im">${PH["dz:"+id]?`<img src="${PH["dz:"+id]}" alt="">`:dzPoster(d,"in")}</span><p>${esc(pol.cm||"")}</p><small>${pol.fin?spHearts(pol.rt)+" · ":`${pol.se}. sezon ${pol.ep}. bölüm · `}${mmDay(pol.d)}</small></div>
@@ -25038,6 +25038,19 @@ addEventListener("resize",()=>{try{if(kv==="burc")bzAlign();}catch(e){}});
 .bkx-back{display:none;pointer-events:auto;margin-top:8px;border:0;border-radius:99px;padding:10px 18px;font:900 14px var(--f-body);background:linear-gradient(135deg,#FFE3A0,#E9A83A);color:#2A1A00;box-shadow:0 10px 22px -10px rgba(0,0,0,.7);cursor:pointer}
 .bk2-ov.peek .bkx-back{display:block}
 .bkx-peek{margin-top:10px;border:0;background:none;color:#D8D0FF;font:800 13px var(--f-body);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+
+/* v2: dizi başlığı — afiş ve ad üst üste binmesin */
+.dz-hd{grid-template-columns:108px minmax(0,1fr);gap:16px;align-items:end;padding:56px 18px 20px;min-height:230px}
+.dz-hd::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 25%,rgba(0,0,0,.55));pointer-events:none;z-index:0}
+.dz-hd .dz-bg{opacity:.7}
+.dz-hd .spp.hd{width:108px;margin:0;border-radius:12px;transform:none!important;box-shadow:0 14px 28px -10px rgba(0,0,0,.7),inset 0 0 0 1px rgba(255,255,255,.18)}
+.dz-hd .spp:not(.has-img) b,.dz-hd .spp:not(.has-img) small{display:none}
+.dz-hd .spp:not(.has-img) .spp-m{transform:scale(1.25)}
+.dz-hd .dz-ttl{min-width:0;z-index:1;padding-bottom:2px}
+.dz-hd .dz-eye{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin-bottom:6px}
+.dz-hd h3{font-size:25px;line-height:1.08;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-shadow:0 2px 14px rgba(0,0,0,.35);overflow-wrap:anywhere}
+.dz-hd .dz-chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;opacity:1}
+.dz-hd .dz-chips span{font-size:12px;font-weight:600;padding:4px 10px;border-radius:99px;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
 </style>
 <script>
 (function(){const _o=bkOver;bkOver=function(){if(BK._ending)return;const self=this,args=arguments;BK.over=1;BK._ending=1;try{bkSave();}catch(e){}
