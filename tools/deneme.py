@@ -28,10 +28,8 @@ dbg=('<script>(function(){function box(m){try{let b=document.getElementById("mf-
      'addEventListener("unhandledrejection",e=>box("HATA(async): "+(e.reason&&(e.reason.stack||e.reason.message)||e.reason)));})();</script>')
 pre=dbg+'<script>try{const g=new URLSearchParams(location.search).get("gorunum");if(g==="dost"||g==="ruh")sessionStorage.setItem("mf-test-bond",g);}catch(e){}</script>'
 s=s.replace(head,head+pre,1)
-badge=('<button id="mf-deneme-rozet" type="button" onclick="try{const c=sessionStorage.getItem(\'mf-test-bond\')===\'dost\'?\'ruh\':\'dost\';sessionStorage.setItem(\'mf-test-bond\',c);location.reload()}catch(e){}" style="position:fixed;top:calc(env(safe-area-inset-top,0px) + 6px);left:50%;transform:translateX(-50%);'
-       'z-index:2147483647;background:#E8A23A;color:#1A1A1A;font:700 10px/1 system-ui;'
-       'letter-spacing:.12em;padding:5px 10px;border:0;border-radius:99px;opacity:.92">TEST · <span id="mf-deneme-mod"></span></button>'
-       '<script>try{document.getElementById("mf-deneme-mod").textContent=(sessionStorage.getItem("mf-test-bond")||localStorage.getItem("mf-bond"))==="dost"?"CAN DOSTU":"RUH EŞİ"}catch(e){}</script>')
+badge=('<div id="mf-deneme-rozet" style="position:fixed;top:calc(env(safe-area-inset-top,0px) + 6px);left:50%;transform:translateX(-50%);'
+       'z-index:2147483647;background:#E8A23A;color:#1A1A1A;font:700 10px/1 system-ui;letter-spacing:.12em;padding:5px 10px;border-radius:99px;opacity:.92;pointer-events:none">TEST</div>')
 trace=('<script>(function(){if(!/[?&]iz=1/.test(location.search))return;function L(m){try{let b=document.getElementById("mf-trc");if(!b){b=document.createElement("div");b.id="mf-trc";'
   'b.style.cssText="position:fixed;left:6px;right:6px;bottom:calc(env(safe-area-inset-bottom,0px) + 6px);z-index:2147483646;background:rgba(0,0,0,.78);color:#9f9;font:600 10px/1.3 monospace;padding:6px 8px;border-radius:8px;max-height:28vh;overflow:hidden;white-space:pre-wrap;pointer-events:none";'
   'document.body.appendChild(b);b._l=[];}b._l.push(new Date().toTimeString().slice(3,8)+" "+m);b._l=b._l.slice(-12);b.textContent=b._l.join("\\n");}catch(e){}}'
