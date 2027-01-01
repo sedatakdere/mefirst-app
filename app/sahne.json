@@ -1,21 +1,8 @@
 {
  "v": 1,
- "updated": "2026-12-29",
+ "updated": "2027-01-01",
  "note": "Me First Sahne & Perde. sahne: [id,ad,tur(tiyatro|konser|cocuk|standup|dans|opera),baslangic,bitis|'',saat|'',mekan,il,link,kisa not,gorsel]. vizyon: [id,Türkçe ad,özgün ad,vizyon tarihi,tür,tek satır (kendi cümlesi),link,afis]. afis: {film_id: afis url}",
  "sahne": [
-  [
-   "t20261117-triyandafilis-ankara",
-   "Sen de Gitme Triyandafilis",
-   "tiyatro",
-   "2026-11-17",
-   "2026-12-30",
-   "",
-   "Ankara Devlet Tiyatrosu (sahne belirtilmemiş)",
-   "Ankara",
-   "https://biletinial.com/tr-tr/tiyatro/sen-de-gitme-triyandafilis-dt?cinemaBranchId=1246",
-   "Ayla Kutlu'nun eserinden Hatay'ı anlatan müzikli oyun.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sen-de-gitme-triyandafilis-2026126144413254dc8ab785641e694816a3fbfdfac5f.jpg"
-  ],
   [
    "t20261123-onikiofkeli-ankara",
    "12 Öfkeli",
@@ -43,19 +30,6 @@
    "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/komsu-koyun-delisi-ankara-dt-2026421153215cfca997e12b34bf08c7fac22464e2f0f.jpg"
   ],
   [
-   "t20261219-findikkiran-mersin",
-   "Fındıkkıran",
-   "opera",
-   "2026-12-19",
-   "2026-12-29",
-   "",
-   "Mersin Kültür Merkezi",
-   "Mersin",
-   "https://biletinial.com/tr-tr/mekan/mersin-devlet-opera-balesi",
-   "Yılbaşı balesi; seçili günlerde temsil.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/findikkiran-mersin-dob-2024121216351201aebda0d83243ad8d34fcbe5e029e0f.jpg"
-  ],
-  [
    "t20261229-eldivenlerimi-kim-aldi-trabzon",
    "Eldivenlerimi Kim Aldı? (Filozof Çocuklar Projesi)",
    "cocuk",
@@ -67,71 +41,6 @@
    "https://biletinial.com/tr-tr/tiyatro/eldivenlerimi-kim-aldi-filozof-cocuklar-projesi-dt",
    "3-6 yaş için; 29-30 Aralık ve 12-13 Ocak",
    "https://b6s54eznn8xq.merlincdn.net/Uploads/FilmCover/eldivenlerimi-kim-aldi-filozof-cocuklar-projesi-2026312104549e5a2931c1bc543b1a784b209be99828c.jpeg"
-  ],
-  [
-   "t20261229-oguz-pasaoglu-fade",
-   "Oğuz Paşaoğlu Tek Kişilik Stand Up",
-   "standup",
-   "2026-12-29",
-   "",
-   "19:00",
-   "FADE Stage & Coffee, Çankaya",
-   "Ankara",
-   "https://www.biletix.com/mekan/06059/TURKIYE/tr",
-   "90 dakikalık tek kişilik gösteri; 18+.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/oguz-pasaoglu-tek-kisilik-stand-up-202412819533309ba3063cb274299bf34abd870ebb979.jpg"
-  ],
-  [
-   "t20261229-komik-para-adana",
-   "Komik Para",
-   "tiyatro",
-   "2026-12-29",
-   "2026-12-30",
-   "20:00",
-   "Ramazanoğlu Kültür Merkezi",
-   "Adana",
-   "https://biletinial.com/tr-tr/tiyatro/komik-para-dt",
-   "Adana DT'den Ray Cooney komedisi; 2 Ocak'ta da sahnede",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/28782/Kapak-a1b9280cb4ae44b3b5d448c75dfb049a.jpg"
-  ],
-  [
-   "t20261229-sancak-osmaniye",
-   "Sancak",
-   "konser",
-   "2026-12-29",
-   "",
-   "20:00",
-   "Kadirli Devlet Bahçeli Kültür Merkezi",
-   "Osmaniye",
-   "https://eventpal.co/osmaniye/etkinlikler/sancak-konseri--Rrnx6BBq",
-   "Sancak sevilen şarkılarıyla Kadirli'de",
-   "https://cdn.bubilet.com.tr/cdn-cgi/image/width=1200,quality=80/files/Etkinlik/sancak-konseri-38656.png"
-  ],
-  [
-   "t20261229-yeni-yil-konseri-mersin",
-   "Yeni Yıl Konseri - Mersin DOB",
-   "konser",
-   "2026-12-29",
-   "",
-   "20:00",
-   "Mersin Opera Büyük Sahne",
-   "Mersin",
-   "https://biletinial.com/tr-tr/opera-bale/yeni-yil-konseri-mersin-dob?cinemaBranchId=1270",
-   "Mersin DOB'un yeni yıl konseri; satış 28 Kasım'da.",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yeni-yil-konseri-mersin-dob-2025121191314b6b280d869e44b76b8db671acad6262a.jpg"
-  ],
-  [
-   "t20261229-yeni-yil-konseri-izm-izmir",
-   "Yeni Yıl Konseri - İzmir DOB",
-   "konser",
-   "2026-12-29",
-   "2026-12-30",
-   "20:00",
-   "Bornova KSM Necdet Aydın Sahnesi",
-   "İzmir",
-   "https://biletinial.com/tr-tr/opera-bale/yeni-yil-konseri-izdob",
-   "Orkestra, solistler ve dansçılarla yeni yıl; biletler tükendi",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/17600/Kapak-d3ac1281491d4ddca47c2380eb1789d6.jpg"
   ],
   [
    "t20261229-gun-eksilmesin-penceremden-diyarbakir",
@@ -171,45 +80,6 @@
    "https://biletinial.com/tr-tr/tiyatro/mem-u-zin",
    "Ehmedê Xanî destanı; 30 Aralık, 6 ve 13 Ocak",
    "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/33418/Kapak-12d6e7355e504665b828ec097461f34c.jpg"
-  ],
-  [
-   "t20261230-yalin-bir-buyulu-istanbul",
-   "Yalın - Bir Büyülü Yeniyıl Gecesi",
-   "konser",
-   "2026-12-30",
-   "",
-   "21:00",
-   "Volkswagen Arena",
-   "İstanbul",
-   "https://www.biletix.com/etkinlik/5YP0P/TURKIYE/tr/yalin-bir-buyulu-yeniyil-gecesi-30-12-2026-istanbul",
-   "Yalın'dan yeni yılı karşılayan büyük konser.",
-   "https://www.biletix.com/static/images/live/event/eventimages/5YP0P-GORSEL.png"
-  ],
-  [
-   "t20261231-aycin-asan-yilbasi",
-   "Ayçin Aşan - Yılbaşı",
-   "konser",
-   "2026-12-31",
-   "",
-   "20:00",
-   "Jolly Joker Gaziantep",
-   "Gaziantep",
-   "https://www.songkick.com/de/concerts/43504175-aycin-asan-at-jolly-joker-gaziantep",
-   "Ayçin Aşan ile yılbaşı gecesi; kapı açılışı 20:00.",
-   "https://images.sk-static.com/images/media/img/col6/20230328-121615-885122.jpg"
-  ],
-  [
-   "t20261231-yani-yilbasi-fade",
-   "Yani Stand Up Yılbaşı Özel",
-   "standup",
-   "2026-12-31",
-   "",
-   "20:30",
-   "FADE Stage & Coffee, Çankaya",
-   "Ankara",
-   "https://www.biletix.com/mekan/06059/TURKIYE/tr",
-   "Yani ekibiyle yılbaşı gecesi stand-up",
-   "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yani-stand-up-yilbasi-ozel-20261228155957c5d51187d99e4d2c864ff3a73ce1e6e6.jpg"
   ],
   [
    "t20270102-70-ten-7-malatya",
@@ -3581,16 +3451,6 @@
  ],
  "vizyon": [
   [
-   "v-idealkoca",
-   "İdeal Koca",
-   "Wicker",
-   "2026-11-27",
-   "Romantik, fantastik, komedi",
-   "Olivia Colman'ın yalnız balıkçı kadını, hasırdan ördürdüğü koca canlanınca köyün dedikodusuna göğüs geriyor.",
-   "https://www.beyazperde.com/filmler/film-322884/",
-   "https://tr.web.img4.acsta.net/img/f0/2a/f02a40f66049b5ab68dcb380aa79c75e.jpg"
-  ],
-  [
    "v-2ailearasinda",
    "2 Aile Arasında",
    "2 Aile Arasında",
@@ -3629,6 +3489,16 @@
    "Özcan Alper'den Kazım Koyuncu'nun Karadeniz'den yükselen sesini ve kendini arayışını anlatan film.",
    "https://www.beyazperde.com/filmler/film-1000054377/",
    "https://tr.web.img4.acsta.net/img/01/91/0191b6243792838a413feb29e86aa0b8.jpg"
+  ],
+  [
+   "v-pervaneler",
+   "Pervaneler",
+   "Pervaneler",
+   "2027-01-08",
+   "Komedi",
+   "Ata Demirer'in Ayvalık'ta geçen sıcak komedisi: aşk, dostluk ve yolları kesişen renkli karakterler.",
+   "https://www.biyografiler.com/film/pervaneler-2027",
+   "https://www.biyografiler.com/sinema/afis/id-2134.jpg"
   ],
   [
    "v-kralsakir1001",
