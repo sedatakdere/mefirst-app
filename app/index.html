@@ -25051,6 +25051,17 @@ addEventListener("resize",()=>{try{if(kv==="burc")bzAlign();}catch(e){}});
 .dz-hd h3{font-size:25px;line-height:1.08;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-shadow:0 2px 14px rgba(0,0,0,.35);overflow-wrap:anywhere}
 .dz-hd .dz-chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;opacity:1}
 .dz-hd .dz-chips span{font-size:12px;font-weight:600;padding:4px 10px;border-radius:99px;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+
+/* v2b: başlıktaki boşluk — Me First puanı ve nerede kaldığın başlığa taşındı */
+.dz-hd{padding-top:50px}
+.dz-hd .dz-mf.dz-mf-hd{display:inline-flex;margin:0 0 12px;padding:6px 11px;gap:6px;background:rgba(0,0,0,.28)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.dz-hd .dz-mf.dz-mf-hd,.dz-hd .dz-mf.dz-mf-hd b,.dz-hd .dz-mf.dz-mf-hd small{color:#fff!important}
+.dz-hd .dz-mf.dz-mf-hd b{font-size:15px}
+.dz-hd .dz-mf.dz-mf-hd small{font-size:11.5px;opacity:.85}
+.dz-hd .dz-mf.dz-mf-hd .spc-h i svg{stroke:#fff;opacity:.6}
+.dz-hd .dz-mf.dz-mf-hd .spc-h i.on svg{fill:#FF5C7A;stroke:#FF5C7A;opacity:1}
+.dz-hd .dz-eye{display:block;margin-bottom:4px;line-height:1.3}
+.dz-hd .dz-chips .dz-now{background:rgba(255,255,255,.92);color:#5A0F22;box-shadow:none}
 </style>
 <script>
 (function(){const _o=bkOver;bkOver=function(){if(BK._ending)return;const self=this,args=arguments;BK.over=1;BK._ending=1;try{bkSave();}catch(e){}
@@ -25061,6 +25072,11 @@ addEventListener("resize",()=>{try{if(kv==="burc")bzAlign();}catch(e){}});
    C.insertAdjacentHTML("beforeend",`<button type="button" class="bkx-peek">Tahtaya bak</button>`);O.insertAdjacentHTML("afterbegin",`<button type="button" class="bkx-back">Sonuca dön</button>`);
    C.querySelector(".bkx-peek").onclick=()=>O.classList.add("peek");O.querySelector(".bkx-back").onclick=()=>O.classList.remove("peek");
    const again=O.querySelector("#bk2-again");if(again){const f=again.onclick;again.onclick=function(){O.classList.remove("peek");return f.apply(this,arguments);};}}catch(e){}},1900);};})();
+
+/* v2b: dizi başlığı — puanı ve "neredeyim"i başlığa taşı */
+(function(){const _o=dzOpen;dzOpen=function(id){const r=_o.apply(this,arguments);try{const O=document.getElementById("ysheet");const t=O&&O.querySelector(".dz-hd .dz-ttl");if(!t)return r;
+ const mf=O.querySelector(".dz-bd .dz-mf");if(mf){mf.classList.add("dz-mf-hd");t.prepend(mf);}
+ const e=(dzSt().l||{})[id];const c=t.querySelector(".dz-chips");if(c&&e&&e.st==="izliyor"&&e.se&&e.ep&&!c.querySelector(".dz-now"))c.insertAdjacentHTML("afterbegin",`<span class="dz-now">${e.se}. sezon · ${e.ep}. bölüm</span>`);}catch(e){}return r;};})();
 </script>
 </body>
 </html>
